@@ -1,5 +1,5 @@
 
-name: Analyze GameFacade from dump.cs
+name: Extract Transform Component and GetHead
 
 on:
   workflow_dispatch:
@@ -8,7 +8,7 @@ permissions:
   contents: write
 
 jobs:
-  analyze:
+  extract:
     runs-on: ubuntu-latest
 
     steps:
@@ -17,145 +17,79 @@ jobs:
         with:
           ref: main
 
-      - name: Download dump.cs
+      - name: Download script.json
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           mkdir -p output results
           gh release download Chatgbt \
             --repo ahmedgwil550-afk/dump-analysis \
-            --pattern "dump.cs" \
+            --pattern "script.json" \
             --dir output
-          test -s output/dump.cs
-          ls -lh output/dump.cs
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Extract exact GameFacade class
+          test -s output/script.json
+          ls -lh output/script.json
+
+      - name: Extract method addresses
         run: |
           python3 - <<'PY'
-          from pathlib import Path
+          import json
           import re
+          from pathlib import Path
 
-          source = Path("output/dump.cs")
-          destination = Path("results/GameFacade-correct.txt")
+          source = Path("output/script.json")
+          destination = Path("results/Transform-Component-GetHead.txt")
 
-          lines = source.read_text(
-              encoding="utf-8", errors="replace"
-          ).splitlines()
+          print("Reading script.json...")
 
-          targets = [
-              "CurrentLocalPlayer",
-              "GetLocalPlayerOrObServer",
-              "CurrentLocalPlayerWithPending",
-              "GetLocalDeadGhostOwnerPlayer",
-              "GetViewingDeadGhostOwnerPlayer",
-              "GetLocalPlayerOrObserverTarget",
-              "GetReplayOrKillCamViewPlayer",
-              "CurrentCameraControllerManager",
-              "LocalPlayerUserID",
-          ]
+          with source.open("r", encoding="utf-8") as f:
+              data = json.load(f)
 
-          # Exact class name only. Excludes GameFacade.<>c__DisplayClass...
-          pattern = re.compile(
-              r'\bclass\s+GameFacade(?=\s|:|\{|<)'
+          methods = data.get("ScriptMethod", [])
+
+          if not isinstance(methods, list):
+              raise TypeError("ScriptMethod is not a list")
+
+          want = re.compile(
+              r'\$\$(get_position|set_position|get_rotation|'
+              r'set_rotation|get_transform|GetHead|IsVisible|'
+              r'get_main|WorldToViewportPoint)$',
+              re.IGNORECASE
           )
 
-          declarations = [
-              i for i, line in enumerate(lines)
-              if pattern.search(line)
-          ]
+          results = []
+
+          for method in methods:
+              name = method.get("Name", "")
+
+              if want.search(name):
+                  address = method.get("Address", 0)
+
+                  try:
+                      address_hex = f"0x{int(address):X}"
+                  except (TypeError, ValueError):
+                      address_hex = str(address)
+
+                  results.append(
+                      f"{name} = {address_hex} | Decimal: {address}"
+                  )
+
+          results.sort()
 
           output = [
-              "GAMEFACADE EXACT CLASS ANALYSIS",
-              f"Total dump lines: {len(lines)}",
-              f"Exact GameFacade declarations found: {len(declarations)}",
+              "TRANSFORM / COMPONENT / GETHEAD METHOD ANALYSIS",
+              f"Total ScriptMethod entries: {len(methods)}",
+              f"Matched methods: {len(results)}",
               "",
           ]
 
-          def find_class_end(start):
-              opening = None
+          output.extend(results)
 
-              for i in range(start, min(start + 40, len(lines))):
-                  if "{" in lines[i]:
-                      opening = i
-                      break
-
-              if opening is None:
-                  return min(start + 5000, len(lines) - 1)
-
-              depth = 0
-              for i in range(opening, len(lines)):
-                  depth += lines[i].count("{")
-                  depth -= lines[i].count("}")
-
-                  if i > opening and depth == 0:
-                      return i
-
-              return len(lines) - 1
-
-          if not declarations:
-              output.append(
-                  "ERROR: Exact GameFacade class declaration not found."
-              )
+          if not results:
+              output.append("No matching methods found.")
               output.append("")
-              output.append("GLOBAL MATCHES:")
-              for i, line in enumerate(lines):
-                  if any(name in line for name in targets):
-                      output.append(f"LINE {i + 1}: {line.strip()}")
-                      for j in range(max(0, i - 4), min(len(lines), i + 8)):
-                          output.append(f"{j + 1}: {lines[j]}")
-                      output.append("")
-          else:
-              for number, class_start in enumerate(declarations, 1):
-                  class_end = find_class_end(class_start)
-
-                  output.append("=" * 65)
-                  output.append(
-                      f"EXACT GameFacade CLASS #{number}"
-                  )
-                  output.append(
-                      f"Class declaration line: {class_start + 1}"
-                  )
-                  output.append(
-                      f"Class end line: {class_end + 1}"
-                  )
-                  output.append("")
-                  output.append("DECLARATION:")
-                  output.append(lines[class_start])
-                  output.append("")
-                  output.append("MATCHED METHODS AND FIELDS:")
-
-                  matches = [
-                      i for i in range(class_start, class_end + 1)
-                      if any(name in lines[i] for name in targets)
-                  ]
-
-                  if not matches:
-                      output.append(
-                          "No requested names found in this class."
-                      )
-                      output.append("")
-                      continue
-
-                  ranges = []
-                  for i in matches:
-                      start = max(class_start, i - 8)
-                      end = min(class_end, i + 15)
-
-                      if ranges and start <= ranges[-1][1] + 1:
-                          ranges[-1] = (
-                              ranges[-1][0],
-                              max(ranges[-1][1], end)
-                          )
-                      else:
-                          ranges.append((start, end))
-
-                  for start, end in ranges:
-                      output.append("")
-                      output.append(
-                          f"----- dump.cs lines {start + 1}-{end + 1} -----"
-                      )
-                      for i in range(start, end + 1):
-                          output.append(f"{i + 1}: {lines[i]}")
+              output.append("Available JSON root keys:")
+              output.extend(str(k) for k in data.keys())
 
           destination.parent.mkdir(parents=True, exist_ok=True)
           destination.write_text(
@@ -164,8 +98,7 @@ jobs:
           )
 
           print(f"Created: {destination}")
-          print(f"Exact declarations: {len(declarations)}")
-          print(f"Output lines: {len(output)}")
+          print(f"Matched methods: {len(results)}")
           PY
 
       - name: Commit results
@@ -173,18 +106,18 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add results/GameFacade-correct.txt
+          git add results/Transform-Component-GetHead.txt
 
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "Fix exact GameFacade extraction"
+            git commit -m "Extract Transform and GetHead method addresses"
             git push origin main
           fi
 
-      - name: Upload analysis artifact
+      - name: Upload result artifact
         uses: actions/upload-artifact@v4
         with:
-          name: GameFacade-analysis
-          path: results/GameFacade-correct.txt
+          name: Transform-Component-GetHead
+          path: results/Transform-Component-GetHead.txt
           if-no-files-found: error
