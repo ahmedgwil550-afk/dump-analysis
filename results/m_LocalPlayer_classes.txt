@@ -1,0 +1,30 @@
+LINE 376620 | CLASS: AutoPickUpHelper
+FIELD: private Player m_LocalPlayer; // 0x38
+
+LINE 426019 | CLASS: UIHudFootballGameMiniMapController
+FIELD: private Player m_LocalPlayer; // 0xB0
+
+LINE 785574 | CLASS: UIHudFloatingLandMiniMapController
+FIELD: private Player m_localPlayer; // 0xC0
+
+LINE 785640 | CLASS: UIHudFloatingLandProgressBarController
+FIELD: private Player m_localPlayer; // 0xC8
+
+LINE 785729 | CLASS: UIHudFloatingLandWaitController
+FIELD: private Player m_localPlayer; // 0xB8
+
+LINE 786405 | CLASS: UIHudFootballMatchMiniMapController
+FIELD: private Player m_LocalPlayer; // 0xB0
+
+LINE 946572 | CLASS: DetectorMapObjectModel
+FIELD: private Player m_LocalPlayer; // 0x18
+
+LINE 946888 | CLASS: SearchMapObject
+FIELD: private Player m_LocalPlayer; // 0x10
+
+LINE 1229501 | CLASS: UIHudVehicleDriverFireController
+FIELD: private Player m_LocalPlayer; // 0xF8
+
+LINE 1242223 | CLASS: ParticleEffectInRoomController
+FIELD: private Player m_LocalPlayer; // 0x30
+

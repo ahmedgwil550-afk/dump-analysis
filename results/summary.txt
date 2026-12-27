@@ -1,5 +1,5 @@
-Total dump lines: 2173296
-Matched class definitions: 176
+Total lines: 2173296
+Matched classes: 176
 
 GameFacade: line 360676
 GameFacade: line 360707
