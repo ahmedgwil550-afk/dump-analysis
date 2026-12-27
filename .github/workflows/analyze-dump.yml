@@ -1,5 +1,5 @@
 
-name: Analyze IL2CPP Dump
+name: Analyze Player Health Team Transform
 
 on:
   workflow_dispatch:
@@ -14,376 +14,64 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-        with:
-          ref: main
-          fetch-depth: 0
 
-      - name: Download dump.cs
+      - name: Download dump.cs and script.json
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          mkdir -p output results
+
           gh release download Chatgbt \
-            --repo "${{ github.repository }}" \
+            --repo ahmedgwil550-afk/dump-analysis \
             --pattern "dump.cs" \
-            --dir .
+            --pattern "script.json" \
+            --dir output
 
-      - name: Analyze dump.cs
+      - name: Check downloaded files
         run: |
-          mkdir -p results
+          ls -lh output/
+          test -f output/dump.cs
+          test -f output/script.json
 
-          cat > analyze.py <<'PY'
-          import re
-          from pathlib import Path
+      - name: Search Player fields
+        run: |
+          {
+            echo "===== PLAYER HEALTH / TEAM / TRANSFORM ====="
 
-          print("Reading dump.cs...")
+            grep -n -A 300 "class Player :" output/dump.cs \
+              | grep -E "Health|Hp|Team|Transform|MainCameraTransform|0x460|0x710|IsDead|IsAlive" \
+              | head -60 || true
 
-          lines = Path("dump.cs").read_text(
-              encoding="utf-8",
-              errors="replace"
-          ).splitlines()
+          } > results/player-fields.txt
 
-          class_pattern = re.compile(
-              r'\b(?:class|struct)\s+([A-Za-z_]\w*)'
-          )
+      - name: Search Player methods in script.json
+        run: |
+          {
+            echo "===== PLAYER HEALTH / TEAM / TRANSFORM RVA ====="
 
-          declarations = []
+            grep -nE '"Name": "Player\$\$(get_|set_)?(Health|Hp|Team|Transform|IsDead|IsAlive)' \
+              output/script.json | head -30 || true
 
-          for i, line in enumerate(lines):
-              match = class_pattern.search(line)
-              if match:
-                  declarations.append((i, match.group(1)))
+          } > results/player-methods.txt
 
-          def extract_block(start):
-              depth = 0
-              opened = False
+      - name: Search GameFacade methods
+        run: |
+          {
+            echo "===== GAMEFACADE RVA ====="
 
-              for j in range(start, len(lines)):
-                  depth += lines[j].count("{")
-                  depth -= lines[j].count("}")
+            grep -nE '"Name": "GameFacade\$\$(CurrentLocalPlayer|CurrentCameraControllerManager)' \
+              output/script.json | head -20 || true
 
-                  if "{" in lines[j]:
-                      opened = True
+          } > results/gamefacade-methods.txt
 
-                  if opened and depth == 0:
-                      return lines[start:j+1]
-
-              return lines[start:]
-
-          # Target classes
-          targets = {
-              "Player",
-              "Transform",
-              "FollowCamera",
-              "CameraControllerBase",
-              "FreeCamera",
-              "FreeViewCamera",
-              "CameraControllerManager",
-              "GameFacade",
-              "PlayerManager",
-              "Room",
-              "AutoPickUpHelper",
-          }
-
-          classes = []
-
-          for start, name in declarations:
-              if name in targets:
-                  classes.append(
-                      (name, start + 1, extract_block(start))
-                  )
-
-          # 1. Full target class definitions
-          with open("results/classes.txt", "w") as f:
-              for name, line_no, block in classes:
-                  f.write(
-                      f"\n{'='*65}\n"
-                      f"CLASS: {name} | LINE: {line_no}\n"
-                      f"{'='*65}\n"
-                  )
-                  f.write("\n".join(block) + "\n")
-
-          # 2. Fields and offsets
-          with open("results/fields.txt", "w") as f:
-              for name, line_no, block in classes:
-                  for line in block:
-                      if "// Offset:" in line:
-                          f.write(
-                              f"[{name}] {line.strip()}\n"
-                          )
-
-          # 3. Methods
-          with open("results/methods.txt", "w") as f:
-              for name, line_no, block in classes:
-                  for k, line in enumerate(block):
-                      if "// RVA:" in line:
-                          f.write(f"\n[{name}]\n")
-                          f.write(line.strip() + "\n")
-
-                          for next_line in block[k+1:k+5]:
-                              if next_line.strip():
-                                  f.write(
-                                      next_line.strip() + "\n"
-                                  )
-                                  break
-
-          # 4. All m_LocalPlayer references
-          with open("results/m_LocalPlayer.txt", "w") as f:
-              for i, line in enumerate(lines):
-                  if re.search(
-                      r'\bm_LocalPlayer\b|\bm_localPlayer\b',
-                      line
-                  ):
-                      f.write(
-                          f"LINE {i+1}: {line.strip()}\n"
-                      )
-
-          # 5. All Player field references
-          with open("results/player_references.txt", "w") as f:
-              for i, line in enumerate(lines):
-                  if re.search(
-                      r'\bPlayer\s+\w+\s*;',
-                      line
-                  ):
-                      f.write(
-                          f"LINE {i+1}: {line.strip()}\n"
-                      )
-
-          # 6. Camera references
-          camera_pattern = re.compile(
-              r'ViewMatrix|WorldToScreen|WorldToViewport|'
-              r'FollowCamera|CameraController|'
-              r'\bTransform\b|TargetCamera|CachedCamera',
-              re.IGNORECASE
-          )
-
-          with open(
-              "results/camera_references.txt", "w"
-          ) as f:
-              for i, line in enumerate(lines):
-                  if camera_pattern.search(line):
-                      f.write(
-                          f"LINE {i+1}: {line.strip()}\n"
-                      )
-
-          # 7. Focused Player and AutoPickUpHelper analysis
-          focused_pattern = re.compile(
-              r'Camera|Transform|ViewMatrix|Follow|'
-              r'm_LocalPlayer|m_localPlayer|'
-              r'TargetEntity|TargetCamera|'
-              r'CachedCamera|WorldToScreen',
-              re.IGNORECASE
-          )
-
-          with open(
-              "results/Player_camera_analysis.txt", "w"
-          ) as f:
-              for start, name in declarations:
-                  if name not in {
-                      "Player",
-                      "AutoPickUpHelper"
-                  }:
-                      continue
-
-                  block = extract_block(start)
-
-                  f.write(
-                      f"\n{'='*60}\n"
-                      f"CLASS: {name} | LINE: {start+1}\n"
-                      f"{'='*60}\n"
-                  )
-
-                  found = False
-
-                  for k, line in enumerate(block):
-                      if focused_pattern.search(line):
-                          found = True
-
-                          f.write(
-                              f"\nLINE {start+k+1}: "
-                              f"{line.strip()}\n"
-                          )
-
-                          for n in range(
-                              max(0, k-2),
-                              min(len(block), k+3)
-                          ):
-                              if n != k:
-                                  f.write(
-                                      f"    {block[n].strip()}\n"
-                                  )
-
-                  if not found:
-                      f.write(
-                          "No camera-related members found.\n"
-                      )
-
-          # 8. Compact camera report
-          report_pattern = re.compile(
-              r'\bclass\s+Player\b|'
-              r'\bstruct\s+Player\b|'
-              r'\bm_LocalPlayer\b|'
-              r'\bm_localPlayer\b|'
-              r'\bFollowCamera\b|'
-              r'\bCameraControllerManager\b|'
-              r'\bCameraControllerBase\b|'
-              r'\bCurrentCameraController\b|'
-              r'\bSetCurrentTargetEntity\b|'
-              r'\bViewMatrix\b|'
-              r'\bWorldToScreen\b|'
-              r'\bTargetCamera\b|'
-              r'\bTransform\b',
-              re.IGNORECASE
-          )
-
-          hits = []
-
-          for i, line in enumerate(lines):
-              if report_pattern.search(line):
-                  hits.append(i)
-
-          selected = set()
-
-          for i in hits:
-              for j in range(
-                  max(0, i-3),
-                  min(len(lines), i+4)
-              ):
-                  selected.add(j)
-
-          selected = sorted(selected)[:250]
-
-          with open("results/compact_report.txt", "w") as f:
-              f.write("COMPACT CAMERA REPORT\n")
-              f.write(f"Total matching lines: {len(hits)}\n")
-              f.write(f"Total dump lines: {len(lines)}\n\n")
-
-              previous = -2
-
-              for i in selected:
-                  if i > previous + 1:
-                      f.write("\n...\n")
-
-                  f.write(f"{i+1}: {lines[i]}\n")
-                  previous = i
-
-          # 9. Exact important classes report
-          important_targets = {
-              "Player",
-              "FollowCamera",
-              "CameraControllerBase",
-              "CameraControllerManager",
-              "FreeCamera",
-              "FreeViewCamera",
-              "GameFacade",
-              "PlayerManager",
-              "AutoPickUpHelper",
-          }
-
-          important_pattern = re.compile(
-              r'Player|Camera|Transform|ViewMatrix|'
-              r'Follow|LocalPlayer|TargetEntity|'
-              r'WorldToScreen',
-              re.IGNORECASE
-          )
-
-          with open(
-              "results/important_classes.txt", "w"
-          ) as out:
-
-              for start, name in declarations:
-                  if name not in important_targets:
-                      continue
-
-                  block = extract_block(start)
-
-                  out.write(
-                      f"\n{'='*55}\n"
-                      f"CLASS: {name} | LINE: {start+1}\n"
-                      f"{'='*55}\n"
-                  )
-
-                  for k, line in enumerate(block):
-                      if (
-                          "// Fields" in line
-                          or "// Methods" in line
-                          or important_pattern.search(line)
-                      ):
-                          out.write(
-                              f"{start+k+1}: {line}\n"
-                          )
-
-          # 10. Context around all m_LocalPlayer occurrences
-          with open(
-              "results/local_player_context.txt", "w"
-          ) as out:
-
-              occurrences = []
-
-              for i, line in enumerate(lines):
-                  if re.search(
-                      r'\bm_LocalPlayer\b|\bm_localPlayer\b',
-                      line
-                  ):
-                      occurrences.append(i)
-
-              out.write(
-                  f"Total occurrences: {len(occurrences)}\n"
-              )
-
-              for i in occurrences:
-                  out.write(
-                      f"\n--- LINE {i+1} ---\n"
-                  )
-
-                  for j in range(
-                      max(0, i-12),
-                      min(len(lines), i+13)
-                  ):
-                      out.write(
-                          f"{j+1}: {lines[j]}\n"
-                      )
-
-          # 11. Summary
-          with open("results/summary.txt", "w") as f:
-              f.write(
-                  f"Total dump lines: {len(lines)}\n"
-              )
-              f.write(
-                  f"Total class declarations: "
-                  f"{len(declarations)}\n"
-              )
-              f.write(
-                  f"Matched target classes: {len(classes)}\n"
-              )
-              f.write(
-                  f"Camera matching lines: {len(hits)}\n"
-              )
-              f.write(
-                  f"m_LocalPlayer occurrences: "
-                  f"{len(occurrences)}\n\n"
-              )
-
-              for name, line_no, block in classes:
-                  f.write(
-                      f"{name}: line {line_no}\n"
-                  )
-
-          print("Analysis completed successfully.")
-          print("Total lines:", len(lines))
-          print("Target classes:", len(classes))
-          print("Camera matches:", len(hits))
-          print("LocalPlayer occurrences:", len(occurrences))
-          PY
-
-          python3 analyze.py
-
-      - name: Commit analysis results
+      - name: Save results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add results/
 
-          git commit -m "Generate complete IL2CPP analysis reports" || echo "No changes"
-
-          git push origin main
+          if ! git diff --cached --quiet; then
+            git commit -m "Add Player Health Team Transform analysis"
+            git push
+          fi
