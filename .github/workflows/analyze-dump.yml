@@ -1,5 +1,5 @@
 
-name: Analyze Player Health Team Transform
+name: Deep Player Analysis
 
 on:
   workflow_dispatch:
@@ -15,7 +15,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Download dump.cs and script.json
+      - name: Download dump files
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -27,44 +27,207 @@ jobs:
             --pattern "script.json" \
             --dir output
 
-      - name: Check downloaded files
-        run: |
           ls -lh output/
-          test -f output/dump.cs
-          test -f output/script.json
+          test -s output/dump.cs
+          test -s output/script.json
 
-      - name: Search Player fields
+      - name: Analyze Player and Transform
         run: |
-          {
-            echo "===== PLAYER HEALTH / TEAM / TRANSFORM ====="
+          cat > analyze.py <<'PY'
+          import re
+          from pathlib import Path
 
-            grep -n -A 300 "class Player :" output/dump.cs \
-              | grep -E "Health|Hp|Team|Transform|MainCameraTransform|0x460|0x710|IsDead|IsAlive" \
-              | head -60 || true
+          dump_path = Path("output/dump.cs")
+          script_path = Path("output/script.json")
+          out = Path("results")
+          out.mkdir(exist_ok=True)
 
-          } > results/player-fields.txt
+          dump = dump_path.read_text(
+              encoding="utf-8", errors="replace"
+          ).splitlines()
 
-      - name: Search Player methods in script.json
-        run: |
-          {
-            echo "===== PLAYER HEALTH / TEAM / TRANSFORM RVA ====="
+          # -----------------------------------------
+          # 1. Player class and its fields
+          # -----------------------------------------
 
-            grep -nE '"Name": "Player\$\$(get_|set_)?(Health|Hp|Team|Transform|IsDead|IsAlive)' \
-              output/script.json | head -30 || true
+          player_pattern = re.compile(
+              r'\bclass\s+Player\s*:',
+              re.IGNORECASE
+          )
 
-          } > results/player-methods.txt
+          keyword_pattern = re.compile(
+              r'health|hp|dead|alive|shield|armor|'
+              r'transform|position|head|bone|entity|'
+              r'maincameratransform',
+              re.IGNORECASE
+          )
 
-      - name: Search GameFacade methods
-        run: |
-          {
-            echo "===== GAMEFACADE RVA ====="
+          player_blocks = []
+          player_fields = []
+          declarations = []
 
-            grep -nE '"Name": "GameFacade\$\$(CurrentLocalPlayer|CurrentCameraControllerManager)' \
-              output/script.json | head -20 || true
+          for i, line in enumerate(dump):
+              if player_pattern.search(line):
+                  declarations.append(
+                      f"LINE {i+1}: {line.strip()}"
+                  )
 
-          } > results/gamefacade-methods.txt
+                  block = dump[i:i+601]
+                  player_blocks.extend(
+                      [f"\n===== PLAYER CLASS AT LINE {i+1} ====="]
+                      + block
+                  )
 
-      - name: Save results
+                  for j, item in enumerate(block):
+                      if keyword_pattern.search(item):
+                          player_fields.append(
+                              f"LINE {i+j+1}: {item.strip()}"
+                          )
+
+          (out / "player-class-declarations.txt").write_text(
+              "\n".join(declarations) if declarations
+              else "NO Player class declaration found.",
+              encoding="utf-8"
+          )
+
+          (out / "player-fields.txt").write_text(
+              "\n".join(player_fields) if player_fields
+              else "No matching fields found in Player class.",
+              encoding="utf-8"
+          )
+
+          (out / "player-full-excerpt.txt").write_text(
+              "\n".join(player_blocks) if player_blocks
+              else "No Player class found.",
+              encoding="utf-8"
+          )
+
+          # -----------------------------------------
+          # 2. Player / Entity / Character classes
+          # -----------------------------------------
+
+          class_pattern = re.compile(
+              r'\bclass\s+([A-Za-z0-9_]*'
+              r'(?:Player|Entity|Hero|Character|Avatar)'
+              r'[A-Za-z0-9_]*)\s*:',
+              re.IGNORECASE
+          )
+
+          classes = []
+
+          for i, line in enumerate(dump):
+              match = class_pattern.search(line)
+              if match:
+                  classes.append(
+                      f"LINE {i+1}: {line.strip()}"
+                  )
+
+          (out / "player-related-classes.txt").write_text(
+              "\n".join(classes) if classes
+              else "No matching player-related classes found.",
+              encoding="utf-8"
+          )
+
+          # -----------------------------------------
+          # 3. Search script.json names
+          # -----------------------------------------
+
+          facade_pattern = re.compile(
+              r'GameFacade|PlayerManager|Room|MatchGame|'
+              r'PlayerList|AllPlayer|GetPlayer|'
+              r'LocalPlayer|CurrentLocalPlayer',
+              re.IGNORECASE
+          )
+
+          transform_pattern = re.compile(
+              r'Transform.*(get_position|get_localPosition|'
+              r'get_localToWorldMatrix|TransformPoint)'
+              r'|Transform\$\$',
+              re.IGNORECASE
+          )
+
+          player_method_pattern = re.compile(
+              r'Player.*(Health|Hp|Team|Transform|'
+              r'IsDead|IsAlive)',
+              re.IGNORECASE
+          )
+
+          facade_results = []
+          transform_results = []
+          player_method_results = []
+
+          with script_path.open(
+              "r", encoding="utf-8", errors="replace"
+          ) as f:
+
+              for line_number, line in enumerate(f, 1):
+                  names = re.findall(
+                      r'"Name"\s*:\s*"([^"]+)"',
+                      line
+                  )
+
+                  for name in names:
+                      entry = f"LINE {line_number}: {name}"
+
+                      if facade_pattern.search(name):
+                          facade_results.append(entry)
+
+                      if transform_pattern.search(name):
+                          transform_results.append(entry)
+
+                      if player_method_pattern.search(name):
+                          player_method_results.append(entry)
+
+          (out / "gamefacade-methods.txt").write_text(
+              "\n".join(facade_results) if facade_results
+              else "No matching GameFacade/player-list names found.",
+              encoding="utf-8"
+          )
+
+          (out / "transform-methods.txt").write_text(
+              "\n".join(transform_results) if transform_results
+              else "No matching Transform methods found.",
+              encoding="utf-8"
+          )
+
+          (out / "player-methods.txt").write_text(
+              "\n".join(player_method_results) if player_method_results
+              else "No matching Player methods found.",
+              encoding="utf-8"
+          )
+
+          # -----------------------------------------
+          # 4. Summary
+          # -----------------------------------------
+
+          summary = [
+              f"Player class declarations: {len(declarations)}",
+              f"Player field matches: {len(player_fields)}",
+              f"Player-related classes: {len(classes)}",
+              f"GameFacade/player-list names: {len(facade_results)}",
+              f"Transform methods: {len(transform_results)}",
+              f"Player methods: {len(player_method_results)}",
+          ]
+
+          (out / "SUMMARY.txt").write_text(
+              "\n".join(summary),
+              encoding="utf-8"
+          )
+
+          print("\n".join(summary))
+          PY
+
+          python3 analyze.py
+
+      - name: Upload results as workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: player-analysis-results
+          path: results/
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Commit results to repository
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -72,6 +235,6 @@ jobs:
           git add results/
 
           if ! git diff --cached --quiet; then
-            git commit -m "Add Player Health Team Transform analysis"
+            git commit -m "Deep Player and Transform analysis"
             git push
           fi
