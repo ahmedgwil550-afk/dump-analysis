@@ -17,20 +17,19 @@ jobs:
         with:
           ref: main
 
-      - name: Download dump.cs from Release
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Download dump.cs
         run: |
           mkdir -p output results
           gh release download Chatgbt \
             --repo ahmedgwil550-afk/dump-analysis \
             --pattern "dump.cs" \
             --dir output
-
           test -s output/dump.cs
           ls -lh output/dump.cs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Extract GameFacade definitions
+      - name: Extract exact GameFacade class
         run: |
           python3 - <<'PY'
           from pathlib import Path
@@ -55,75 +54,88 @@ jobs:
               "LocalPlayerUserID",
           ]
 
-          # Locate the actual C# GameFacade class declaration.
-          class_start = None
-          for i, line in enumerate(lines):
-              if re.search(r"\bclass\s+GameFacade\b", line):
-                  class_start = i
-                  break
+          # Exact class name only. Excludes GameFacade.<>c__DisplayClass...
+          pattern = re.compile(
+              r'\bclass\s+GameFacade(?=\s|:|\{|<)'
+          )
 
-          output = []
-          output.append("GAMEFACADE ANALYSIS FROM dump.cs")
-          output.append(f"Total dump lines: {len(lines)}")
-          output.append("")
+          declarations = [
+              i for i, line in enumerate(lines)
+              if pattern.search(line)
+          ]
 
-          if class_start is None:
-              output.append("ERROR: GameFacade class declaration was not found.")
-              output.append("")
-              output.append("Global matches for requested names:")
-              for i, line in enumerate(lines):
-                  if any(name in line for name in targets):
-                      output.append(f"LINE {i + 1}: {line.strip()}")
-          else:
-              # Find the end of the class using brace counting.
+          output = [
+              "GAMEFACADE EXACT CLASS ANALYSIS",
+              f"Total dump lines: {len(lines)}",
+              f"Exact GameFacade declarations found: {len(declarations)}",
+              "",
+          ]
+
+          def find_class_end(start):
               opening = None
-              for i in range(class_start, min(class_start + 30, len(lines))):
+
+              for i in range(start, min(start + 40, len(lines))):
                   if "{" in lines[i]:
                       opening = i
                       break
 
               if opening is None:
-                  class_end = min(class_start + 5000, len(lines) - 1)
-              else:
-                  depth = 0
-                  class_end = len(lines) - 1
-                  started = False
+                  return min(start + 5000, len(lines) - 1)
 
-                  for i in range(opening, len(lines)):
-                      depth += lines[i].count("{")
-                      depth -= lines[i].count("}")
+              depth = 0
+              for i in range(opening, len(lines)):
+                  depth += lines[i].count("{")
+                  depth -= lines[i].count("}")
 
-                      if depth > 0:
-                          started = True
+                  if i > opening and depth == 0:
+                      return i
 
-                      if started and depth == 0:
-                          class_end = i
-                          break
+              return len(lines) - 1
 
+          if not declarations:
               output.append(
-                  f"GameFacade declaration: line {class_start + 1}"
-              )
-              output.append(
-                  f"GameFacade class range: {class_start + 1}-{class_end + 1}"
+                  "ERROR: Exact GameFacade class declaration not found."
               )
               output.append("")
-              output.append("CLASS DECLARATION:")
-              output.extend(
-                  f"{i + 1}: {lines[i]}"
-                  for i in range(class_start, min(opening + 1 if opening else class_start + 1, len(lines)))
-              )
-              output.append("")
-              output.append("MATCHED METHODS AND FIELDS:")
+              output.append("GLOBAL MATCHES:")
+              for i, line in enumerate(lines):
+                  if any(name in line for name in targets):
+                      output.append(f"LINE {i + 1}: {line.strip()}")
+                      for j in range(max(0, i - 4), min(len(lines), i + 8)):
+                          output.append(f"{j + 1}: {lines[j]}")
+                      output.append("")
+          else:
+              for number, class_start in enumerate(declarations, 1):
+                  class_end = find_class_end(class_start)
 
-              matches = []
-              for i in range(class_start, class_end + 1):
-                  if any(name in lines[i] for name in targets):
-                      matches.append(i)
+                  output.append("=" * 65)
+                  output.append(
+                      f"EXACT GameFacade CLASS #{number}"
+                  )
+                  output.append(
+                      f"Class declaration line: {class_start + 1}"
+                  )
+                  output.append(
+                      f"Class end line: {class_end + 1}"
+                  )
+                  output.append("")
+                  output.append("DECLARATION:")
+                  output.append(lines[class_start])
+                  output.append("")
+                  output.append("MATCHED METHODS AND FIELDS:")
 
-              if not matches:
-                  output.append("No requested names found inside GameFacade.")
-              else:
-                  # Include nearby lines and merge overlapping ranges.
+                  matches = [
+                      i for i in range(class_start, class_end + 1)
+                      if any(name in lines[i] for name in targets)
+                  ]
+
+                  if not matches:
+                      output.append(
+                          "No requested names found in this class."
+                      )
+                      output.append("")
+                      continue
+
                   ranges = []
                   for i in matches:
                       start = max(class_start, i - 8)
@@ -146,13 +158,17 @@ jobs:
                           output.append(f"{i + 1}: {lines[i]}")
 
           destination.parent.mkdir(parents=True, exist_ok=True)
-          destination.write_text("\n".join(output) + "\n", encoding="utf-8")
+          destination.write_text(
+              "\n".join(output) + "\n",
+              encoding="utf-8"
+          )
 
           print(f"Created: {destination}")
+          print(f"Exact declarations: {len(declarations)}")
           print(f"Output lines: {len(output)}")
           PY
 
-      - name: Save results to repository
+      - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -160,13 +176,13 @@ jobs:
           git add results/GameFacade-correct.txt
 
           if git diff --cached --quiet; then
-            echo "No changes to save."
+            echo "No changes to commit."
           else
-            git commit -m "Extract GameFacade definitions from dump.cs"
+            git commit -m "Fix exact GameFacade extraction"
             git push origin main
           fi
 
-      - name: Upload result as downloadable artifact
+      - name: Upload analysis artifact
         uses: actions/upload-artifact@v4
         with:
           name: GameFacade-analysis
