@@ -1,0 +1,6 @@
+===== PLAYER HEALTH / TEAM / TRANSFORM =====
+1302380-	public static Player.IFOHMGLFMCJ m_PlayerTeamShieldEvt; // 0x20
+1302406-	public static Player.PNMKAFJOPBC PlayerChangeTeamEvt; // 0xF0
+1302480-	public Transform MainCameraTransform; // 0x460
+1302490-	public uint TeamModeID; // 0x4AC
+1302559-	public Vector3 TeamMapMark; // 0x5A4
