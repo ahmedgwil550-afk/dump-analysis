@@ -1,0 +1,770 @@
+LINE 252: public class AvatarLookAtData : CSVBaseData // TypeDefIndex: 8
+LINE 299: public class AvatarTransformData : CSVBaseData // TypeDefIndex: 11
+LINE 2623: public class FollowPlayerComopent : MonoBehaviour // TypeDefIndex: 113
+LINE 2877: public class IceWallCrossHairAvoidPlayerColliders : MonoBehaviour // TypeDefIndex: 122
+LINE 3493: public class PlayerRoundSpawnPoints : MonoBehaviour // TypeDefIndex: 152
+LINE 3513: public class PlayerSpawnPoint : MonoBehaviour // TypeDefIndex: 153
+LINE 3949: public class AllPlayerSpawnPointManager : MonoBehaviour // TypeDefIndex: 178
+LINE 3974: public class PlayerNameIcon : MonoBehaviour // TypeDefIndex: 180
+LINE 6732: public class GhostShadowEffectPlayer : MonoBehaviour // TypeDefIndex: 292
+LINE 6889: public class AvatarExtraAmbient : MonoBehaviour // TypeDefIndex: 297
+LINE 7173: public class PlayerBountyWaitingSpawnRegion : PlayerSpawnRegion // TypeDefIndex: 314
+LINE 7187: public class PlayerSoundAndEffectTrigger : MonoBehaviour // TypeDefIndex: 315
+LINE 7209: public class PlayerSpawnRegion : MonoBehaviour // TypeDefIndex: 316
+LINE 7264: public class TCDefendPlayers : MonoBehaviour // TypeDefIndex: 321
+LINE 11251: public class PlayerColliderChecker : MonoBehaviour // TypeDefIndex: 447
+LINE 13030: public class UIHUDWereWolvesPlayerResultItem : MonoBehaviour // TypeDefIndex: 496
+LINE 13085: public class EmoteAvatarTouchHandler : MonoBehaviour // TypeDefIndex: 497
+LINE 14847: public class UnityVideoPlayer : ICustomVideoPlayer // TypeDefIndex: 548
+LINE 32412: public class DynamicCharacterAvatar : UmaAvatarWithSlots<UMATextRecipe>, IUmaAvatar, IUmaAvatarWithSlots, IUmaAvatarBase // TypeDefIndex: 1057
+LINE 32629: public class DynamicCharacterSystem : DynamicCharacterSystemBase // TypeDefIndex: 1058
+LINE 32771: public class DynamicCharacterSystemBase : MonoBehaviour // TypeDefIndex: 1063
+LINE 34609: public abstract class UMAAvatarBase : MonoBehaviour, IUmaAvatarBase // TypeDefIndex: 1114
+LINE 38202: public class UmaAvatarSimple : UMAAvatarBase, IUmaAvatar, IUmaAvatarWithSlots, IUmaAvatarBase // TypeDefIndex: 1192
+LINE 173020: public class AvatarSkillSlot : IMessage // TypeDefIndex: 6642
+LINE 173082: public class AvatarProfile : IMessage // TypeDefIndex: 6645
+LINE 201053: public class CSGetHideAvatarRes : IMessage // TypeDefIndex: 8062
+LINE 201089: public class CSGetAvatarAwakenRes : IMessage // TypeDefIndex: 8064
+LINE 206477: public class CSGetNewPlayerSurveyEntranceDescRes : IMessage // TypeDefIndex: 8313
+LINE 242574: public class NewPlayerSurveyEntranceDesc : IMessage // TypeDefIndex: 10276
+LINE 245002: public class AvatarAwaken : IMessage // TypeDefIndex: 10358
+LINE 245126: public class AvatarProficiencyLevelDesc : IMessage // TypeDefIndex: 10363
+LINE 245145: public class AvatarProficiencyRewardDesc : IMessage // TypeDefIndex: 10364
+LINE 245168: public class AvatarJumpDesc : IMessage // TypeDefIndex: 10365
+LINE 245199: public class AvatarNewDesc : IMessage // TypeDefIndex: 10366
+LINE 248785: public class ReturnPlayerConfigDesc : IMessage // TypeDefIndex: 10473
+LINE 258395: public class NewPlayerUnlockFeatureDesc : IMessage // TypeDefIndex: 10799
+LINE 270826: public class AvatarEffect : MonoBehaviour // TypeDefIndex: 11192
+LINE 271236: public class AvatarEffectExtralInfo : MonoBehaviour // TypeDefIndex: 11194
+LINE 271433: public class AvatarTimelineSync : MonoBehaviour // TypeDefIndex: 11197
+LINE 271517: public class AvatarTransformEffectTimelineSync : MonoBehaviour // TypeDefIndex: 11198
+LINE 271938: public class CollectionTrialPlayerPos : MonoBehaviour // TypeDefIndex: 11204
+LINE 273714: public class AvatarAttributesInfoData : CSVBaseData // TypeDefIndex: 11249
+LINE 273776: public class AvatarHDRecipeData : CSVBaseData // TypeDefIndex: 11251
+LINE 273801: public class AvatarInvisbleData : CSVBaseData, IGetId // TypeDefIndex: 11252
+LINE 273836: public class AvatarKeyWord : CSVBaseData, IGetId // TypeDefIndex: 11253
+LINE 273871: public class AvatarProfileData : CsvDataIndexedReading, IGetId // TypeDefIndex: 11254
+LINE 274111: public class AvatarRecipeMappingData : CSVBaseData // TypeDefIndex: 11255
+LINE 274155: public class AvatarSkillData : CSVBaseData // TypeDefIndex: 11257
+LINE 274345: public class AvatarSkillVoiceData : CSVBaseData, IGetId // TypeDefIndex: 11258
+LINE 274394: public class AvatarSuitData : CSVBaseData, IGetId // TypeDefIndex: 11259
+LINE 274442: public class AvatarTagData : CSVBaseData // TypeDefIndex: 11260
+LINE 274678: public class AvatarWardrobeData : CSVBaseData, IComparable<AvatarWardrobeData>, IGetId // TypeDefIndex: 11266
+LINE 276911: public class CollectionAvatarFrameData : CSVBaseData, IGetId // TypeDefIndex: 11328
+LINE 279530: public class ControlModePlayerBuffAvatarData : CSVBaseData // TypeDefIndex: 11378
+LINE 280510: public class CSSharedAvatarData : CSVBaseData, IGetId // TypeDefIndex: 11408
+LINE 284756: public class HeroicMarkData : CSVBaseData // TypeDefIndex: 11516
+LINE 290517: public class MapLayerConfigDataManager : SingletonModule<MapLayerConfigDataManager> // TypeDefIndex: 11675
+LINE 290604: public class MapLayerSpecialConfigManager : SingletonModule<MapLayerSpecialConfigManager> // TypeDefIndex: 11679
+LINE 290648: public class MapLayerSpecialConfig : CSVBaseData // TypeDefIndex: 11680
+LINE 291286: public class NameForbiddenCharacterData : CSVBaseData // TypeDefIndex: 11699
+LINE 291619: public class NewPlayerGuideData : CSVBaseData // TypeDefIndex: 11707
+LINE 291663: public class NewPlayerInGameGuideData : CSVBaseData // TypeDefIndex: 11708
+LINE 291727: public class NewPlayerLevelUpLimitTimeData : CSVBaseData // TypeDefIndex: 11709
+LINE 291758: public class NewPlayerSevenDaysAwardData : CSVBaseData // TypeDefIndex: 11710
+LINE 291788: public class NewPlayerSevenDaysData : CSVBaseData // TypeDefIndex: 11711
+LINE 291833: public class NewPlayerTargetData : CSVBaseData // TypeDefIndex: 11713
+LINE 294144: public class PlayerGameStateData : CSVBaseData, IGetId // TypeDefIndex: 11788
+LINE 294173: public class PlayerMeteoriteAirdropSkinManager : SingletonModule<PlayerMeteoriteAirdropSkinManager> // TypeDefIndex: 11789
+LINE 294199: public class PlayerMeteoriteAirdropSkin : CSVBaseData, IGetId // TypeDefIndex: 11790
+LINE 294267: public class PlayerSocialTagsData : CSVBaseData // TypeDefIndex: 11792
+LINE 294294: public class PlayerSocialTagsDataManager : SingletonModule<PlayerSocialTagsDataManager> // TypeDefIndex: 11793
+LINE 297500: public class SFRoleplayPlayerAbilityConfig : CSVBaseData, IGetId // TypeDefIndex: 11880
+LINE 298652: public class SpecialCharacterVoiceConfigData : CSVBaseData // TypeDefIndex: 11912
+LINE 304318: public class WorkshopAvatarData : CSVBaseData // TypeDefIndex: 12067
+LINE 304343: public class WorkshopAvatarSkillData : CSVBaseData // TypeDefIndex: 12068
+LINE 305682: public class WorkshopNPCAvatarRes : CSVBaseData // TypeDefIndex: 12115
+LINE 305765: public class WorkshopPlayerAnimationBaseStateData : CSVBaseData // TypeDefIndex: 12119
+LINE 305807: public class WorkShopPlayerStartTag : CSVBaseData, IGetId // TypeDefIndex: 12121
+LINE 308095: public sealed class UiBigeventSaSysPlayercardRoleActionContext : IEventContext // TypeDefIndex: 12172
+LINE 308242: internal sealed class PlayerGetOffSkateboardContext : IEventContext // TypeDefIndex: 12180
+LINE 308254: internal sealed class PlayerGetOnSkateboardContext : IEventContext // TypeDefIndex: 12181
+LINE 308488: internal sealed class PlayerGetOffVehicleContext : IEventContext // TypeDefIndex: 12195
+LINE 308502: internal sealed class PlayerGetOnVehicleContext : IEventContext // TypeDefIndex: 12196
+LINE 308637: internal sealed class LocalplayerInventoryDroppedContext : IEventContext // TypeDefIndex: 12202
+LINE 308945: internal sealed class PlayerIdentiyChangedContext : IEventContext // TypeDefIndex: 12218
+LINE 309157: internal sealed class LocalplayerKilledContext : IEventContext // TypeDefIndex: 12231
+LINE 309308: public sealed class OnPlayerInteractNpcContext : IEventContext // TypeDefIndex: 12240
+LINE 309571: internal sealed class UgcPlayerFactionquickmessageChangedContext : IEventContext // TypeDefIndex: 12256
+LINE 309723: public sealed class UiAvatarClothUpdateContext : IEventContext // TypeDefIndex: 12264
+LINE 309837: public sealed class UiAvatarUpdateContext : IEventContext // TypeDefIndex: 12271
+LINE 309852: public sealed class UiPlayerstatsChangemedhpContext : IEventContext // TypeDefIndex: 12272
+LINE 309950: public sealed class UiRushingpetsRoundplayercountContext : IEventContext // TypeDefIndex: 12278
+LINE 310015: public sealed class LocalPlayerMaxhpChangedContext : IEventContext // TypeDefIndex: 12282
+LINE 310088: public sealed class DebugPlayerSummaryContext : IEventContext // TypeDefIndex: 12286
+LINE 310225: public sealed class FaterandomRevivePosSyncLocalplayerContext : IEventContext // TypeDefIndex: 12293
+LINE 310429: internal sealed class PlayerGetOnOrOffSkateboardContext : IEventContext // TypeDefIndex: 12305
+LINE 310776: internal sealed class OnSwitchLocalPlayerContext : IEventContext // TypeDefIndex: 12321
+LINE 311013: public sealed class KillOtherPlayerContext : IEventContext // TypeDefIndex: 12335
+LINE 311033: public sealed class LocalplayerHitObjectsContext : IEventContext // TypeDefIndex: 12336
+LINE 311064: public sealed class LocalplayerHitPositionContext : IEventContext // TypeDefIndex: 12337
+LINE 311130: public sealed class LocalplayerStartMusicBeatContext : IEventContext // TypeDefIndex: 12341
+LINE 311147: internal sealed class UiSpectatorPlayerItemChangedContext : IEventContext // TypeDefIndex: 12342
+LINE 311331: public sealed class OnTtktplayerSkillChangeContext : IEventContext // TypeDefIndex: 12352
+LINE 311381: public sealed class PlayerGodStateChangedContext : IEventContext // TypeDefIndex: 12355
+LINE 311400: public sealed class PlayerKnockdownContext : IEventContext // TypeDefIndex: 12356
+LINE 311423: public sealed class UiCurrentPlayerSkillChangedContext : IEventContext // TypeDefIndex: 12357
+LINE 311437: public sealed class PlayerSkillBlowupIcewallBallExplodeContext : IEventContext // TypeDefIndex: 12358
+LINE 311578: public sealed class SFRolePlayLocalPlayerBeReaperContext : IEventContext // TypeDefIndex: 12365
+LINE 311791: public sealed class TeammateOrLocalplayerChangeToFootballContext : IEventContext // TypeDefIndex: 12377
+LINE 312010: public sealed class UgcPlayerLastCheckpointIdChangedContext : IEventContext // TypeDefIndex: 12389
+LINE 312033: public sealed class UgcPlayerNextCheckpointIdChangedContext : IEventContext // TypeDefIndex: 12390
+LINE 312071: public sealed class UiGamemissionAddHuntPlayerContext : IEventContext // TypeDefIndex: 12392
+LINE 312345: public sealed class UihudUpdateObplayernamelistContext : IEventContext // TypeDefIndex: 12407
+LINE 312434: public sealed class UiAds1v1PlayerWinContext : IEventContext // TypeDefIndex: 12412
+LINE 312526: public sealed class UiAvatarprofileEquipskillContext : IEventContext // TypeDefIndex: 12417
+LINE 312543: public sealed class UiBigHeadModeOnSyncPlayerBuffContext : IEventContext // TypeDefIndex: 12418
+LINE 312704: public sealed class UiBuffECAPlayerExposurePosContext : IEventContext // TypeDefIndex: 12427
+LINE 312974: public sealed class UiCsAllPlayersAbilityPointChoiceUpdatedContext : IEventContext // TypeDefIndex: 12441
+LINE 313343: public sealed class UiEighthSubGamePlayerJoinContext : IEventContext // TypeDefIndex: 12461
+LINE 313358: internal sealed class PlayerScoreChangedContext : IEventContext // TypeDefIndex: 12462
+LINE 313375: public sealed class UiEighthSubGamePlayerLeaveRewardContext : IEventContext // TypeDefIndex: 12463
+LINE 313390: public sealed class UiEighthSubGamePlayerReadyGoContext : IEventContext // TypeDefIndex: 12464
+LINE 313405: public sealed class UiEighthSubGamePlayerReadyLeaveContext : IEventContext // TypeDefIndex: 12465
+LINE 313524: public sealed class UiFoursymbolsPlayerSelectAttributeContext : IEventContext // TypeDefIndex: 12472
+LINE 313739: public sealed class LocalplayerBehitContext : IEventContext // TypeDefIndex: 12484
+LINE 313865: public sealed class UiGameMissionHudShowPlayerRangeContext : IEventContext // TypeDefIndex: 12490
+LINE 313896: public sealed class UiGameMissionRemoveHuntPlayerContext : IEventContext // TypeDefIndex: 12491
+LINE 314759: public sealed class UiHudPlayerTryuseitemContext : IEventContext // TypeDefIndex: 12537
+LINE 314860: public sealed class UiHudSceneeditDelEntityAttributeContext : IEventContext // TypeDefIndex: 12542
+LINE 315212: internal sealed class UiHudTokenPlayerInfoChangedContext : IEventContext // TypeDefIndex: 12559
+LINE 315783: public sealed class UiHudTrainingMaxKillPlayerChangeContext : IEventContext // TypeDefIndex: 12589
+LINE 316122: public sealed class UiIngameShowElitepassTopPlayerContext : IEventContext // TypeDefIndex: 12605
+LINE 316575: public sealed class UiMapPlayerPumpkinposlistsyncContext : IEventContext // TypeDefIndex: 12625
+LINE 316629: public sealed class UiMapReEnterSyncPlayerDeadBoxContext : IEventContext // TypeDefIndex: 12628
+LINE 316744: public sealed class UiMetropolisAreaLocalplayerEnterContext : IEventContext // TypeDefIndex: 12634
+LINE 317109: public sealed class UiOpensparkpetavatarwindowContext : IEventContext // TypeDefIndex: 12652
+LINE 317253: internal sealed class UgcPlayerFactionChangedContext : IEventContext // TypeDefIndex: 12659
+LINE 317447: public sealed class UiSpectatorPlayerMedkitHpPreviewContext : IEventContext // TypeDefIndex: 12670
+LINE 317564: public sealed class UiPlayerstatsChangeShieldrecoverSpContext : IEventContext // TypeDefIndex: 12677
+LINE 318353: public sealed class UiSpectatorHotkeyPlayerPicShowSwitchContext : IEventContext // TypeDefIndex: 12716
+LINE 318543: public sealed class UiShowPlayerDeadPinEnemyBtnContext : IEventContext // TypeDefIndex: 12726
+LINE 319117: public sealed class UiWerewolvesPlayerroleChangeContext : IEventContext // TypeDefIndex: 12753
+LINE 319229: public sealed class UiWerewolvesTrapCatchPlayerContext : IEventContext // TypeDefIndex: 12758
+LINE 319385: public sealed class WeaponReloadAnyplayerContext : IEventContext // TypeDefIndex: 12765
+LINE 319741: internal sealed class OnboardPlayerCountChangeParamContext : IEventContext // TypeDefIndex: 12788
+LINE 319754: internal sealed class PlayerWeaponDamageRateChangedContext : IEventContext // TypeDefIndex: 12789
+LINE 320140: public sealed class UiAvatarinfoDownloadUpdateContext : IEventContext // TypeDefIndex: 12810
+LINE 320311: public sealed class UiUgcBeEntitygetterContext : IEventContext // TypeDefIndex: 12820
+LINE 320389: public sealed class Wlgp25PlayerOnOrOutIslandContext : IEventContext // TypeDefIndex: 12823
+LINE 363878: public class UIAdminAvatar : UIMaleAvatar // TypeDefIndex: 13540
+LINE 364367: internal class IngameAvatarClothEffectComponent : MonoBehaviour // TypeDefIndex: 13552
+LINE 364603: public class IngameAvatarMaterialAnimComponent : UMAMaterialRefEffect // TypeDefIndex: 13553
+LINE 364630: public class IngameAvatarWeaponEffectComponent : MonoBehaviour // TypeDefIndex: 13555
+LINE 373722: internal class CheckBoxPlayerOverlapTrigger : CheckBoxCrossHairTrigger // TypeDefIndex: 13691
+LINE 376445: internal class MultiplePlayerUGCPartyGame : DPKGIOHBNHA, IWorkshopGame // TypeDefIndex: 13771
+LINE 376798: public class PlayerAliveState : StateMachineBehaviour // TypeDefIndex: 13779
+LINE 376832: public class PlayerSwimState : StateMachineBehaviour // TypeDefIndex: 13780
+LINE 376865: internal class Player_HippoCrisis : PlayerNetwork // TypeDefIndex: 13781
+LINE 376874: internal class Player_HippoCrisisNPC : PlayerNetwork // TypeDefIndex: 13782
+LINE 376883: internal class PlayerSkillIncreaseSpeedAndAccuracyWhenFiring : AFFKIHGAPNH // TypeDefIndex: 13783
+LINE 377069: public class PreviewAvatarCameraMove : PreviewCameraMove // TypeDefIndex: 13788
+LINE 377078: public class PreviewAvatarEffectEx : MonoBehaviour // TypeDefIndex: 13789
+LINE 378475: public class PlayerHighlightInfo : BaseHighlightInfo // TypeDefIndex: 13832
+LINE 412933: public class ItemEditAttributeUIDataEntitySelector : ItemEditAttributeUIData_V2 // TypeDefIndex: 14204
+LINE 414584: public sealed class TheEntityPropChangeListenerFunc : MulticastDelegate // TypeDefIndex: 14250
+LINE 414602: public class UGCEntityDataStore : IUGCModule // TypeDefIndex: 14251
+LINE 415538: public class UIHudWLSnowSlidePlayerStatsController : UIHudButtonBaseController // TypeDefIndex: 14267
+LINE 425446: public class TransformAvatarEffect : MonoBehaviour // TypeDefIndex: 14491
+LINE 427921: public class AutoTaskNewPlayer : AutoPopupTask // TypeDefIndex: 14580
+LINE 427945: public class AutoTaskNewPlayerGuidePop : AutoPopupTask // TypeDefIndex: 14581
+LINE 427967: public class AutoTaskNewPlayerSurveyPop : AutoPopupTask // TypeDefIndex: 14582
+LINE 427988: public class AutoTaskNewPlayerUnlockFeatureBanner : AutoPopupTask // TypeDefIndex: 14583
+LINE 429127: public class AvatarWardrobeDataManager : SingletonModule<AvatarWardrobeDataManager> // TypeDefIndex: 14632
+LINE 429433: public class CSSharedAvatarDataManager : SingletonModule<CSSharedAvatarDataManager> // TypeDefIndex: 14635
+LINE 429507: internal class AvatarInvisbleDataManager : SingletonModule<AvatarInvisbleDataManager> // TypeDefIndex: 14637
+LINE 429562: public class AvatarVoiceManager : SingletonModule<AvatarVoiceManager> // TypeDefIndex: 14640
+LINE 429605: public class PlayAvatarVoiceWithChannel : IAvatarVoice // TypeDefIndex: 14642
+LINE 489235: internal class UIHudAdminAbusePlayerListController : UIHudAdminAbuseSubPanelBase, IEasyList, IUIModelDataChangeObserver // TypeDefIndex: 15806
+LINE 489402: public class UIHudAdminAbusePlayerListGroupController : UIBaseController // TypeDefIndex: 15808
+LINE 489461: public class UIHudAdminAbusePlayerListItemController : UIEasyListItemController // TypeDefIndex: 15810
+LINE 494068: public class AvatarLightUtil : MonoBehaviour // TypeDefIndex: 15900
+LINE 494135: public class AvatarAntialiasingManager : MonoSingleton<AvatarAntialiasingManager> // TypeDefIndex: 15902
+LINE 494231: public class AvatarCameraMoveComp : MonoBehaviour // TypeDefIndex: 15903
+LINE 494531: public class LobbyAvatarClothEffectComponent : MonoBehaviour // TypeDefIndex: 15914
+LINE 494744: public class LobbyAvatarLookAtComponent : MonoBehaviour // TypeDefIndex: 15920
+LINE 494835: public class PetAvatarInfoComponent : MonoBehaviour // TypeDefIndex: 15921
+LINE 494849: public class PlayerAudioComponentAvatarTest : MonoBehaviour // TypeDefIndex: 15922
+LINE 494937: public class SparkPetAvatarInfoComponent : MonoBehaviour // TypeDefIndex: 15925
+LINE 495396: public class UIAvatarInputHandler : MonoBehaviour // TypeDefIndex: 15940
+LINE 495547: public class UIMaleAvatar : UIStatedAvatar // TypeDefIndex: 15943
+LINE 495897: public class UIAvatarBase : Entity // TypeDefIndex: 15945
+LINE 496116: public class UIAvatar : UIAvatarBase // TypeDefIndex: 15946
+LINE 497270: public class UIAnimedAvatar : UIAvatar, IPausable, IAvatarProvider // TypeDefIndex: 15975
+LINE 498629: public class UIAvatarState : UIAvatarStateBase // TypeDefIndex: 15979
+LINE 498698: public class UIStatedAvatar : UIAnimedAvatar // TypeDefIndex: 15983
+LINE 499155: public class UIPetAvatar : Entity // TypeDefIndex: 15988
+LINE 499361: public class UIPetAvatarReplacer : MonoBehaviour // TypeDefIndex: 15989
+LINE 499394: public class UISparkPetAvatar : Entity // TypeDefIndex: 15990
+LINE 499909: public class UIHudBattleStylePlayerStatsController : UIHudLevelPlayerStatsController // TypeDefIndex: 15996
+LINE 500231: public class UIHudBooyahBountyPlayerDetailItem : MonoBehaviour // TypeDefIndex: 16003
+LINE 500249: public class UIHudBooyahBountyPlayerInfoController : UIBaseController // TypeDefIndex: 16004
+LINE 502254: public class UIBooyahPassVideoPlayerController : UINavigationController // TypeDefIndex: 16043
+LINE 511704: public class UIHudBattleLevelPlayerStatsController : UIHudLevelPlayerStatsController // TypeDefIndex: 16238
+LINE 516103: public abstract class UIHudLevelPlayerStatsController : UIBaseController // TypeDefIndex: 16299
+LINE 516980: public class UICSBanPickPlayerItemController : UIBaseController // TypeDefIndex: 16317
+LINE 517203: public class UICSBanPickPlayerItemRightController : UICSBanPickPlayerItemController // TypeDefIndex: 16318
+LINE 522869: public class UIDebugPlayerInfoController : UIPopupWindowController // TypeDefIndex: 16452
+LINE 522878: public class UIDebugPlayerInfoManager : MonoBehaviour // TypeDefIndex: 16453
+LINE 531120: public class UIHudEighthCSLevelPlayerStatsController : UIHudLevelPlayerStatsController // TypeDefIndex: 16594
+LINE 551850: internal class UIAvatarAttributeBoxItemController : UIHudAvatarAttributeBagItemController // TypeDefIndex: 16998
+LINE 552050: internal class UIHudAvatarAttributeBagController : UIBaseController // TypeDefIndex: 17004
+LINE 552103: internal class UIHudAvatarAttributeBagItemController : UIBaseController // TypeDefIndex: 17005
+LINE 552142: internal class UIHudAvatarAttributeBagTabController : UIBaseController // TypeDefIndex: 17006
+LINE 552182: internal class UIHudAvatarAttributeBagTipsController : UIPopupWindowController // TypeDefIndex: 17007
+LINE 552224: public class UIHudAvatarAttributeBoxController : UIBaseController // TypeDefIndex: 17008
+LINE 552289: internal class UIHudAvatarAttributeController : UIPopupWindowController // TypeDefIndex: 17010
+LINE 552383: internal class UIHudAvatarAttributeEntryController : UIBaseController // TypeDefIndex: 17012
+LINE 552423: internal class UIHudAvatarAttributeItemController : UIBaseController, IEventContext // TypeDefIndex: 17013
+LINE 556601: public sealed class IchisItemStickerPlayer : MonoBehaviour // TypeDefIndex: 17091
+LINE 565829: public class UIHeroicMarkSplitIntroController : UIBaseController // TypeDefIndex: 17261
+LINE 566012: public class UILadderHeroicMarkPopupController : UIPopupWindowController, IUIModelDataChangeObserver // TypeDefIndex: 17263
+LINE 567625: public class UILadderMatchHeroicLevelView : MonoBehaviour // TypeDefIndex: 17289
+LINE 575016: public class UIHudLobbyLWPlayerStateController : UIHudNameBaseController // TypeDefIndex: 17435
+LINE 576078: public class UIHudLobbySocialAreaTargetPlayerActionController : UIBaseController // TypeDefIndex: 17457
+LINE 576131: public class UIHudLobbySocialAreaTargetPlayerController : UIBaseController, IUIModelDataChangeObserver // TypeDefIndex: 17459
+LINE 576243: public class UIHudLobbySocialAreaTargetPlayerInfoController : UIBaseController // TypeDefIndex: 17460
+LINE 581767: public class UILobbyV2NewPlayerSigninController : UIBaseController, ITipsDelegate // TypeDefIndex: 17542
+LINE 585603: public class UIProfileMultiTeamMatchResultPlayerItemController : UIProfileNormalMatchResultItemController // TypeDefIndex: 17607
+LINE 592693: public class UIMallV2SelectPlayerPopupWndController : UIPopupWindowController, IEasyList, IUIModelDataChangeObserver // TypeDefIndex: 17729
+LINE 595172: public class UIHudMatchResultHeroicMarkState : UIHudMatchResultStateBase // TypeDefIndex: 17781
+LINE 598588: public class UIHudLadderMatchResultHeroicStarController : UIBaseController // TypeDefIndex: 17843
+LINE 601914: public class UIHudMultiTeamMatchResultPlayerItemController : UIHudSingleFightMatchResultItemController // TypeDefIndex: 17890
+LINE 603697: public class UIHudUGCMultiTeamMatchResultPlayerItemController : UIHudMatchResultItemBaseController // TypeDefIndex: 17915
+LINE 604915: public class UILadderPlayerFullScreenAnimation : MonoBehaviour // TypeDefIndex: 17937
+LINE 606986: public class UIHudMetropolisPlayerInfoController : UIBaseController // TypeDefIndex: 17983
+LINE 608010: internal class MaxHypePlayerHint : MonoBehaviour // TypeDefIndex: 18010
+LINE 608026: public class PlayerPumpkinInfo : MonoBehaviour // TypeDefIndex: 18011
+LINE 608447: public class UIHudPlayerMarkIcon : UIBaseController // TypeDefIndex: 18021
+LINE 614384: public class NewPlayerGrowPathBaseItemView : MonoBehaviour // TypeDefIndex: 18095
+LINE 614429: internal class UINewPlayerV3Controller : UIPreviewNavigationController, IUIModelDataChangeObserver // TypeDefIndex: 18097
+LINE 614742: public class UINewPlayerV3ExploreCampController : UIBaseController, IUIModelDataChangeObserver // TypeDefIndex: 18100
+LINE 614849: public class UINewPlayerV3ExploreCampTaskItemController : UIBaseController // TypeDefIndex: 18101
+LINE 614912: public class UINewPlayerV3ExploreCampTaskTabController : UIBaseController // TypeDefIndex: 18102
+LINE 614973: internal class UINewPlayerV3GrowPathAwardItemController : UIBaseController // TypeDefIndex: 18103
+LINE 615029: public class UINewPlayerV3GrowPathBaseItemController : UIBaseController, UITable2.IUITable2Item // TypeDefIndex: 18104
+LINE 615189: internal class UINewPlayerV3GrowPathController : UIBaseController, IUIModelDataChangeObserver // TypeDefIndex: 18107
+LINE 615305: internal class UINewPlayerV3GrowPathDetailAwardPopController : UIBaseController // TypeDefIndex: 18108
+LINE 615358: internal class UINewPlayerV3GrowPathDoubleItemController : UINewPlayerV3GrowPathBaseItemController // TypeDefIndex: 18109
+LINE 615404: internal class UINewPlayerV3GrowPathSingleItemController : UINewPlayerV3GrowPathBaseItemController // TypeDefIndex: 18110
+LINE 615417: public class UINewPlayerV3LimitTaskBtnController : UIBaseController // TypeDefIndex: 18111
+LINE 615477: internal class UINewPlayerV3LobbyBannerController : UIBaseController // TypeDefIndex: 18113
+LINE 615543: internal class UINewPlayerV3MissionController : UIBaseController, IEasyList // TypeDefIndex: 18115
+LINE 615607: internal class UINewPlayerV3MissionItemController : UIEasyListItemController, IUIModelDataChangeObserver // TypeDefIndex: 18116
+LINE 615714: internal class UINewPlayerV3SignAwardItemController : UIBaseController // TypeDefIndex: 18117
+LINE 615774: internal class UINewPlayerV3SignController : UIPopupWindowController, IUIModelDataChangeObserver // TypeDefIndex: 18118
+LINE 615854: internal class UINewPlayerV3SignEntranceController : UIBaseController // TypeDefIndex: 18119
+LINE 615925: internal class UINewPlayerV3SignItemController : UIBaseController // TypeDefIndex: 18122
+LINE 616031: internal class UINewPlayerV3SubTabController : UIEasyListItemController, IUIModelDataChangeObserver // TypeDefIndex: 18125
+LINE 616119: internal class UINewPlayerV3SubTabMainController : UIBaseController, IEasyList // TypeDefIndex: 18127
+LINE 616179: public class UINewPlayerV3TrainingCenterTabController : UIBaseController // TypeDefIndex: 18128
+LINE 621174: public class PlayerLagHint : MonoBehaviour // TypeDefIndex: 18231
+LINE 627722: public class UIHUDPlayerGodBarController : UIBaseController // TypeDefIndex: 18374
+LINE 632808: public class UIHUDRushingPetsPlayerInfoItemController : UIHudSingleFightMatchResultItemController // TypeDefIndex: 18496
+LINE 633444: public class UIHudSceneEditInspectorEntityCompController : UIHudSceneEditInspectorCompController // TypeDefIndex: 18507
+LINE 634468: public class UISceneEditItemAttributeEntitySelector : UISceneEditItemAttributeControllerBase // TypeDefIndex: 18529
+LINE 656594: internal class UIHUDMultiTeamScoreBoardPlayerItemController : UIBaseController // TypeDefIndex: 18988
+LINE 657876: public class UISeasonYearAvatarStageConfig : MonoBehaviour // TypeDefIndex: 18999
+LINE 657958: public class UISeasonYearHeroicPointController : UIBaseController // TypeDefIndex: 19002
+LINE 658736: public class UITwentyFiveSeasonYearHeroicPointController : UISeasonYearHeroicPointController // TypeDefIndex: 19016
+LINE 659135: public class UITwentySevenSeasonYearHeroicPointController : UISeasonYearHeroicPointController // TypeDefIndex: 19024
+LINE 659218: public class UITwentySevenSeasonYearHeroicPointDetailTipsController : UIBaseController, IUIModelDataChangeObserver // TypeDefIndex: 19025
+LINE 659604: public class UITwentySixSeasonYearHeroicPointController : UISeasonYearHeroicPointController // TypeDefIndex: 19031
+LINE 666716: public class UISparkPetAvatarWindowController : UIBaseController, IUIModelDataChangeObserver // TypeDefIndex: 19167
+LINE 676534: public class UITutorialIndicatorCharacterController : UIBaseController // TypeDefIndex: 19342
+LINE 677228: public class UIHUDUGC_AvatarVaultBundlePreviewController : UIBaseController, IEasyList // TypeDefIndex: 19359
+LINE 677277: public class UIHUDUGC_AvatarVaultBundlePreviewItemController : UIEasyListItemController // TypeDefIndex: 19360
+LINE 677313: public class UIHUDUGC_AvatarVaultClothSetRecommendController : UIBaseController, IEasyList // TypeDefIndex: 19361
+LINE 677387: public class UIHUDUGC_AvatarVaultClothSetRecommendItemController : UIEasyListItemController // TypeDefIndex: 19362
+LINE 677693: public class UIHUDUGC_AvatarVaultController : UIBaseController, IUIModelDataChangeObserver, IEasyList // TypeDefIndex: 19374
+LINE 678479: public class UIHUDUGC_AvatarVaultItemViewData : UINewVaultItemViewData // TypeDefIndex: 19378
+LINE 678555: public class UIHUDUGC_AvatarVaultItemController : UINewVaultCommonItemController, IUIHUDUGC_AvatarVaultDownloadItem // TypeDefIndex: 19381
+LINE 678638: public class UIHUDUGC_AvatarVaultClothesSetItemController : UINewVaultClothesSetItemController, IUIHUDUGC_AvatarVaultDownloadItem // TypeDefIndex: 19382
+LINE 678727: public class UIHUDUGC_AvatarVaultItemDescController : UIBaseController // TypeDefIndex: 19383
+LINE 678831: public class UIHUDUGC_AvatarVaultSetChangeItemController : UIBaseController // TypeDefIndex: 19385
+LINE 679325: internal class UIUGCAvatarEditorBoneItemController : UIBindItemListItemController // TypeDefIndex: 19397
+LINE 679364: internal class UIUGCAvatarEditorCommonItemController : UIBindItemListItemController // TypeDefIndex: 19398
+LINE 679573: public class UIUGCAvatarEditorController : UIPreviewPopUpWindowController // TypeDefIndex: 19408
+LINE 679856: internal class UIUGCAvatarEditorTabItemController : UIBindItemListItemController // TypeDefIndex: 19409
+LINE 688782: public class UIHUDUGC_IdentityNotifyController : UIHUDUGC_InternalHudController // TypeDefIndex: 19598
+LINE 690752: public class UIHUDUGC_MultiTeamMatchResultPlayerItemController : UIHudMatchResultItemBaseController // TypeDefIndex: 19627
+LINE 690957: public class UIHUDUGC_ObjectEntityAttributeEditController : UIPopupWindowController, IEasyList // TypeDefIndex: 19632
+LINE 691072: public class UIHUDUGC_ObjectEntityAttributeEditItemController : UIEasyListItemController // TypeDefIndex: 19635
+LINE 691723: internal class UIHUDUGC_PlayerHeadController : UIHudNameBaseController, IUIHUDBaseController // TypeDefIndex: 19646
+LINE 692585: public class UIHUDUGC_SceneObjectEntityAttributeEditController : UIPopupWindowController, IEasyList // TypeDefIndex: 19659
+LINE 692627: public class UIHUDUGC_SceneObjectEntityAttributeEditItemController : UIEasyListItemController // TypeDefIndex: 19660
+LINE 697309: public class UIAntiHackWhiteListPlayerBigController : UIEasyListItemController // TypeDefIndex: 19743
+LINE 697348: public class UIAntiHackWhiteListPlayerSmallController : UIEasyListItemController // TypeDefIndex: 19744
+LINE 697536: internal class UIAvatarExpItemController : UIWeaponExpItemController // TypeDefIndex: 19747
+LINE 697591: public class UIAvatarFrameSelectItemController : UIEasyListItemController // TypeDefIndex: 19748
+LINE 697639: public class UIAvatarFrameSelectWndController : UIPopupWindowController, IEasyList // TypeDefIndex: 19749
+LINE 697688: public class UIAvatarInfoKeyartController : UINavigationController // TypeDefIndex: 19750
+LINE 697843: public class UIAvatarInfoLeftController : UIBaseController, IEasyList, IUIModelDataChangeObserver // TypeDefIndex: 19756
+LINE 698092: public class UIAvatarInfoListItemController : UIEasyListItemController // TypeDefIndex: 19757
+LINE 698286: public class UIAvatarInfoNavigationController : UIPreviewNavigationController, IUIModelDataChangeObserver // TypeDefIndex: 19760
+LINE 698447: public class UIAvatarInfoRightController : UIBaseController, IUIModelDataChangeObserver // TypeDefIndex: 19761
+LINE 698586: public class UIAvatarNewCharacterGuideController : UIBaseController // TypeDefIndex: 19762
+LINE 698661: public class UIAvatarProficiencyController : UIPopupWindowController, IUIModelDataChangeObserver // TypeDefIndex: 19765
+LINE 698784: public class UIAvatarProfileLoveController : UIBaseController // TypeDefIndex: 19769
+LINE 698830: public class UIAvatarSkillSlotController : UIBaseController, IUIModelDataChangeObserver // TypeDefIndex: 19770
+LINE 698920: public class UIAvatarSkillTipsController : UIPopupWindowController // TypeDefIndex: 19771
+LINE 699884: public class UIAvatarWindowController : UIBaseController, IUIModelDataChangeObserver // TypeDefIndex: 19811
+LINE 707104: public class UIBRMatchReviewPlayerMoveLineController : UIBaseController // TypeDefIndex: 19911
+LINE 707312: public class UIBRMatchReviewPlayerPathController : UIBaseController // TypeDefIndex: 19917
+LINE 707675: public class UIBuildAvatarSkillItemController : UIBaseController // TypeDefIndex: 19923
+LINE 707865: public class UIBuildChooseAvatarSkillSideController : UIPopupWindowController, IUIModelDataChangeObserver // TypeDefIndex: 19928
+LINE 708174: public class UIBuildChooseAvatarSkillSideItemController : UIBaseController, UITable2.IUITable2Item // TypeDefIndex: 19929
+LINE 711463: public class UIChatMessageNewBieTopPlayerController : UIBaseController // TypeDefIndex: 19984
+LINE 714109: public class UIClanAvatarController : UIPopupWindowController, IEasyList // TypeDefIndex: 20034
+LINE 714146: public class UIClanAvatarItemController : UIEasyListItemController // TypeDefIndex: 20035
+LINE 720721: internal class UICommonCharacterGuideController : UIBaseController // TypeDefIndex: 20172
+LINE 725406: public class UICreateCharacterController : UIBaseController, IUIModelDataChangeObserver // TypeDefIndex: 20278
+LINE 727867: public class UICSBPBuildChooseAvatarSkillSideController : UIPopupWindowController, IUIModelDataChangeObserver // TypeDefIndex: 20320
+LINE 738627: public class SilverbladeLayeredMusicPlayer : MonoBehaviour // TypeDefIndex: 20529
+LINE 756574: public class UIGachaVideoPlayerController : UINavigationController // TypeDefIndex: 20839
+LINE 759313: public class UIGachaFeatureAvatarInfoController : UIBaseController // TypeDefIndex: 20891
+LINE 765201: public class UIGameModeNewPlayerUnlockFeatureController : UIBaseController // TypeDefIndex: 20994
+LINE 765301: public class UIGameModeNewPlayerUnlockFeatureItemController : UIBaseController, UITable2.IUITable2Item // TypeDefIndex: 20996
+LINE 765397: public class UIGameModeNewPlayerUnlockFeatureMediumPreviewController : UIGameModeGameplayAffixPreviewController // TypeDefIndex: 20998
+LINE 765458: public class UIGameModeNewPlayerUnlockFeaturePopController : UIPopupWindowController // TypeDefIndex: 21000
+LINE 765571: public class UIGameModeNewPlayerUnlockFeaturePreviewController : UIGameModeGameplayAffixPreviewController // TypeDefIndex: 21002
+LINE 765605: public class UIGameModeNewPlayerUnlockFeatureTitleItemController : UIBaseController, UITable2.IUITable2Item // TypeDefIndex: 21004
+LINE 767736: public class UIHeroicMarkDetailWndController : UIPopupWindowController, IEasyList, IUIModelDataChangeObserver // TypeDefIndex: 21040
+LINE 767820: public sealed class UIHeroicMarkHistoryItemCtrl : MonoBehaviour // TypeDefIndex: 21041
+LINE 767897: public sealed class UIHeroicMarkHistorySeasonCardController : UIBaseController // TypeDefIndex: 21042
+LINE 767941: public sealed class UIHeroicMarkHistoryWndController : UIPopupWindowController, IEasyList, IUIModelDataChangeObserver // TypeDefIndex: 21043
+LINE 768047: public class UIHeroicMarkItemCtrl : MonoBehaviour // TypeDefIndex: 21045
+LINE 775792: public class UIHudBuffPanelFollowPlayerController : UIHudNameBaseController // TypeDefIndex: 21193
+LINE 786782: internal class UIHudFPPPlayerEffectController : UIBaseController // TypeDefIndex: 21400
+LINE 790117: public class UIHudHighlightTargetPlayerController : UIHudNameBaseController // TypeDefIndex: 21464
+LINE 796765: public class UIHudItemMarkPlayerDeadBtnController : UIBaseController // TypeDefIndex: 21562
+LINE 800540: public class UIHudLocalPlayerKilledController : UIBaseController // TypeDefIndex: 21619
+LINE 809686: internal class UIHudPlayerAndVehicleStatsController : UIBaseController // TypeDefIndex: 21779
+LINE 809886: public class UIHudPlayerArmorStatsController : UIBaseController // TypeDefIndex: 21783
+LINE 810255: internal class UIHUDPlayerAttributeUpController : UIBaseController // TypeDefIndex: 21784
+LINE 810289: public class UIHUDPlayerAttributeUpItem : MonoBehaviour // TypeDefIndex: 21785
+LINE 810306: internal class UIHudPlayerDebuffController : UIBaseController // TypeDefIndex: 21786
+LINE 810351: public class UIHudPlayerDebuffDetailItem : MonoBehaviour // TypeDefIndex: 21787
+LINE 810420: public class UIHudPlayerDebuffItem : MonoBehaviour // TypeDefIndex: 21789
+LINE 810447: public class UIHudPlayerEPItem : MonoBehaviour // TypeDefIndex: 21790
+LINE 810478: internal class UIHudPlayerMarkController : UIBaseController // TypeDefIndex: 21791
+LINE 810578: internal class UIHudPlayerMarkWinterlandController : UIBaseController // TypeDefIndex: 21792
+LINE 810630: internal class UIHudPlayerRemainingInfoController : UIBaseController, IUIModelDataChangeObserver // TypeDefIndex: 21794
+LINE 810972: public class UIHudPlayerSkillBuffController : UIBaseController // TypeDefIndex: 21807
+LINE 811449: public class UIHudPlayerSPItem : MonoBehaviour // TypeDefIndex: 21811
+LINE 811594: internal class UIHudPlayerStatsController : UIBaseController // TypeDefIndex: 21816
+LINE 812044: public class UIHudPlayerStatsSPEPType1Controller : UIBaseController // TypeDefIndex: 21818
+LINE 812207: public class UIHudPlayerStatsSPEPType2Controller : UIBaseController // TypeDefIndex: 21820
+LINE 817054: public class UIHudReportNewPlayerItemController : UIEasyListItemController // TypeDefIndex: 21913
+LINE 818933: internal class UIHudRoomOBMultiPlayerItemController : UIBaseController, UITable2.IUITable2Item // TypeDefIndex: 21951
+LINE 819056: internal class UIHudRoomOBNearByPlayerItemController : UIBaseController, UITable2.IUITable2Item // TypeDefIndex: 21953
+LINE 819090: internal class UIHudRoomOBPlayerMapIconController : UIBaseController // TypeDefIndex: 21954
+LINE 819152: internal class UIHudRoomOBPlayerStateItem : MonoBehaviour // TypeDefIndex: 21955
+LINE 819184: internal class UIHudRoomOBSinglePlayerItemController : UIBaseController, UITable2.IUITable2Item // TypeDefIndex: 21956
+LINE 821964: public class UIHudShowPlayerDualSkillController : UIBaseController // TypeDefIndex: 22020
+LINE 826976: public class UIHudTargetPlayerInfoBtnController : UIBaseController // TypeDefIndex: 22109
+LINE 829338: internal class UIHudTrainCharacterDialogController : UIBaseController // TypeDefIndex: 22149
+LINE 832654: internal class UIHUDUGC_IdentityGuideController : UIBaseController // TypeDefIndex: 22214
+LINE 847506: internal class UILegendAvatarTransformAnimController : UIBaseController // TypeDefIndex: 22481
+LINE 849467: public class UILoadingPlayerInfoController : MonoBehaviour // TypeDefIndex: 22523
+LINE 849628: public class UILoadingPlayerInfoItemController : MonoBehaviour // TypeDefIndex: 22524
+LINE 849648: public class UILoadingVideoPlayer : MonoBehaviour // TypeDefIndex: 22525
+LINE 849795: public class UILobbyAvatarTransformerBaseController : UIBaseController, IUIModelDataChangeObserver // TypeDefIndex: 22530
+LINE 849858: internal class UILobbyAvatarTransformerController : UILobbyAvatarTransformerBaseController // TypeDefIndex: 22531
+LINE 849904: internal class UILobbyAvatarTransformerEntryController : UIBaseController // TypeDefIndex: 22532
+LINE 849954: internal class UILobbyAvatarTransformerFreeMultiController : UILobbyAvatarTransformerBaseController // TypeDefIndex: 22533
+LINE 850566: internal class UILobbyNewPlayerSurveyPopWindowController : UIPopupWindowController // TypeDefIndex: 22546
+LINE 864781: public class UINewGroupMemberVoiceInfoPlayerItemController : UIBaseController, IUIModelDataChangeObserver // TypeDefIndex: 22825
+LINE 865049: public class UINewPlayerSurveyController : UIBaseController, IUIModelDataChangeObserver // TypeDefIndex: 22831
+LINE 865090: public class UINewPlayerUnlockFeatureBannerController : UIBaseController // TypeDefIndex: 22832
+LINE 868972: internal class OBPlayerState_Alive : OBPlayerState_Base // TypeDefIndex: 22895
+LINE 869012: internal class OBPlayerState_KnockDown : OBPlayerState_Base // TypeDefIndex: 22896
+LINE 869045: internal class OBPlayerState_Dead : OBPlayerState_Base // TypeDefIndex: 22897
+LINE 869079: internal class OBCSPlayerState_Alive : OBPlayerState_Alive // TypeDefIndex: 22898
+LINE 869104: internal class UIOBPlayerNamePlateBaseController : UIBaseController // TypeDefIndex: 22899
+LINE 869236: internal class UIOBPlayerNamePlateController : UIOBPlayerNamePlateBaseController // TypeDefIndex: 22900
+LINE 869273: internal class UIOBPlayerNamePlateCSController : UIOBPlayerNamePlateBaseController // TypeDefIndex: 22901
+LINE 882177: public class UIProfilePlayerPreferenceSettingPopWndController : UIPopupWindowController, IUIModelDataChangeObserver // TypeDefIndex: 23148
+LINE 888454: public class UIRematchInvitePlayerItemController : UIBaseController // TypeDefIndex: 23262
+LINE 890858: public class UIRoomDuoPlayerItemController : UIEasyListItemController // TypeDefIndex: 23303
+LINE 890907: public class UIRoomDuoPlayerWithTeamItemController : UIEasyListItemController // TypeDefIndex: 23305
+LINE 892665: public class UIRoomPentaPlayerItemController : UIEasyListItemController // TypeDefIndex: 23340
+LINE 892714: public class UIRoomPentaPlayerWithTeamItemController : UIEasyListItemController // TypeDefIndex: 23342
+LINE 892786: public class UIRoomPlayerItemController : UIBaseController, IUIModelDataChangeObserver // TypeDefIndex: 23345
+LINE 892942: public class UIRoomPlayersItemController : UIEasyListItemController // TypeDefIndex: 23347
+LINE 892982: internal class UIRoomPlayersWithTeamItemController : UIEasyListItemController // TypeDefIndex: 23348
+LINE 893480: public class UIRoomQuadPlayerItemController : UIEasyListItemController // TypeDefIndex: 23360
+LINE 893529: public class UIRoomQuadPlayerWithTeamItemController : UIEasyListItemController // TypeDefIndex: 23362
+LINE 893972: public class UIRoomSinglePlayerItemController : UIEasyListItemController // TypeDefIndex: 23372
+LINE 894016: public class UIRoomSixPlayerItemController : UIEasyListItemController // TypeDefIndex: 23373
+LINE 894065: public class UIRoomSixPlayerWithTeamItemController : UIEasyListItemController // TypeDefIndex: 23375
+LINE 900036: public class UISPHudHighlightPlayerInfoController : UIBaseController // TypeDefIndex: 23497
+LINE 900161: internal class UISPHudMultiPlayerItemController : UIEasyListItemController // TypeDefIndex: 23500
+LINE 900197: internal class UISPHudSinglePlayerItemController : UIEasyListItemController // TypeDefIndex: 23502
+LINE 907343: public class UITutorialWithCharacterForGlobalMissionController : UIBaseController // TypeDefIndex: 23648
+LINE 912251: public class UIUGCNewPlayerRecommendationItemController : UIBaseController, UITable2.IUITable2Item // TypeDefIndex: 23746
+LINE 915130: internal class UIWaitingForRequestCircleTopLayerController : UIWaitingForRequestCircleController // TypeDefIndex: 23812
+LINE 931242: public class FrontEndPreviewAvatarCreator : FrontEndPreviewBaseCreator // TypeDefIndex: 24132
+LINE 933213: public class FrontEndPreviewComponent_NewPlayerGrowPath : FrontEndPreviewComponent // TypeDefIndex: 24166
+LINE 934892: public class UIFrontEndPreviewAvatarLinkController : UIFrontEndPreviewAvatarProfileLinkBaseController // TypeDefIndex: 24190
+LINE 934922: public abstract class UIFrontEndPreviewAvatarProfileLinkBaseController : UIFrontEndPreviewUIComponentTemplateBaseController<UIFrontEndPreviewAvatarProfileLinkBaseView> // TypeDefIndex: 24192
+LINE 934967: public class UIFrontEndPreviewAvatarProfileLinkBaseView : UIFrontEndPreviewUIComponentBaseView // TypeDefIndex: 24193
+LINE 934981: public class UIFrontEndPreviewAvatarTransformLevelBaseView : UIFrontEndPreviewUIComponentBaseView // TypeDefIndex: 24194
+LINE 935022: public class UIFrontEndPreviewAvatarTransformLevelController : UIFrontEndPreviewUIComponentTemplateBaseController<UIFrontEndPreviewAvatarTransformLevelBaseView> // TypeDefIndex: 24197
+LINE 939030: public class UIFrontEndPreviewVideoPlayerController : UIBaseController // TypeDefIndex: 24297
+LINE 943126: public class AllPlayerVoiceView : MonoBehaviour // TypeDefIndex: 24377
+LINE 945598: public class UIHudAvatarTransformer : UIHudAvatarTransformerBaseController // TypeDefIndex: 24441
+LINE 945685: public class UIHudAvatarTransformerBaseController : UIBaseController, IUIModelDataChangeObserver // TypeDefIndex: 24445
+LINE 945791: internal class UIHudAvatarTransformerEntryController : UIBaseController // TypeDefIndex: 24446
+LINE 945821: internal class UIHudAvatarTransformerFreeMultiController : UIHudAvatarTransformerBaseController // TypeDefIndex: 24447
+LINE 948852: internal class UISPHudPlayerItem : MonoBehaviour // TypeDefIndex: 24499
+LINE 950219: public class UIHUDPlayerStats_HPEffectState : StateMachineBehaviour // TypeDefIndex: 24516
+LINE 956307: public class AvatarProfile : IComparable<AvatarProfile> // TypeDefIndex: 24679
+LINE 956457: public class AvatarProfileDataManager : SingletonModule<AvatarProfileDataManager>, IUIModelDataChangeObserver // TypeDefIndex: 24683
+LINE 956533: internal class AvatarSkillDataManager : SingletonModule<AvatarSkillDataManager> // TypeDefIndex: 24685
+LINE 956626: internal class AvatarSkillDataManagerZombieMode : SingletonModule<AvatarSkillDataManagerZombieMode> // TypeDefIndex: 24687
+LINE 956660: public class AvatarWebData : CSVBaseData // TypeDefIndex: 24688
+LINE 956715: public class AvatarWebDataManager : SingletonModule<AvatarWebDataManager> // TypeDefIndex: 24689
+LINE 967033: public class NewPlayerMissionDataManager : SingletonModule<NewPlayerMissionDataManager> // TypeDefIndex: 24921
+LINE 967240: public class UIModelNewPlayerIAPBundle : UIBaseModel // TypeDefIndex: 24928
+LINE 967360: public class UIModelNewPlayerUpGrades : UIBaseModel // TypeDefIndex: 24930
+LINE 967809: public class UIModelNewPlayerV3 : UIBaseModel, IUIModelDataChangeObserver // TypeDefIndex: 24950
+LINE 971059: internal class SpecialCharacterVoiceConfigDataManager : SingletonModule<SpecialCharacterVoiceConfigDataManager> // TypeDefIndex: 25057
+LINE 983030: public class UIModelAvatarBase : UIBaseModel // TypeDefIndex: 25351
+LINE 983165: public class UIModelAvatar : UIModelAvatarBase // TypeDefIndex: 25355
+LINE 983536: public class UIModelAvatarProfile : UIBaseModel // TypeDefIndex: 25361
+LINE 996419: public class AvatarFrameBaseInfo : CollectionBaseInfo, IComparable<AvatarFrameBaseInfo> // TypeDefIndex: 25658
+LINE 1003212: public class GEventShowAvatarTransform : GEvent // TypeDefIndex: 25848
+LINE 1003228: public class GEventLocalAvatarTransformer : GEvent // TypeDefIndex: 25849
+LINE 1005483: public class RecentPlayerInfo : IComparable<RecentPlayerInfo> // TypeDefIndex: 25909
+LINE 1025532: public class PlayerPlanItem : BasicLoadoutPlanItem // TypeDefIndex: 26388
+LINE 1038469: public class UIModelNewPlayerRecommendation : UIBaseModel // TypeDefIndex: 26667
+LINE 1038537: public class UIModelNewPlayerUnlockFeature : UIBaseModel // TypeDefIndex: 26669
+LINE 1077225: internal class PlayerGameStateDataManager : SingletonModule<PlayerGameStateDataManager> // TypeDefIndex: 27594
+LINE 1091540: public class AvatarSelectionSkillSlot : MonoBehaviour // TypeDefIndex: 27864
+LINE 1096771: public class UIAntiHackWhiteListPlayerBigView : UIBaseView // TypeDefIndex: 28030
+LINE 1096793: public class UIAntiHackWhiteListPlayerSmallView : UIBaseView // TypeDefIndex: 28031
+LINE 1096901: public class UIAvatarFrameSelectItemView : UIBaseView // TypeDefIndex: 28035
+LINE 1096927: public class UIAvatarFrameSelectWndView : UIBaseView // TypeDefIndex: 28036
+LINE 1096947: public class UIAvatarInfoKeyartView : UIBaseView // TypeDefIndex: 28037
+LINE 1096981: public class UIAvatarInfoLeftView : UIBaseView // TypeDefIndex: 28038
+LINE 1097035: public class UIAvatarInfoListItemView : UIBaseView // TypeDefIndex: 28039
+LINE 1097079: public class UIAvatarInfoNavigationView : UIBaseView // TypeDefIndex: 28040
+LINE 1097107: public class UIAvatarInfoRightView : UIBaseView // TypeDefIndex: 28041
+LINE 1097207: public class UIAvatarNewCharacterGuideView : UIBaseView // TypeDefIndex: 28042
+LINE 1097230: public class UIAvatarProficiencyView : UIBaseView // TypeDefIndex: 28043
+LINE 1097283: public class UIAvatarProfileLoveView : UIBaseView // TypeDefIndex: 28044
+LINE 1097304: public class UIAvatarSkillSlotView : UIBaseView // TypeDefIndex: 28045
+LINE 1097338: public class UIAvatarSkillTipsView : UIBaseView // TypeDefIndex: 28046
+LINE 1097364: public class UIAvatarWindowView : UIBaseView // TypeDefIndex: 28047
+LINE 1101872: public class UIBRMatchReviewPlayerMoveLineView : UIBaseView // TypeDefIndex: 28191
+LINE 1101891: public class UIBRMatchReviewPlayerPathView : UIBaseView // TypeDefIndex: 28192
+LINE 1102118: public class UIBuildAvatarSkillItemView : UIBaseView // TypeDefIndex: 28201
+LINE 1102152: public class UIBuildChooseAvatarSkillSideItemView : UIBaseView // TypeDefIndex: 28202
+LINE 1102201: public class UIBuildChooseAvatarSkillSideView : UIBaseView // TypeDefIndex: 28203
+LINE 1104289: public class UIChatMessageNewBieTopPlayerView : UIBaseView // TypeDefIndex: 28270
+LINE 1105204: public class UIClanAvatarItemView : UIBaseView // TypeDefIndex: 28298
+LINE 1105223: public class UIClanAvatarView : UIBaseView // TypeDefIndex: 28299
+LINE 1107941: public class UICommonCharacterGuideView : UIBaseView // TypeDefIndex: 28381
+LINE 1109003: public class UICreateCharacterView : UIBaseView // TypeDefIndex: 28420
+LINE 1109383: public class UICSBanPickPlayerItemRightEnemyView : UIBaseView // TypeDefIndex: 28428
+LINE 1109458: public class UICSBanPickPlayerItemView : UIBaseView // TypeDefIndex: 28429
+LINE 1109710: public class UICSBPBuildChooseAvatarSkillSideView : UIBaseView // TypeDefIndex: 28433
+LINE 1112063: public class UIDebugPlayerInfoView : UIBaseView // TypeDefIndex: 28507
+LINE 1112082: public class UIDebugPlayerMatchSummaryDataItemView : UIBaseView // TypeDefIndex: 28508
+LINE 1112102: public class UIDebugPlayerMatchSummaryDataWindowView : UIBaseView // TypeDefIndex: 28509
+LINE 1114017: public class UIElitePassTopPlayerLeftWingView : UIBaseView // TypeDefIndex: 28570
+LINE 1114035: public class UIElitePassTopPlayerRightWingView : UIBaseView // TypeDefIndex: 28571
+LINE 1116870: public class UIFrontEndPreviewAvatarLinkView : UIBaseView // TypeDefIndex: 28658
+LINE 1116888: public class UIFrontEndPreviewAvatarTransformLevelView : UIBaseView // TypeDefIndex: 28659
+LINE 1117690: public class UIFrontEndPreviewVideoPlayerView : UIBaseView // TypeDefIndex: 28701
+LINE 1119037: public class UIGachaFeatureAvatarInfoView : UIBaseView // TypeDefIndex: 28743
+LINE 1123406: public class UIGameModeNewPlayerUnlockFeatureItemView : UIBaseView // TypeDefIndex: 28867
+LINE 1123430: public class UIGameModeNewPlayerUnlockFeaturePopView : UIBaseView // TypeDefIndex: 28868
+LINE 1123450: public class UIGameModeNewPlayerUnlockFeatureTitleItemView : UIBaseView // TypeDefIndex: 28869
+LINE 1123472: public class UIGameModeNewPlayerUnlockFeatureView : UIBaseView // TypeDefIndex: 28870
+LINE 1124519: public class UIHeroicMarkDetailWndView : UIBaseView // TypeDefIndex: 28899
+LINE 1124544: public class UIHeroicMarkHistorySeasonCardView : UIBaseView // TypeDefIndex: 28900
+LINE 1124568: public class UIHeroicMarkHistoryWndView : UIBaseView // TypeDefIndex: 28901
+LINE 1124599: public class UIHeroicMarkSplitIntroView : UIBaseView // TypeDefIndex: 28902
+LINE 1128324: public class UIHudAdminAbusePlayerListGroupItemView : UIBaseView // TypeDefIndex: 29030
+LINE 1128356: public class UIHudAdminAbusePlayerListGroupView : UIBaseView // TypeDefIndex: 29031
+LINE 1128376: public class UIHudAdminAbusePlayerListSingleItemView : UIBaseView // TypeDefIndex: 29032
+LINE 1128408: public class UIHudAdminAbusePlayerListView : UIBaseView // TypeDefIndex: 29033
+LINE 1129492: public class UIHudAvatarAttributeBagItemView : UIBaseView // TypeDefIndex: 29076
+LINE 1129537: public class UIHudAvatarAttributeBagTabView : UIBaseView // TypeDefIndex: 29077
+LINE 1129558: public class UIHudAvatarAttributeBagTipsView : UIBaseView // TypeDefIndex: 29078
+LINE 1129578: public class UIHudAvatarAttributeBagView : UIBaseView // TypeDefIndex: 29079
+LINE 1129601: public class UIHudAvatarAttributeBoxView : UIBaseView // TypeDefIndex: 29080
+LINE 1129621: public class UIHudAvatarAttributeEntryView : UIBaseView // TypeDefIndex: 29081
+LINE 1129640: public class UIHudAvatarAttributeItemView : UIBaseView // TypeDefIndex: 29082
+LINE 1129686: public class UIHudAvatarAttributeView : UIBaseView // TypeDefIndex: 29083
+LINE 1129721: public class UIHudAvatarTransformerEntryView : UIBaseView // TypeDefIndex: 29084
+LINE 1129742: public class UIHudAvatarTransformerFreeMultiView : UIBaseView // TypeDefIndex: 29085
+LINE 1129765: public class UIHudAvatarTransformerView : UIBaseView // TypeDefIndex: 29086
+LINE 1129984: public class UIHudBattleLevelPlayerStatsView : UIBaseView // TypeDefIndex: 29095
+LINE 1130191: public class UIHudBattleStylePlayerStatsView : UIBaseView // TypeDefIndex: 29103
+LINE 1131351: public class UIHudBooyahBountyPlayerInfoView : UIBaseView // TypeDefIndex: 29146
+LINE 1131761: public class UIHudBuffPanelFollowPlayerView : UIBaseView // TypeDefIndex: 29164
+LINE 1135570: public class UIHudDebugPlayerTagView : UIBaseView // TypeDefIndex: 29292
+LINE 1137941: public class UIHudFPPPlayerEffectView : UIBaseView // TypeDefIndex: 29386
+LINE 1139671: public class UIHudHighlightTargetPlayerView : UIBaseView // TypeDefIndex: 29461
+LINE 1140654: public class UIHudIdentityView : UIBaseView // TypeDefIndex: 29495
+LINE 1142131: public class UIHudItemMarkPlayerDeadBtnView : UIBaseView // TypeDefIndex: 29534
+LINE 1142777: public class UIHudLadderMatchResultHeroicStarView : UIBaseView // TypeDefIndex: 29561
+LINE 1143458: public class UIHudLobbyLWPlayerStateView : UIBaseView // TypeDefIndex: 29583
+LINE 1143881: public class UIHudLobbySocialAreaTargetPlayerView : UIBaseView // TypeDefIndex: 29600
+LINE 1144069: public class UIHudLocalPlayerKilledView : UIBaseView // TypeDefIndex: 29608
+LINE 1147228: public class UIHudMetropolisPlayerInfoView : UIBaseView // TypeDefIndex: 29708
+LINE 1147926: public class UIHudNameIdentityView : UIBaseView // TypeDefIndex: 29732
+LINE 1149918: public class UIHudPlayerAndVehicleStatsView : UIBaseView // TypeDefIndex: 29791
+LINE 1149947: public class UIHudPlayerArmorStatsView : UIBaseView // TypeDefIndex: 29792
+LINE 1150020: public class UIHudPlayerDebuffInfoView : UIBaseView // TypeDefIndex: 29793
+LINE 1150041: public class UIHUDPlayerGodBarView : UIBaseView // TypeDefIndex: 29794
+LINE 1150060: public class UIHudPlayerMarkView : UIBaseView // TypeDefIndex: 29795
+LINE 1150093: public class UIHudPlayerMarkWinterlandView : UIBaseView // TypeDefIndex: 29796
+LINE 1150114: public class UIHudPlayerRemainingInfoView : UIBaseView // TypeDefIndex: 29797
+LINE 1150183: public class UIHudPlayerSkillBuffView : UIBaseView // TypeDefIndex: 29798
+LINE 1150232: public class UIHudPlayerStatsSPEPType1View : UIBaseView // TypeDefIndex: 29799
+LINE 1150264: public class UIHudPlayerStatsSPEPType2View : UIBaseView // TypeDefIndex: 29800
+LINE 1150296: public class UIHudPlayerStatsView : UIBaseView // TypeDefIndex: 29801
+LINE 1152100: public class UIHudReportNewPlayerItemView : UIBaseView // TypeDefIndex: 29874
+LINE 1153182: internal class UIHudRoomOBMultiPlayerItemView : UIBaseView // TypeDefIndex: 29914
+LINE 1153229: internal class UIHudRoomOBNearByPlayerItemView : UIBaseView // TypeDefIndex: 29916
+LINE 1153248: public class UIHudRoomOBPlayerMapIconView : UIBaseView // TypeDefIndex: 29917
+LINE 1153275: internal class UIHudRoomOBSinglePlayerItemView : UIBaseView // TypeDefIndex: 29918
+LINE 1154134: public class UIHudSceneEditEntityGetterView : UIBaseView // TypeDefIndex: 29948
+LINE 1157468: public class UIHudShowPlayerDualSkillView : UIBaseView // TypeDefIndex: 30063
+LINE 1159093: public class UIHudTargetPlayerInfoBtnView : UIBaseView // TypeDefIndex: 30126
+LINE 1160402: public class UIHudTrainCharacterDialogView : UIBaseView // TypeDefIndex: 30161
+LINE 1161487: public class UIHudUGCMultiTeamMatchResultPlayerItemView : UIBaseView // TypeDefIndex: 30203
+LINE 1162331: public class UIHUDUGC_AvatarVaultView : UIBaseView // TypeDefIndex: 30224
+LINE 1162856: public class UIHUDUGC_IdentityGuideView : UIBaseView // TypeDefIndex: 30244
+LINE 1162876: public class UIHUDUGC_IdentityNotifyView : UIBaseView // TypeDefIndex: 30245
+LINE 1163214: public class UIHUDUGC_MultiTeamResultPlayerItemView : UIBaseView // TypeDefIndex: 30259
+LINE 1163327: public class UIHUDUGC_ObjectEntityAttributeEditItemView : UIBaseView // TypeDefIndex: 30262
+LINE 1163358: public class UIHUDUGC_ObjectEntityAttributeEditView : UIBaseView // TypeDefIndex: 30263
+LINE 1163698: public class UIHUDUGC_SceneObjectEntityAttributeEditItemView : UIBaseView // TypeDefIndex: 30278
+LINE 1163727: public class UIHUDUGC_SceneObjectEntityAttributeEditView : UIBaseView // TypeDefIndex: 30279
+LINE 1165198: public class UIHudVerticlePlayerHPView : UIBaseView // TypeDefIndex: 30338
+LINE 1166904: public class UIHudWLSnowSlidePlayerStatsView : UIBaseView // TypeDefIndex: 30400
+LINE 1169418: public class UILadderHeroicMarkPopupView : UIBaseView // TypeDefIndex: 30474
+LINE 1171290: public class UILegendAvatarTransformAnimView : UIBaseView // TypeDefIndex: 30521
+LINE 1171870: public class UILoadingPlayerInfoItemView : UIBaseView // TypeDefIndex: 30542
+LINE 1171893: public class UILoadingPlayerInfoView : UIBaseView // TypeDefIndex: 30543
+LINE 1172043: public class UILobbyAvatarTransformerEntryView : UIBaseView // TypeDefIndex: 30548
+LINE 1172064: public class UILobbyAvatarTransformerFreeMultiView : UIBaseView // TypeDefIndex: 30549
+LINE 1172087: public class UILobbyAvatarTransformerView : UIBaseView // TypeDefIndex: 30550
+LINE 1172585: public class UILobbyNewEventNewPlayerSigninView : UIBaseView // TypeDefIndex: 30564
+LINE 1172716: public class UILobbyNewPlayerSurveyPopWindowView : UIBaseView // TypeDefIndex: 30569
+LINE 1177585: public class UIMallV2SelectPlayerPopupWndView : UIBaseView // TypeDefIndex: 30717
+LINE 1182731: public class UINewGroupMemberVoiceInfoPlayerItemView : UIBaseView // TypeDefIndex: 30866
+LINE 1182874: public class UINewPlayerSurveyView : UIBaseView // TypeDefIndex: 30871
+LINE 1182896: public class UINewPlayerUnlockFeatureBannerView : UIBaseView // TypeDefIndex: 30872
+LINE 1182914: public class UINewPlayerV3ExploreCampTaskItemView : UIBaseView // TypeDefIndex: 30873
+LINE 1182937: public class UINewPlayerV3ExploreCampTaskTabView : UIBaseView // TypeDefIndex: 30874
+LINE 1182961: public class UINewPlayerV3ExploreCampView : UIBaseView // TypeDefIndex: 30875
+LINE 1182999: public class UINewPlayerV3GrowPathAwardItemView : UIBaseView // TypeDefIndex: 30876
+LINE 1183021: public class UINewPlayerV3GrowPathDetailAwardPopView : UIBaseView // TypeDefIndex: 30877
+LINE 1183045: public class UINewPlayerV3GrowPathView : UIBaseView // TypeDefIndex: 30878
+LINE 1183065: public class UINewPlayerV3LimitTaskBtnView : UIBaseView // TypeDefIndex: 30879
+LINE 1183088: public class UINewPlayerV3LobbyBannerView : UIBaseView // TypeDefIndex: 30880
+LINE 1183109: public class UINewPlayerV3MissionItemView : UIBaseView // TypeDefIndex: 30881
+LINE 1183157: public class UINewPlayerV3MissionView : UIBaseView // TypeDefIndex: 30882
+LINE 1183185: public class UINewPlayerV3SignAwardItemView : UIBaseView // TypeDefIndex: 30883
+LINE 1183206: public class UINewPlayerV3SignEntranceView : UIBaseView // TypeDefIndex: 30884
+LINE 1183227: public class UINewPlayerV3SignItemView : UIBaseView // TypeDefIndex: 30885
+LINE 1183253: public class UINewPlayerV3SignView : UIBaseView // TypeDefIndex: 30886
+LINE 1183272: public class UINewPlayerV3SubTabMainView : UIBaseView // TypeDefIndex: 30887
+LINE 1183291: public class UINewPlayerV3SubTabView : UIBaseView // TypeDefIndex: 30888
+LINE 1183318: public class UINewPlayerV3TrainingCenterTabView : UIBaseView // TypeDefIndex: 30889
+LINE 1183342: public class UINewPlayerV3View : UIBaseView // TypeDefIndex: 30890
+LINE 1185052: public class UIOBPlayerNamePlateCSView : UIBaseView // TypeDefIndex: 30943
+LINE 1185102: public class UIOBPlayerNamePlateView : UIBaseView // TypeDefIndex: 30944
+LINE 1192195: public class UIProfilePlayerPreferenceSettingPopWndView : UIBaseView // TypeDefIndex: 31167
+LINE 1194721: public class UIRematchInvitePlayerItemView : UIBaseView // TypeDefIndex: 31245
+LINE 1195251: public class UIRoomDuoPlayerItemView : UIBaseView // TypeDefIndex: 31264
+LINE 1195273: public class UIRoomDuoPlayerWithTeamItemView : UIBaseView // TypeDefIndex: 31265
+LINE 1195900: public class UIRoomPentaPlayerItemView : UIBaseView // TypeDefIndex: 31287
+LINE 1195925: public class UIRoomPentaPlayerWithTeamItemView : UIBaseView // TypeDefIndex: 31288
+LINE 1195955: public class UIRoomPlayerItemView : UIBaseView // TypeDefIndex: 31289
+LINE 1195996: public class UIRoomPlayersItemView : UIBaseView // TypeDefIndex: 31290
+LINE 1196019: public class UIRoomPlayersWithTeamItemView : UIBaseView // TypeDefIndex: 31291
+LINE 1196181: public class UIRoomQuadPlayerItemView : UIBaseView // TypeDefIndex: 31297
+LINE 1196205: public class UIRoomQuadPlayerWithTeamItemView : UIBaseView // TypeDefIndex: 31298
+LINE 1196427: public class UIRoomSinglePlayerItemView : UIBaseView // TypeDefIndex: 31305
+LINE 1196449: public class UIRoomSixPlayerItemView : UIBaseView // TypeDefIndex: 31306
+LINE 1196475: public class UIRoomSixPlayerWithTeamItemView : UIBaseView // TypeDefIndex: 31307
+LINE 1197484: public class UISceneEditItemAttributeEntitySelectorView : UIBaseView // TypeDefIndex: 31344
+LINE 1199483: public class UISeasonYearHeroicPointView : UIBaseView // TypeDefIndex: 31406
+LINE 1200647: public class UISparkPetAvatarWindowView : UIBaseView // TypeDefIndex: 31444
+LINE 1201777: public class UISPHUDCSBetweenGamePlayerRightView : UIBaseView // TypeDefIndex: 31481
+LINE 1201847: public class UISPHUDCSBetweenGamePlayerView : UIBaseView // TypeDefIndex: 31482
+LINE 1201967: public class UISPHudCSPlayerInfoView : UIBaseView // TypeDefIndex: 31484
+LINE 1202301: public class UISPHudHighlightPlayerInfoView : UIBaseView // TypeDefIndex: 31489
+LINE 1202562: public class UISPHudMultiPlayerItemView : UIBaseView // TypeDefIndex: 31497
+LINE 1202657: public class UISPHudNewPlayerInfoView : UIBaseView // TypeDefIndex: 31499
+LINE 1202812: internal class UISPHudPlayerAccStatsItemView : MonoBehaviour // TypeDefIndex: 31500
+LINE 1202829: public class UISPHudPlayerKillRecordsItemView : UIBaseView // TypeDefIndex: 31501
+LINE 1202852: public class UISPHudPlayerKillRecordsView : UIBaseView // TypeDefIndex: 31502
+LINE 1203068: public class UISPHudResultPlayerItemView : UIBaseView // TypeDefIndex: 31510
+LINE 1203088: internal class UISPHudResultPlayerScoreItemView : UIBaseView // TypeDefIndex: 31511
+LINE 1203179: internal class UISPHudSinglePlayerItemView : UIBaseView // TypeDefIndex: 31515
+LINE 1206303: public class UITutorialIndicatorCharacterView : UIBaseView // TypeDefIndex: 31617
+LINE 1206476: public class UITutorialWithCharacterForGlobalMissionView : UIBaseView // TypeDefIndex: 31624
+LINE 1206617: public class UITwentySevenSeasonYearHeroicPointDetailTipsView : UIBaseView // TypeDefIndex: 31628
+LINE 1206875: public class UIUGCAvatarEditorView : UIBaseView // TypeDefIndex: 31636
+LINE 1209585: public class UIUGCNewPlayerRecommendationItemView : UIBaseView // TypeDefIndex: 31729
+LINE 1215596: public class GameMissionPlayerRangeView : MonoBehaviour // TypeDefIndex: 31930
+LINE 1215992: public class UIHudCSPlayerStateInfoView : MonoBehaviour // TypeDefIndex: 31949
+LINE 1216683: public class UITwentySevenSeasonYearHeroicPointViewExt : MonoBehaviour // TypeDefIndex: 31970
+LINE 1219539: public class FFVideoPlayer : MonoBehaviour // TypeDefIndex: 32063
+LINE 1222870: public class UVSeqPlayerDashHelper : MonoBehaviour // TypeDefIndex: 32105
+LINE 1226141: public class UIHudIdentityController : UIHudNameBaseController, IHudNameController // TypeDefIndex: 32189
+LINE 1226469: public class UIHudLocalPlayerMarkPointController : UIHudEnermyPointController // TypeDefIndex: 32193
+LINE 1228725: public class UIHudNameIdentityController : UIBaseController // TypeDefIndex: 32223
+LINE 1229688: public abstract class UIHudEntityPosControllerBase : UIBaseController // TypeDefIndex: 32241
+LINE 1230296: internal class UISPHudResultPlayerItemController : UIBaseController // TypeDefIndex: 32255
+LINE 1230321: internal class UISPHudResultPlayerScoreItemController : UIBaseController // TypeDefIndex: 32256
+LINE 1230522: internal class UIHudVerticlePlayerHPController : UIHudNameBaseController // TypeDefIndex: 32263
+LINE 1244743: public class UVSeqPlayer : MonoBehaviour // TypeDefIndex: 32653
+LINE 1246814: public class GameAssistantIntroductionData_PlayerMatchData : GameAssistantIntroductionData // TypeDefIndex: 32706
+LINE 1247201: internal class MultiplePlayerWereWolvesGame : DFJGMFPBCJG // TypeDefIndex: 32720
+LINE 1247615: internal class PlayerArmsRace : PlayerNetwork // TypeDefIndex: 32726
+LINE 1247911: public class SingleplayerForceTutorialPhaseManager : SingletonModule<SingleplayerForceTutorialPhaseManager> // TypeDefIndex: 32737
+LINE 1248681: public class UGCClockEntityObject : BaseAutoGenIDLevelObject // TypeDefIndex: 32756
+LINE 1248766: public class UGCIconEntityObject : BaseAutoGenIDLevelObject // TypeDefIndex: 32758
+LINE 1249709: public class UGCSoundEntityObject : MonoBehaviour // TypeDefIndex: 32773
+LINE 1249755: public class UGCTextEntityObject : BaseAutoGenIDLevelObject // TypeDefIndex: 32774
+LINE 1251744: public class UGCLogicEntityBridgingBase : IUGCLogicEntityBridging // TypeDefIndex: 32841
+LINE 1254226: public class UGCAnimPlayable_SingleClipPlayer : UGCAnimPlayable_IClipPlayer // TypeDefIndex: 32891
+LINE 1255458: public class UGCCustomEntityAttributeManager : MonoSingleton<UGCCustomEntityAttributeManager> // TypeDefIndex: 32917
+LINE 1257062: public class UGCFFPlayerAvatarCache : MonoBehaviour // TypeDefIndex: 32956
+LINE 1257150: internal class UGCCustomPlayerAvatar : MonoBehaviour // TypeDefIndex: 32959
+LINE 1258159: public class UGCAirDropEntity : MonoBehaviour // TypeDefIndex: 32982
+LINE 1258201: internal class UGCBasicCameraEntity : MonoBehaviour // TypeDefIndex: 32983
+LINE 1258516: public class UGCEffectEntity : MonoBehaviour // TypeDefIndex: 32986
+LINE 1258613: public class UGCEffectEntityNew : MonoBehaviour, JEIKKKFPCIO // TypeDefIndex: 32988
+LINE 1258737: public class UGCIconEntity : MonoBehaviour // TypeDefIndex: 32990
+LINE 1259742: public class UGCSoundEntity : MonoBehaviour // TypeDefIndex: 33011
+LINE 1259926: public class UGCSoundEntityV2 : MonoBehaviour // TypeDefIndex: 33017
+LINE 1260079: public class UGCTextEntity : MonoBehaviour // TypeDefIndex: 33018
+LINE 1260140: public class UGCEntityAttributeEditor : IUGCEditor<List<OGFHBHBBANE>> // TypeDefIndex: 33019
+LINE 1263938: public class UGCSimulateAvatarEntity : Entity // TypeDefIndex: 33096
+LINE 1265223: public class UGCTimelineEditorEntityTrack : UGCTimelineEditorKeyFrameTrack // TypeDefIndex: 33122
+LINE 1265597: public class UGCTimelineEditorEntityTrackWarp : UGCTimelineEditorKeyFrameTrackWarp // TypeDefIndex: 33129
+LINE 1267046: public class UGCTimelineAlongPathPreviewEntity : UGCTimelinePreviewBaseEntity // TypeDefIndex: 33160
+LINE 1267067: public class UGCTimelineNpcPreviewEntity : UGCTimelinePreviewBaseEntity // TypeDefIndex: 33161
+LINE 1267112: public class UGCTimelinePreviewBaseEntity : IUGCTimelinePreviewEntity // TypeDefIndex: 33163
+LINE 1267149: public class UGCTimelinePreviewCameraEntity : UGCTimelinePreviewBaseEntity, JOOIOMGCLOO // TypeDefIndex: 33164
+LINE 1267194: public class UGCTimelinePreviewEntity : UGCTimelinePreviewBaseEntity // TypeDefIndex: 33165
+LINE 1271101: public class UGCFFPlayerEmoteID2Custom : UGCFFResID2CustomPackage // TypeDefIndex: 33277
+LINE 1272424: public class UGCResCustomPlayer : UGCResource // TypeDefIndex: 33321
+LINE 1272605: public class UGCResOneAvatar : UGCResource // TypeDefIndex: 33326
+LINE 1288292: public class GetEntityPropertyBlockDefineHelper : FieldExtendableBlockDefineHelper // TypeDefIndex: 33681
+LINE 1302278: internal class Player : AttackableEntity, AJFNBOLNFHD, JOOIOMGCLOO, ONIFEDDFOOH, IReusableObjectOwner, JMFCHMAHLBB, MOIBDFMJKDI, IEventContext // TypeDefIndex: 34095
+LINE 1319709: internal class AirdropPlayerMeteorite : Airdrop // TypeDefIndex: 34110
+LINE 1320273: internal class PlayerAnimationEventHandler : MonoBehaviour // TypeDefIndex: 34124
+LINE 1320379: internal class NewPlayerAnimationSystemComponent : AnimationSystemComponent // TypeDefIndex: 34129
+LINE 1321375: internal class NewPlayerFPPAnimationSystemComponent : NewPlayerAnimationSystemComponent // TypeDefIndex: 34130
+LINE 1321520: internal class NewPlayerSRAnimationSystemComponent : NewPlayerAnimationSystemComponent // TypeDefIndex: 34131
+LINE 1321583: internal class PlayerAnimComponent : AnimComponent // TypeDefIndex: 34132
+LINE 1322474: internal class PlayerAudioComponent : MonoBehaviour // TypeDefIndex: 34157
+LINE 1323091: internal class AvatarManager : MonoBehaviour // TypeDefIndex: 34178
+LINE 1324580: internal abstract class AttackableEntity : COWReplicationEntity, FDAJGPHKDCE // TypeDefIndex: 34185
+LINE 1324686: public abstract class COWReplicationEntity : ReplicationEntity // TypeDefIndex: 34186
+LINE 1324774: internal class LevelObjectAttackableEntity : AttackableEntity // TypeDefIndex: 34191
+LINE 1344779: internal class PlayerNetwork : Player, IEventContext, LPMPJBMPANM // TypeDefIndex: 34661
+LINE 1376495: public class BlowUpIceWallBallSinglePlayerHelper : LevelObjectSinglePlayerHelper // TypeDefIndex: 35257
+LINE 1377024: public class FootballPlayerSpawnPoint : MonoBehaviour // TypeDefIndex: 35275
+LINE 1379316: internal class IceDestructiblePartAttackEntity : AttackableEntity // TypeDefIndex: 35314
+LINE 1382146: internal class LevelAutoFlightBombSinglePlayerHelper : MonoBehaviour // TypeDefIndex: 35369
+LINE 1403088: public abstract class LevelObjectSinglePlayerHelper : MonoBehaviour // TypeDefIndex: 35737
+LINE 1418831: internal class MetropolisPointAttackableEntity : AttackableEntity // TypeDefIndex: 36019
+LINE 1419764: public class Entity2NBGPTreeHoleExit : Entity // TypeDefIndex: 36037
+LINE 1421203: public class SkylerBombAreaSinglePlayerHelper : LevelObjectSinglePlayerHelper // TypeDefIndex: 36076
+LINE 1431765: public class AvatarOutline : MonoBehaviour // TypeDefIndex: 36324
+LINE 1461372: public class NPCPlayerGroupChatTrigger : MonoBehaviour // TypeDefIndex: 36860
+LINE 1463259: internal class PlayerAdminAbuseShapeComponent : MonoBehaviour // TypeDefIndex: 36898
+LINE 1463582: public class PlayerAnimEventState : StateMachineBehaviour // TypeDefIndex: 36907
+LINE 1463637: public class PlayerAnimEventStateLobby : StateMachineBehaviour // TypeDefIndex: 36909
+LINE 1463687: public class PlayerAnimEventStateSpeaicalAnim : StateMachineBehaviour // TypeDefIndex: 36910
+LINE 1463721: public class PlayerAnimEventStateSpeaicalIdleAnim : StateMachineBehaviour // TypeDefIndex: 36911
+LINE 1463739: internal class PlayerAOH : PlayerNetwork // TypeDefIndex: 36912
+LINE 1463954: internal class PlayerAttributes : MonoBehaviour // TypeDefIndex: 36924
+LINE 1465105: internal class PlayerBigHeadPreHangUpdater : MonoBehaviour // TypeDefIndex: 36925
+LINE 1465131: internal class PlayerCollectionTrial : PlayerNetwork // TypeDefIndex: 36926
+LINE 1465158: internal class PlayerCollectionTrialBot : PlayerCollectionTrial // TypeDefIndex: 36927
+LINE 1465236: internal class PlayerCollectionTrialLocal : PlayerCollectionTrial // TypeDefIndex: 36928
+LINE 1465325: internal class PlayerControl : PlayerNetwork // TypeDefIndex: 36930
+LINE 1465346: public class PlayerCrossOverState : StateMachineBehaviour // TypeDefIndex: 36931
+LINE 1465372: internal class PlayerDeathMatch : PlayerNetwork // TypeDefIndex: 36932
+LINE 1465400: internal class PlayerFootballArena : PlayerSocial // TypeDefIndex: 36933
+LINE 1465561: internal class PlayerForceTutorial : PlayerNetwork // TypeDefIndex: 36939
+LINE 1465606: internal class PlayerForceTutorialBot : PlayerForceTutorial // TypeDefIndex: 36941
+LINE 1465833: internal class PlayerForceTutorialLocal : PlayerForceTutorial // TypeDefIndex: 36946
+LINE 1465977: internal class PlayerGGC : PlayerUGCCommon // TypeDefIndex: 36947
+LINE 1466023: internal class PlayerHuntingGround : PlayerNetwork, BGJFPPHDPOL // TypeDefIndex: 36949
+LINE 1466151: internal class PlayerLocalOnly : MonoBehaviour // TypeDefIndex: 36951
+LINE 1466182: public class PlayerMoveEmoteState : StateMachineBehaviour // TypeDefIndex: 36952
+LINE 1466217: public class PlayerMoveEmoteStateLobby : StateMachineBehaviour // TypeDefIndex: 36953
+LINE 1466394: internal class PlayerNetworkToken : PlayerNetwork // TypeDefIndex: 36955
+LINE 1466425: internal class PlayerPDM : PlayerDeathMatch // TypeDefIndex: 36956
+LINE 1466470: internal class PlayerReaper : PlayerNetwork // TypeDefIndex: 36958
+LINE 1467311: internal class PlayerRushingPets : PlayerNetwork, JOOIOMGCLOO // TypeDefIndex: 37005
+LINE 1467553: internal class PlayerSocial : PlayerNetwork, JNHAGHLALBO // TypeDefIndex: 37006
+LINE 1467644: internal class PlayerSocialLobbyDeformPreHangUpdater : MonoBehaviour // TypeDefIndex: 37007
+LINE 1467700: internal class PlayerSocialUGC : PlayerUGCCommon, JNHAGHLALBO // TypeDefIndex: 37009
+LINE 1467845: internal class PlayerUGCCommon : PlayerNetwork, IUGCPlayer // TypeDefIndex: 37015
+LINE 1468071: internal class PlayerUGCOffline : Player, IUGCPlayer // TypeDefIndex: 37016
+LINE 1468228: internal class PlayerWereWolves : PlayerNetwork, JOOIOMGCLOO // TypeDefIndex: 37017
+LINE 1468414: internal class PlayerZombieBR : PlayerNetwork // TypeDefIndex: 37018
+LINE 1468645: internal class Player_FPPModel : MonoBehaviour // TypeDefIndex: 37028
+LINE 1468960: internal class Player_TrainingHumanTarget : Player, IBridgingEntity // TypeDefIndex: 37040
+LINE 1469154: internal class Player_TrainingHumanTarget_Stand : Player_TrainingHumanTarget // TypeDefIndex: 37041
+LINE 1469209: internal class Player_Watching : Player // TypeDefIndex: 37042
+LINE 1479210: internal class PlayerSkillNinjaGirlProjectileHolder : MonoBehaviour // TypeDefIndex: 37203
+LINE 1481628: public class VFXPlayerSkillTrackingShockIcewallIndicatorController : MonoBehaviour // TypeDefIndex: 37245
+LINE 1482781: internal class PlayerSpawner : BaseLevelObject // TypeDefIndex: 37261
+LINE 1482932: public class AvatarTrace : MonoBehaviour // TypeDefIndex: 37268
+LINE 1484727: public class SceneEditIconEntity : SceneEditObjectBase // TypeDefIndex: 37320
+LINE 1484877: public class SceneEditObjectEffectEntityGeneratorObject : SceneEditObjectBase // TypeDefIndex: 37322
+LINE 1485178: public class SceneEditSoundEntity : SceneEditObjectBase // TypeDefIndex: 37330
+LINE 1485325: public class SceneEditTextEntity : SceneEditObjectBase // TypeDefIndex: 37332
+LINE 1488879: internal class SceneEditObjectAttrEntityGenerator : SceneEditObjectAttrBase // TypeDefIndex: 37390
+LINE 1489768: public class SceneEditObjectEffectEntityGenerator : SceneEditObjectAttrBase // TypeDefIndex: 37409
+LINE 1493910: public class SceneEditObjectEntityGeneratorObject : SceneEditObjectBase // TypeDefIndex: 37503
+LINE 1498822: public class SpecialCharacterVoiceTriggerManager : MonoSingleton<SpecialCharacterVoiceTriggerManager> // TypeDefIndex: 37613
+LINE 1502007: public class UIHudEntityGetterController : UIBaseController // TypeDefIndex: 37694
+LINE 1504096: public class BE_BlockSectionHeader_EntityGetter : MonoBehaviour, OPJEOINDGDG // TypeDefIndex: 37730
+LINE 1505949: internal class UGCAimAssistEntity : MonoBehaviour, FDAJGPHKDCE // TypeDefIndex: 37762
+LINE 1512134: public class CameraTrackableEntityBase : MonoBehaviour, JOOIOMGCLOO // TypeDefIndex: 37916
+LINE 1516908: internal class VerticleViewPlayer : AttackableEntity // TypeDefIndex: 37992
+LINE 1520491: public class UIElitePassTopPlayerLeftWingController : UIBaseController // TypeDefIndex: 38084
+LINE 1520513: public class UIElitePassTopPlayerRightWingController : UIBaseController // TypeDefIndex: 38085
+LINE 1525127: public class UIHudMapPlayerArrowScoutDrivingView : MonoBehaviour // TypeDefIndex: 38192
+LINE 1525975: public class UGCEntityRepData : IUGCObjectPoolItem // TypeDefIndex: 38217
+LINE 1526083: public class UGCEntityRepDataItem : IUGCObjectPoolItem // TypeDefIndex: 38219
+LINE 1527236: public class UGCAvatarModule : IUGCModuleAvatar, IUGCModule // TypeDefIndex: 38246
+LINE 1539827: public class UGCTimelineEntityTrack : UGCTimeLineTrackBase // TypeDefIndex: 38493
+LINE 1541114: internal class UGCPlayerBridge : IBridgingEntity, IUIModelDataChangeObserver // TypeDefIndex: 38524
+LINE 1542271: public sealed class UGCReusableEntityPoolManger : IDisposable // TypeDefIndex: 38549
+LINE 1542433: public sealed class UGCReusableEntityPoolAutoRelease : MonoBehaviour // TypeDefIndex: 38552
+LINE 1548519: public class LEntity : PooledClassObject, IEntityTicker, IEntityInfo // TypeDefIndex: 38607
+LINE 1548718: public abstract class LReplicationEntity : LEntity // TypeDefIndex: 38608
+LINE 1552799: public class EventDispatcherOpt : EventDispatcher // TypeDefIndex: 38696
+LINE 1557503: public class Entity : MonoBehaviour, IEntityTicker, IEntityInfo // TypeDefIndex: 38788
+LINE 1557898: public abstract class ReplicationEntity : Entity // TypeDefIndex: 38792
+LINE 1902117: internal class ClientIdentity : Identity // TypeDefIndex: 40590
+LINE 1902659: internal abstract class ServerIdentity : Identity // TypeDefIndex: 40601
+LINE 1902713: internal class ClientActivatedIdentity : ServerIdentity // TypeDefIndex: 40602
+LINE 1902740: internal class SingletonIdentity : ServerIdentity // TypeDefIndex: 40603
+LINE 1902758: internal class SingleCallIdentity : ServerIdentity // TypeDefIndex: 40604
+LINE 2080063: internal class PlayerConnectionInternal : IPlayerEditorConnectionNative // TypeDefIndex: 42385
+LINE 2080128: public class PlayerPrefsException : Exception // TypeDefIndex: 42386
+LINE 2087662: public class PlayerConnection : ScriptableObject // TypeDefIndex: 42697
+LINE 2100566: public sealed class CharacterSetECI : ECI // TypeDefIndex: 43064
+LINE 2134352: public class Avatar : Object // TypeDefIndex: 43816
+LINE 2134596: public sealed class AvatarMask : Object // TypeDefIndex: 43823
+LINE 2151522: public class CharacterController : Collider // TypeDefIndex: 43964
+LINE 2167310: public sealed class VideoPlayer : Behaviour // TypeDefIndex: 44374

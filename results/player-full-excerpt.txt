@@ -1,0 +1,603 @@
+
+===== PLAYER CLASS AT LINE 1302278 =====
+internal class Player : AttackableEntity, AJFNBOLNFHD, JOOIOMGCLOO, ONIFEDDFOOH, IReusableObjectOwner, JMFCHMAHLBB, MOIBDFMJKDI, IEventContext // TypeDefIndex: 34095
+{
+	// Fields
+	private Material[] JILDJFLJMCI; // 0x88
+	private bool APABJHDNHDA; // 0x90
+	private Material IGHAKIBNOJB; // 0x98
+	private Material DLCGMCGNPCO; // 0xA0
+	private MaterialPropertyBlock JGCKKFMNJCB; // 0xA8
+	private uint EKDGEIKEDOM; // 0xB0
+	private UMAData DIGDEDABKMB; // 0xB8
+	private LazyDictionary<uint, uint> MNLONOLELFF; // 0xC0
+	private LazyDictionary<uint, uint> BIAJENNJFMH; // 0xC8
+	private readonly LazyDictionary<uint, GPABHBPMNLB> GIJGCACMDCK; // 0xD0
+	private readonly List<DBFHCIFNPJF> HLINKHHPIBF; // 0xD8
+	private readonly HashSet<uint> DIJDDNJJOEJ; // 0xE0
+	public bool IsFrozenKnockDown; // 0xE8
+	[CompilerGenerated]
+	private bool <GDGPLAIGNIA>k__BackingField; // 0xE9
+	private Dictionary<ulong, Player.ANIKAFJJJMK> BPMKICHIOIA; // 0xF0
+	private ResourceID BGDOPONFKJE; // 0xF8
+	private HashSet<uint> HLIHDKBBDLF; // 0x100
+	private ResourceID FOLAEEDBOON; // 0x108
+	private ResourceID FDAHOGHIOEB; // 0x10C
+	private Vector3 AFDLBONJIEK; // 0x110
+	private Dictionary<uint, Player.GEKNAHLNEBH> EANAIGMMDDN; // 0x120
+	private bool FPILPHOALHC; // 0x128
+	private Dictionary<uint, Player.PCBFKJMEMIG> OFDLGIHGNKI; // 0x130
+	private readonly Dictionary<uint, int> FDDPPIBMPGJ; // 0x138
+	private AudioResource DIHJFBIKJKF; // 0x140
+	private readonly HashSet<uint> GAANHJCPEDA; // 0x148
+	private readonly Dictionary<uint, Player.GDBNHCNEEJE> LOGIPIEKHPK; // 0x150
+	private uint EANEEIHKIPH; // 0x158
+	private Vector3 NMAJMPNENAF; // 0x15C
+	private List<uint> GACDAAOJLJP; // 0x168
+	private UIHudStormBuffProgressController BIPCIJLAJOI; // 0x170
+	private const float ECJMOECMFJA = 1;
+	private Dictionary<uint, List<uint>> EJCILMJIANN; // 0x178
+	private Dictionary<uint, List<uint>> NHDJPMLEMKI; // 0x180
+	private Dictionary<uint, OAEJAOHALBJ> MHFOJCMGENN; // 0x188
+	private Comparison<LBEGNBJCAOD> PEGOHAHOBBA; // 0x190
+	private List<LBEGNBJCAOD> LDOBLBGOIKH; // 0x198
+	private List<LBEGNBJCAOD> DJFNDNGCEHE; // 0x1A0
+	private List<LBEGNBJCAOD> BNPJOJFEDMF; // 0x1A8
+	private Comparison<FOJDIENJPEP> AODNNNKGIAB; // 0x1B0
+	private List<FOJDIENJPEP> EFOGIEEICPE; // 0x1B8
+	private uint NDLKNOMPLKL; // 0x1C0
+	private uint CIIJPIDPPFK; // 0x1C4
+	private uint EBMNEEHJMCC; // 0x1C8
+	private bool LFOHODKMJHH; // 0x1CC
+	private LLAJDCIDIPF MOBHAJIJJLH; // 0x1D0
+	private PABGEHGIKIL EPDGAHEGKAD; // 0x1D8
+	private HJAGIEJPDGB PIPEFFPLLJI; // 0x1E0
+	private Dictionary<uint, Player.IPHJJEBANLI> OMPMPBOHIIJ; // 0x1E8
+	private Dictionary<uint, NPAANKEJOKB> KCAOBCGKMHM; // 0x1F0
+	private MEMJDPIMBDK APKIEEPHDFJ; // 0x1F8
+	private LOEHBEGEOPM BNKIBKOGHCG; // 0x200
+	private Dictionary<ulong, Player.FCKMILOGOFF> IJDPFIFFPKC; // 0x208
+	private Dictionary<uint, Player.EKEDADOLANC> FMKNDOJFLCP; // 0x210
+	private Dictionary<ulong, Player.GJGFNGFMMAP> EANDPNHNKPO; // 0x218
+	private bool MFILLABHJON; // 0x220
+	private readonly Dictionary<uint, float> MJIMKLCKACN; // 0x228
+	private int CFANLEOIPGM; // 0x230
+	private int DNFIGCHENPO; // 0x234
+	private bool AKPLBKIIGHF; // 0x238
+	private Dictionary<uint, Player.PNFEIFFLAML> MFEDADKAHKK; // 0x240
+	private GameObject ANGIMKAHMKC; // 0x248
+	private HashSet<uint> JNAHCDNICOI; // 0x250
+	private HashSet<uint> GJOGFBCEDFE; // 0x258
+	private uint DKDMFICGFBM; // 0x260
+	private uint MBOGAELLIJL; // 0x264
+	private GameObject NLOMEHJHCCA; // 0x268
+	private uint CIJMGFFENJD; // 0x270
+	private float LIKCECICFIK; // 0x274
+	public float GBFootballEndTime; // 0x278
+	public float GBFootballStartTime; // 0x27C
+	private GBGPFootballHitFlyTrigger JGDJPHHDGJH; // 0x280
+	private bool JLNIOPHFNCD; // 0x288
+	private bool IJAFBKJMDNG; // 0x289
+	private bool FCDHLCNGHCP; // 0x28A
+	[CompilerGenerated]
+	private Vector3 <FFIIFLHAPIO>k__BackingField; // 0x28C
+	private Coroutine NMDDNINPNDG; // 0x298
+	private float AFHLDPOHCBO; // 0x2A0
+	private Player DNGPCBHMAAG; // 0x2A8
+	private Vector3 EBCCDAPMMEC; // 0x2B0
+	private float LKELKPPKLNB; // 0x2BC
+	private const float HDACDAKBAPN = 0.1;
+	private bool BCNLNECBLGK; // 0x2C0
+	public uint InteractingReviveBoxID; // 0x2C4
+	public LevelSeafoodLittleGirl CurrSeafoodLittleGirl; // 0x2C8
+	public bool UGCRequestJump; // 0x2D0
+	public bool UGCStartFiring; // 0x2D1
+	public int JumpCount; // 0x2D4
+	[CompilerGenerated]
+	private bool <GLBLKGHHINA>k__BackingField; // 0x2D8
+	[CompilerGenerated]
+	private PhysicalCCT <IAGCOKJGJJC>k__BackingField; // 0x2E0
+	private Vector3 FPABPCMMAPD; // 0x2E8
+	public static Player.PEEAPHEFEGD m_PlayerFiringEvt; // 0x0
+	public static Player.MNHMDDLNBME m_PlayerHPChangeEvt; // 0x8
+	public static Player.FANJCCEMMAH m_PlayerEPChangeEvt; // 0x10
+	public static Player.NPBHAGEDMLL m_PlayerIncreaseShootAndMoveSpeedSyncEvt; // 0x18
+	public static Player.IFOHMGLFMCJ m_PlayerTeamShieldEvt; // 0x20
+	public static Player.GJADLKKNMAA m_PlayerLandingFightProtectionInfoChangeEvt; // 0x28
+	public static Player.HKBMFHCMBKN m_PlayerSerachEvt; // 0x30
+	public static Player.ABDFGGBFAOA m_PlayerAimEvt; // 0x38
+	public static Player.BGPHLFDNCBG PlayerSkillBrightEvt; // 0x40
+	public static Player.IEMHAKOMAJJ PetSkillBrightEvt; // 0x48
+	public static Player.GNIDMOIIDOP PlayerSkillPassiveCDEvt; // 0x50
+	public static Player.KLIGIIDNIFG PetSkillCDEvt; // 0x58
+	public static Player.CNFBGMLAIBF HudPlayerSkillBrightAnimEvt; // 0x60
+	public static Player.IDJFPBHDBHA HudPetSkillBrightAnimEvt; // 0x68
+	public static Player.AOABLHIIKFC HudPlayerSkillFlashAnimEvt; // 0x70
+	public static Player.FNMPCKBJAAG HudPetSkillFlashAnimEvt; // 0x78
+	public static Player.MKOKPCMGJHK HudPetSkillChangeIconEvt; // 0x80
+	public static Player.EMJGIBCJLOF HudPlayerSkillPassiveCDAnimEvt; // 0x88
+	public static Player.LDKKKGOJCMB HudPetSkillCDAnimEvt; // 0x90
+	public static Player.LJHFPAPOOIN m_LocalPlayerHitEvt; // 0x98
+	public static Player.AHOBOJNHDEB m_LPickupAreaEvt; // 0xA0
+	public static Player.DHABMIBMENJ m_PickupAreaEvt; // 0xA8
+	public static Player.DOODOOJMPCC m_PreparationCancelEvt; // 0xB0
+	public static Player.MMMLMCNDFDO m_PlayerSPChangeEvt; // 0xB8
+	public static Player.OEJDEAOGEGF hitArmorEvent; // 0xC0
+	public static Player.HGMJFCMJAGC PlayerIDEvt; // 0xC8
+	public static Player.EDNCHBCACFE PlayerBoolStateEvt; // 0xD0
+	public static Player.ICDHPFKEDKO PlayerKillEvt; // 0xD8
+	public static Player.PONHGFMOCNL PersonaHitEvt; // 0xE0
+	public static Player.CMGFOIMCBHN PersonaBreakEvt; // 0xE8
+	public static Player.PNMKAFJOPBC PlayerChangeTeamEvt; // 0xF0
+	private bool PCPJEEMNMNJ; // 0x2F4
+	private static readonly Player.OLONMBAMCBM POAMMCEGBPE; // 0xF8
+	private Player.OLONMBAMCBM AADEKPOLKKP; // 0x2F8
+	public LazyDictionary<uint, uint> InventoryMap3P; // 0x300
+	public LevelBombModeBomb TriggerBombModeBomb; // 0x308
+	protected Player.FHINCLNDNLD HKMILBAMPFC; // 0x310
+	protected Dictionary<HMGPJFPFGNN, Player.FHINCLNDNLD> CJJPDDLANKN; // 0x318
+	protected ResourceID FNLCMIBLOEF; // 0x320
+	protected uint HLKENAAGNOK; // 0x324
+	protected GameObject EEFMMCLGEPM; // 0x328
+	protected ResourceID AFGBFIGINMF; // 0x330
+	private Dictionary<uint, int> OFIFFGAILAP; // 0x338
+	private Dictionary<int, uint> EEDECLLFDII; // 0x340
+	private Dictionary<int, uint> EFBMEGJBLOE; // 0x348
+	private LazyDictionary<uint, GameObject> GGBJHOPIHDJ; // 0x350
+	protected GameObject EMOINDFBEDA; // 0x358
+	protected uint NFDHCBIEIDI; // 0x360
+	public bool isInZeppelin; // 0x364
+	protected uint JEFFKHHCGAF; // 0x368
+	private bool GJLBHIJNGAH; // 0x36C
+	private bool GBEMEMLBHEO; // 0x36D
+	private float ACPNCMIEBNN; // 0x370
+	private float JBCBDOAEFIB; // 0x374
+	protected bool CLCPEBKNOFD; // 0x378
+	protected GameObject JIGBACJPILF; // 0x380
+	private Dictionary<uint, ushort> FMLIPBHMIBD; // 0x388
+	public List<LevelMovePlatform> m_PendingMovePlatformList; // 0x390
+	protected Vector3 PKDLAHCEIPM; // 0x398
+	public bool UseAimForwardAsForward; // 0x3A4
+	public bool NeedShowVehicleScanTips; // 0x3A5
+	public bool NeedShowVehicleFortressTips; // 0x3A6
+	private bool LOFICNEHLOA; // 0x3A7
+	private bool IKPDJJIGLCO; // 0x3A8
+	public bool IsPersonaEPDown; // 0x3A9
+	public bool IsPersonaEPUp; // 0x3AA
+	public Action LateUpdateFunc; // 0x3B0
+	protected bool LGJBCONJIMJ; // 0x3B8
+	protected Vector3 HLCCJOOGMLI; // 0x3BC
+	private float JPKIENLAAIA; // 0x3C8
+	private Action MNONCFKGKDD; // 0x3D0
+	private float KPHAOGAPNKG; // 0x3D8
+	private float LKJIAPCFKMC; // 0x3DC
+	public static float REQUEST_STROP_ACTION_CD; // 0x100
+	private float OBBELPCKDKI; // 0x3E0
+	public static OKPIHDBPENE s_bbUpdateRes; // 0x108
+	private static List<string> JBOCGPHECFC; // 0x110
+	private static Dictionary<string, Player.ADMNGLOGIDL> KMCAJJMJFHA; // 0x118
+	protected readonly LazyDictionary<uint, WeaponSkinRightDesc> JCMHGMLIMNE; // 0x3E8
+	[CompilerGenerated]
+	private bool <IJCIIELNADO>k__BackingField; // 0x3F0
+	[CompilerGenerated]
+	private float <CBCCGEAHAIA>k__BackingField; // 0x3F4
+	private KOBFDPCGFND COFIHDBFFBE; // 0x3F8
+	[CompilerGenerated]
+	private bool <NLPFINILHKA>k__BackingField; // 0x3FC
+	private List<Player.HHGFFNFHCGI> CGGCIFBFKNA; // 0x400
+	protected GameObject AIDCOGCJJFK; // 0x408
+	private EmoteLeaderCollider GBLKGKIHENG; // 0x410
+	protected GameObject EHDHNDKJPMO; // 0x418
+	protected bool FNGGPJGCNLE; // 0x420
+	public uint m_KnockDownDamagePerSec; // 0x424
+	private bool DNADIDMIALM; // 0x428
+	protected uint NHGJPFGDKBF; // 0x42C
+	private ODAOOGDOENO OIGFIDIBBPO; // 0x430
+	private OMDOLGHHCIC DBAJKPFAMKG; // 0x438
+	[CompilerGenerated]
+	private float <HGMLMOMMIAF>k__BackingField; // 0x440
+	[CompilerGenerated]
+	private BCEIECBLPEM <KFLPLILOBEG>k__BackingField; // 0x444
+	private CommonMeshEffect GELMKADDPMJ; // 0x448
+	private float HBEJPAINMGK; // 0x450
+	private ResourceID CBBMHLKGDLC; // 0x454
+	private bool CODLPGOKPKO; // 0x458
+	public Transform MainCameraTransform; // 0x460
+	private Player.PPEBAKCDIGC OJLJBBPAOEJ; // 0x468
+	private uint GELBAEMDGPG; // 0x46C
+	protected ulong KOFIDKBHDBD; // 0x470
+	public bool IsCadet; // 0x478
+	protected HMGPJFPFGNN JDDGEGLJPPD; // 0x480
+	protected bool NKGLJMGAAEE; // 0x498
+	protected ulong JCPOONIFNID; // 0x4A0
+	[CompilerGenerated]
+	private int <FOAMAHBCNEF>k__BackingField; // 0x4A8
+	public uint TeamModeID; // 0x4AC
+	public bool IsShowEquip; // 0x4B0
+	[CompilerGenerated]
+	private HMGPJFPFGNN <AFLEJMDADNE>k__BackingField; // 0x4B8
+	[CompilerGenerated]
+	private uint <IAJHANAMCMG>k__BackingField; // 0x4D0
+	[CompilerGenerated]
+	private string <HGJNFGEBDKN>k__BackingField; // 0x4D8
+	[CompilerGenerated]
+	private string <PEFHALLLKNL>k__BackingField; // 0x4E0
+	[CompilerGenerated]
+	private uint <KJAKEDPLDIN>k__BackingField; // 0x4E8
+	[CompilerGenerated]
+	private uint <IKNLPPMDKFE>k__BackingField; // 0x4EC
+	public bool PartyGameComboChanged; // 0x4F0
+	public uint PartyGameMusicShootingIndex; // 0x4F4
+	public uint ServerGameMusicShootingIndex; // 0x4F8
+	protected object ODCJOIGJFLP; // 0x500
+	protected string ELAEOPJOCGD; // 0x508
+	public string OriginalNickName; // 0x510
+	public bool IsClientBot; // 0x518
+	private bool AGGAGCKPEFC; // 0x519
+	private ulong FCCCNIBKCAB; // 0x520
+	private uint OKBMKFOBOIN; // 0x528
+	private List<AvatarSkillData> IKFACMGKLHI; // 0x530
+	protected bool HOMCGBPPAJC; // 0x538
+	[CompilerGenerated]
+	private bool <PONFHGGBMLI>k__BackingField; // 0x539
+	private EPreparationTimerType BLDEBJAKPDA; // 0x53C
+	protected TBlackBoard PMJIGCJCCOP; // 0x540
+	protected UserControlHandler CFGCFOJMDMO; // 0x548
+	protected CharacterController DCDEAPCHEEH; // 0x550
+	private bool GDKFBPFAIHC; // 0x558
+	private bool OHBIHFMELPA; // 0x559
+	private uint MAHFPHNIFHL; // 0x55C
+	private bool HEGCFGMJOND; // 0x560
+	private bool POEBONMLBKL; // 0x561
+	protected uint FEHHEDOJCGN; // 0x564
+	protected bool MLHFINNCDNJ; // 0x568
+	[CompilerGenerated]
+	private uint <JBNNNAFCMEI>k__BackingField; // 0x56C
+	public bool m_GetInVehicle; // 0x570
+	protected bool BKFCGCIOMAL; // 0x571
+	[CompilerGenerated]
+	private bool <POIIEAOLGPN>k__BackingField; // 0x572
+	[CompilerGenerated]
+	private bool <DNGGJECOONL>k__BackingField; // 0x573
+	[CompilerGenerated]
+	private bool <LLOFOGGLGKK>k__BackingField; // 0x574
+	[CompilerGenerated]
+	private bool <GNHCMHGFPDE>k__BackingField; // 0x575
+	[CompilerGenerated]
+	private AvatarEffect.EPlayerLastKillState <KCPDLPECIMI>k__BackingField; // 0x578
+	[CompilerGenerated]
+	private bool <CACNLKFEBGP>k__BackingField; // 0x57C
+	private bool NBCKPCONDKP; // 0x57D
+	private bool AFLAFKCIKFA; // 0x57E
+	private bool NOJJACBMEAI; // 0x57F
+	private bool CJLKKEPCPDN; // 0x580
+	private bool OGHAPHKHEPF; // 0x581
+	[CompilerGenerated]
+	private bool <MABBPCJLEOF>k__BackingField; // 0x582
+	protected LevelAmmoBox IDDHGBDOCOM; // 0x588
+	[CompilerGenerated]
+	private uint <IOIBLEDEFOD>k__BackingField; // 0x590
+	[CompilerGenerated]
+	private string <LJDLHECNAFP>k__BackingField; // 0x598
+	[CompilerGenerated]
+	private bool <ILJCPNIMPHI>k__BackingField; // 0x5A0
+	public Vector3 TeamMapMark; // 0x5A4
+	public bool ShowMapMark; // 0x5B0
+	public bool ShowMarkBtn; // 0x5B1
+	public uint CachedLastDriveVehicleObjID; // 0x5B4
+	public float InCount; // 0x5B8
+	public float UnCount; // 0x5BC
+	public uint GetCount; // 0x5C0
+	public uint AimCount; // 0x5C4
+	private Quaternion KPJBJIPPDEA; // 0x5C8
+	public float Speed; // 0x5D8
+	private float KDIKCPAIFOF; // 0x5DC
+	private Queue<float> HOFFMNDPEEN; // 0x5E0
+	public float ACount; // 0x5E8
+	private bool FPGLLDABNJI; // 0x5EC
+	private bool BHHDDBNOIKE; // 0x5ED
+	private bool NPMNKCCKMLC; // 0x5EE
+	private bool HPGLEGOCNIH; // 0x5EF
+	private bool DLKOKBOPCOM; // 0x5F0
+	private bool FKJKGNGKKGE; // 0x5F1
+	private float IHDDDCIIGCG; // 0x5F4
+	protected AvatarEffect PNAFDDEIFFC; // 0x5F8
+	protected GameObject NPJHEECONON; // 0x600
+	protected PropAnimComponent OENEAGDFKCK; // 0x608
+	protected GameObject DACEJLFFPAL; // 0x610
+	protected ResourceID HILBGGLPDFP; // 0x618
+	protected BattleFlagConfigData ALGOBJJOGAM; // 0x620
+	protected IEnumerator AJNMABKFKEI; // 0x628
+	protected IEnumerator POPJPAAMJAE; // 0x630
+	protected IEnumerator PHBELMIGNGM; // 0x638
+	private uint MMGGCKBCILE; // 0x640
+	private bool EMFFLGHPCKI; // 0x644
+	[CompilerGenerated]
+	private bool <AFEADLODBHM>k__BackingField; // 0x645
+	private uint LCKMKIJFHKI; // 0x648
+	private uint OPECBAMHJFA; // 0x64C
+	private int MKOBEADHBHO; // 0x650
+	private uint IINCBPHHNJD; // 0x654
+	private uint KCCMEOMGLLC; // 0x658
+	private uint MLPBEBFFLPP; // 0x65C
+	public bool lockTransformMusicWhenUpdate; // 0x660
+	private uint DOCLBBDAKID; // 0x664
+	[CompilerGenerated]
+	private EDuoEmoteStage <MAJJAOPMAJD>k__BackingField; // 0x668
+	private uint CEMFKIPCBCJ; // 0x66C
+	private ResourceID ONNGPACDGMC; // 0x670
+	[CompilerGenerated]
+	private uint <PLKGFLMKMJN>k__BackingField; // 0x674
+	public LLKBKJNHFAO ActiveUISightingWeapon; // 0x678
+	protected NMOIKEFPIIJ PKCDNEFNKDF; // 0x680
+	public bool NextFireActionFromAuxButton; // 0x688
+	[CompilerGenerated]
+	private Quaternion <FABFBCAOJLP>k__BackingField; // 0x68C
+	private FDAJGPHKDCE ADLBOJDIGBC; // 0x6A0
+	private static Player EGGFMHCAJKD; // 0x120
+	[CompilerGenerated]
+	private Quaternion <OKOONBOMFOO>k__BackingField; // 0x6A8
+	public PAANDJMBFPK m_AimAssist; // 0x6B8
+	public AKIBFIEGKAB m_AimAssistForIceWall; // 0x6C0
+	[CompilerGenerated]
+	private bool <OOMHCFJHOOJ>k__BackingField; // 0x6C8
+	private float IFHNPFEPGEE; // 0x6CC
+	private bool PFAJCJCHMDM; // 0x6D0
+	private bool GIFJOCJIGCH; // 0x6D1
+	private bool KBPAHDBHLMI; // 0x6D2
+	private HashSet<int> MJKODBGPJLM; // 0x6D8
+	private EAimAssist AEMKEONCNGA; // 0x6E0
+	private LLKDKHNLKLC KANGNIAELKN; // 0x6E8
+	private GBLBPEIBBFE BOMLIANPOME; // 0x6F0
+	protected LCHKFEMNNCB EFKNNILBNKC; // 0x6F8
+	protected MGCLLPBFNCA LININGMHEPA; // 0x700
+	protected PNENKICOHND FHKBNICOEJK; // 0x708
+	protected FollowCamera NPIGAIENJIN; // 0x710
+	protected ITransformNode JPACKCKBADE; // 0x718
+	protected ITransformNode HMLALBOMDAL; // 0x720
+	protected ITransformNode INEPNBALPHG; // 0x728
+	protected ITransformNode KNJOKBDGPMN; // 0x730
+	protected ITransformNode KADGPAFBOAC; // 0x738
+	protected ITransformNode EECJAPHIMMI; // 0x740
+	protected ITransformNode AAPGFKBKNCI; // 0x748
+	protected ITransformNode DPLNKFDAHPP; // 0x750
+	protected ITransformNode APHIAECBMMD; // 0x758
+	protected ITransformNode EEFKPLNIDLN; // 0x760
+	protected ITransformNode OFOPKIODGPG; // 0x768
+	protected ITransformNode EFHCJPCCEHA; // 0x770
+	protected ITransformNode MKDLGMJMGGK; // 0x778
+	protected Transform DHAEKPLOBKB; // 0x780
+	protected ITransformNode MICENIOIEPG; // 0x788
+	protected ITransformNode DIDMKIFFHKD; // 0x790
+	protected ITransformNode FOGNMODFNDO; // 0x798
+	protected ITransformNode CFHOCGBOEEH; // 0x7A0
+	protected ITransformNode JJHDJGHFMEL; // 0x7A8
+	protected ITransformNode AFPCCHJCJHB; // 0x7B0
+	protected Collider ECGMGLKPHAG; // 0x7B8
+	protected AACOHFNEAJJ OBLDMCJDNGE; // 0x7C0
+	protected DKCPHCFCDBN JMBGFLMICKJ; // 0x7C8
+	protected FKGMCMAFMLK KOOIKFIFLGN; // 0x7D0
+	private bool GDBCOEALFDK; // 0x7D8
+	protected NewPlayerAnimationSystemComponent FCJAEEBIPPK; // 0x7E0
+	protected PlayerAttributes PPDMHPONIEF; // 0x7E8
+	protected AvatarManager BOMCDKLAAPD; // 0x7F0
+	protected AvatarDynamicEffectManager BLCMPJFLAKM; // 0x7F8
+	protected AvatarPropManager NHHBBEIFIAH; // 0x800
+	protected PropertyData GEEOOOEHGML; // 0x808
+	protected BigHeadComponent HCJLFIBKMMA; // 0x810
+	private PlayerAdminAbuseShapeComponent FHCOFHINIBJ; // 0x818
+	protected BigHeadDataConfig APHJCBHPCDM; // 0x820
+	protected float GMKODECJDEA; // 0x828
+	protected bool FCDDEBBIFNI; // 0x82C
+	protected GameObject KOFGDAEEHNA; // 0x830
+	private IceWallMakerData PMOKGFIKBOI; // 0x838
+	[CompilerGenerated]
+	private bool <EPJMMGIDDKH>k__BackingField; // 0x840
+	[CompilerGenerated]
+	private bool <BMKONGKJFGM>k__BackingField; // 0x841
+	protected NavMeshAgent OGAEBPNLPKL; // 0x848
+	[CompilerGenerated]
+	private NetworkPet <HCEFCEFGBMK>k__BackingField; // 0x850
+	private bool BMAIFAOBHFK; // 0x858
+	public bool PetForceHide; // 0x859
+	private bool FGLENBJBKOM; // 0x85A
+	[CompilerGenerated]
+	private bool <HANAKCCHJLE>k__BackingField; // 0x85B
+	private bool CBKCAEIGBMM; // 0x85C
+	[CompilerGenerated]
+	private bool <COCIBDLPOCC>k__BackingField; // 0x85D
+	[CompilerGenerated]
+	private uint <HHBBPIJHPFN>k__BackingField; // 0x860
+	private float EEGABLDJDMC; // 0x864
+	private Vector3 AALGPNNAFDB; // 0x868
+	private float OABNMKMNCDH; // 0x874
+	public const float RECOVER_FROM_HIT_FLY_INTERVAL = 0.5;
+	public POBDEPMEKID HitFlyInfo; // 0x878
+	private bool CPMCGNCKIGN; // 0x880
+	private bool JKCLMOANMGN; // 0x881
+	private float BPEHINGCHLP; // 0x884
+	private float EGMDNABDNOM; // 0x888
+	protected bool NBIALNHJLEI; // 0x88C
+	protected const int LGCBMPKGMNM = 3;
+	public uint CallSetAimRotationCount; // 0x890
+	public string TeamColorStr; // 0x898
+	protected BFLJELIKOKO BDINPCKJMML; // 0x8A0
+	protected TBTAction MMKOFHJNDBO; // 0x8A8
+	protected NAEPGDMBJPC LNOLMFBBDED; // 0x8B0
+	protected TBTAction LMCCIOHINIL; // 0x8B8
+	protected TBTAction BMEGKLKPMEO; // 0x8C0
+	[CompilerGenerated]
+	private bool <DDBPMDMHGBL>k__BackingField; // 0x8C8
+	private Player.CEIIKFIIFHB CBOPILCNJMN; // 0x8CC
+	private bool MHIICKGONBP; // 0x8D0
+	private Player.BJIMBEGFOKP FAEEDECOOHP; // 0x8D4
+	private int OPAKMAOBODB; // 0x8D8
+	private List<int> FHKCCNHGFJG; // 0x8E0
+	private PBJFPNMNEIK AMOGBPBIKFJ; // 0x8E8
+	private EntityInfo AFPIMELEADF; // 0x8F0
+	private Player.JILFIOFILDJ JAHJOCFDKNP; // 0x908
+	private EntityInfo PCGFPGJGILJ; // 0x910
+	protected List<Player.JILFIOFILDJ> FIHDNPIHHHH; // 0x928
+	protected List<Player.JILFIOFILDJ> DBOIJDDNLLF; // 0x930
+	private List<EntityInfo> CMGANJFACGK; // 0x938
+	protected int LAOCPFHDJOI; // 0x940
+	protected Vector3 FCELMCGOFGJ; // 0x944
+	protected Vector3 IBNNDLDBEDB; // 0x950
+	protected bool NMBCADHOMGD; // 0x95C
+	protected bool KFKIKDCDNKJ; // 0x95D
+	private List<int> PHOGPFELMHL; // 0x960
+	private List<int> MNHEJIGJHOL; // 0x968
+	private List<int> CEFMHIDLOEJ; // 0x970
+	private Dictionary<uint, float> FOEJHAHNMAK; // 0x978
+	private List<ClimbingTrigger> IBOCDIGMCMH; // 0x980
+	private ClimbingTrigger CKBNMIFJMIF; // 0x988
+	private bool HKFBIFPACLM; // 0x990
+	private bool JECNGOJONHJ; // 0x991
+	private Collider GFDKFDGLHNK; // 0x998
+	public LevelDoor CurProcessLevelDoor; // 0x9A0
+	protected Vector3 HBKPFHPPFGI; // 0x9A8
+	protected Vehicle GBAOHOKAIGP; // 0x9B8
+	public LevelTechBuildSafeZoneController m_SafeZoneCtrlIAmIn; // 0x9C0
+	public LevelAstrolGate m_AstrolGateIAmIn; // 0x9C8
+	protected LevelStrop MKKLFDLCPLL; // 0x9D0
+	protected int JEAOMENPIIO; // 0x9D8
+	protected bool DIIKOCBLPML; // 0x9DC
+	protected float EGEHEFFKKEC; // 0x9E0
+	public bool IsStropDash; // 0x9E4
+	protected FerrisWheelSeatGroup GFHMDFOLDPN; // 0x9E8
+	protected float LODEBDNKOAA; // 0x9F0
+	protected float KNKGMAKOGCH; // 0x9F4
+	protected bool PMKBGCKKGNI; // 0x9F8
+	protected Vector3 CPFGJPKBDON; // 0x9FC
+	protected Vector3 JPPFIONNHDP; // 0xA08
+	protected Vector3 ADOANNLEIKM; // 0xA14
+	protected Vector3 OGEDBPFOBNK; // 0xA20
+	protected LevelChair DMPEAIJANHO; // 0xA30
+	protected LevelSeesaw DHNAKJODIPP; // 0xA38
+	protected int KBLIGFGGMNO; // 0xA40
+	protected LevelCatapult DNMGOPNELPH; // 0xA48
+	protected LevelCannon EMFMFCAENIM; // 0xA50
+	protected Quaternion INECGPFCENJ; // 0xA58
+	protected Quaternion AALNKOEKEPP; // 0xA68
+	protected LevelFerrisWheel LJKKMFANJJI; // 0xA78
+	protected ITransformNode LJIGGAOOHDF; // 0xA80
+	protected ITransformNode CNLGKDEADPG; // 0xA88
+	protected ITransformNode CMHCMICFMKN; // 0xA90
+	protected ITransformNode AEBHJNEMBIC; // 0xA98
+	protected ITransformNode DNHGJONNPIJ; // 0xAA0
+	protected ITransformNode PNJPOBFEBGP; // 0xAA8
+	protected ITransformNode AFGDBLGPDBF; // 0xAB0
+	private float FJCBDMIGABC; // 0xAB8
+	private float PLEHFCNNCFK; // 0xABC
+	private AudioResource JJPAHIMFEIC; // 0xAC0
+	protected Vector3 OGLHIICHMJK; // 0xAC8
+	protected LevelGrapplingHook GICCAKDEIEA; // 0xAD8
+	private PlayerLagHint HJLDNLHCBMA; // 0xAE0
+	protected LevelSwingSpider JEJFAAHEOFN; // 0xAE8
+	internal LevelSwing PIOOMNJAMON; // 0xAF0
+	protected bool DKLHCMHGKGK; // 0xAF8
+	protected uint GODCELICIGC; // 0xAFC
+	protected float BBEJFBHCAHB; // 0xB00
+	[CompilerGenerated]
+	private bool <EIGKDDEGIPE>k__BackingField; // 0xB04
+	[CompilerGenerated]
+	private bool <CMJPCLLAKAO>k__BackingField; // 0xB05
+	[CompilerGenerated]
+	private bool <JAAAPOHGGBN>k__BackingField; // 0xB06
+	private uint EHJJCDCHJLB; // 0xB08
+	[CompilerGenerated]
+	private bool <CGEBFPPJPCL>k__BackingField; // 0xB0C
+	[CompilerGenerated]
+	private bool <ECAMBJMIMKL>k__BackingField; // 0xB0D
+	protected bool OICJMMIBCMF; // 0xB0E
+	protected Vector3 ECBKEHBLFHB; // 0xB10
+	protected Vector3 LNDBFAAEEJG; // 0xB1C
+	protected bool KNBAMKDBNJD; // 0xB28
+	protected bool FGHFFCADEAC; // 0xB29
+	protected Vector3 MOPLCIOIIJE; // 0xB2C
+	public int BlockUserControlExceptCancel; // 0xB38
+	[CompilerGenerated]
+	private bool <AGNJCHAPKFC>k__BackingField; // 0xB3C
+	[CompilerGenerated]
+	private bool <JBDAGEBFMNB>k__BackingField; // 0xB3D
+	[CompilerGenerated]
+	private bool <IBFEODGFAHB>k__BackingField; // 0xB3E
+	[CompilerGenerated]
+	private bool <HLBCMFFIKAM>k__BackingField; // 0xB3F
+	[CompilerGenerated]
+	private bool <AGNCOJEGGAD>k__BackingField; // 0xB40
+	private bool HPMMEPKFMFB; // 0xB41
+	private bool DDPHNBBPBHO; // 0xB42
+	private bool MOLNOEPJPLB; // 0xB43
+	private bool CIENCMNMIKF; // 0xB44
+	public int GetOffVehicleFrameCount; // 0xB48
+	public Nullable<Vector3> ServerGetOffPosition; // 0xB4C
+	public int TeleportFrameCount; // 0xB5C
+	[CompilerGenerated]
+	private bool <IOFJNBCDHOD>k__BackingField; // 0xB60
+	private bool NGDBPPDAOAG; // 0xB61
+	protected const uint ICIGJJINKJD = 1;
+	protected const uint LECJEKIOBJO = 2;
+	protected const uint GOMLLLFOEPN = 4;
+	protected const uint KPDCLGACLIE = 8;
+	protected const uint CJPODEGDPDN = 16;
+	protected const uint HKDBMEFFKNM = 32;
+	protected const uint ADOCGLGADJB = 64;
+	protected const uint PIILJFOICMA = 128;
+	protected const uint MPBMEILEOEC = 256;
+	protected const uint BGMGANKEBLD = 512;
+	protected const uint PLBELIJNJJC = 1024;
+	protected const uint DHJFFJGAAJF = 2048;
+	protected const uint MONKKNOCICC = 4096;
+	protected const uint FDEFEEPGIAJ = 8192;
+	protected const uint DJNJDPKOLLN = 16384;
+	protected const uint HMOAEJFJOJO = 32768;
+	protected const uint ICGFNJJMDEH = 65536;
+	protected const uint LDOCHKJKDFO = 131072;
+	protected BitArrayBoolean BCPEOONICPE; // 0xB68
+	public const uint ISVISIBLE_CAMERA = 1;
+	public const uint ISVISIBLE_VEHICLE = 2;
+	public const uint ISVISIBLE_STREAMER = 4;
+	public const uint ISVISIBLE_ONBOARD = 8;
+	public const uint ISVISIBLE_SKILL = 16;
+	public const uint ISVISIBLE_ALIVE = 32;
+	public const uint ISVISIBLE_INCUTSCENE = 64;
+	public const uint ISVISIBLE_PRI = 128;
+	public const uint ISVISIBLE_Transform = 256;
+	public const uint ISVISIBLE_ZoneChange = 512;
+	public const uint ISVISIBLE_Animation = 1024;
+	public const uint ISVISIBLE_WereWolfDead = 2048;
+	public const uint ISVISIBLE_SceneEdit = 4096;
+	public const uint ISVISIBLE_PHOTOGRAPH = 8192;
+	public const uint ISVISIBLE_UGCVISIBILITY = 16384;
+	public const uint ISVISIBLE_WAITING_CABIN = 32768;
+	public const uint ISVISIBLE_LASTKILL = 65536;
+	public const uint ISVISIBLE_LEAVING = 131072;
+	public const uint ISVISIBLE_FPP_Mode = 262144;
+	public const uint ISVISIBLE_Fligh_Async_Load = 524288;
+	public const uint ISVISIBLE_DynamicPVS = 1048576;
+	public const uint ISVISIBLE_CAMERA_MODE = 2097152;
+	public const uint ISVISIBLE_HIPPOCRISIS_RETREAT = 4194304;
+	public const uint ISVISIBLE_FLIGHTHIDEMODEL = 8388608;
+	public const uint ISVISIBLE_STEALTH_BLIND = 16777216;
+	public const uint ISVISIBLE_CAMERA_MODE_FREEZE_TEMPLATE = 33554432;
+	public const uint ISVISIBLE_FLIGHT_OPENING_ANIM = 67108864;
+	public const uint ISVISIBLE_LOBBYSOCIAL = 134217728;
+	public const uint ISVISIBLE_NINTH = 268435456;
+	public const uint ISVISIBLE_ABSORB = 536870912;
+	public const uint ISVISIBLE_GM = 1073741824;
+	[CompilerGenerated]
+	private bool <KBOHKEMHGEO>k__BackingField; // 0xB70
+	private uint JKGFLMBDIME; // 0xB74
+	protected BitArrayBoolean PIFFEEMFDCA; // 0xB78
+	protected bool KDNMDFNHLGF; // 0xB80
+	protected Transform DNOMEDPKBOC; // 0xB88
+	protected List<GJGHHDOCGBM> MCGAEKFCNAG; // 0xB90
+	public bool IsSkillActive; // 0xB98
+	private bool MKOFEMGPCFJ; // 0xB99
+	private bool FANDFOAJIJA; // 0xB9A
+	private Texture2D MBKOLEOENDA; // 0xBA0
+	private float JDNPCHDOFMI; // 0xBA8
+	private float IGBBNEMCHBF; // 0xBAC
+	private float LGGJFNHKFLI; // 0xBB0
+	private const float OKAHLADFFPC = 0.02;

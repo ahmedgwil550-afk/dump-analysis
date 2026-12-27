@@ -1,6 +1,53 @@
-===== PLAYER HEALTH / TEAM / TRANSFORM =====
-1302380-	public static Player.IFOHMGLFMCJ m_PlayerTeamShieldEvt; // 0x20
-1302406-	public static Player.PNMKAFJOPBC PlayerChangeTeamEvt; // 0xF0
-1302480-	public Transform MainCameraTransform; // 0x460
-1302490-	public uint TeamModeID; // 0x4AC
-1302559-	public Vector3 TeamMapMark; // 0x5A4
+LINE 1302278: internal class Player : AttackableEntity, AJFNBOLNFHD, JOOIOMGCLOO, ONIFEDDFOOH, IReusableObjectOwner, JMFCHMAHLBB, MOIBDFMJKDI, IEventContext // TypeDefIndex: 34095
+LINE 1302291: private readonly List<DBFHCIFNPJF> HLINKHHPIBF; // 0xD8
+LINE 1302308: private readonly Dictionary<uint, Player.GDBNHCNEEJE> LOGIPIEKHPK; // 0x150
+LINE 1302377: public static Player.MNHMDDLNBME m_PlayerHPChangeEvt; // 0x8
+LINE 1302380: public static Player.IFOHMGLFMCJ m_PlayerTeamShieldEvt; // 0x20
+LINE 1302400: public static Player.OEJDEAOGEGF hitArmorEvent; // 0xC0
+LINE 1302403: public static Player.ICDHPFKEDKO PlayerKillEvt; // 0xD8
+LINE 1302480: public Transform MainCameraTransform; // 0x460
+LINE 1302575: private bool HPGLEGOCNIH; // 0x5EF
+LINE 1302589: private bool EMFFLGHPCKI; // 0x644
+LINE 1302598: public bool lockTransformMusicWhenUpdate; // 0x660
+LINE 1302631: protected ITransformNode JPACKCKBADE; // 0x718
+LINE 1302632: protected ITransformNode HMLALBOMDAL; // 0x720
+LINE 1302633: protected ITransformNode INEPNBALPHG; // 0x728
+LINE 1302634: protected ITransformNode KNJOKBDGPMN; // 0x730
+LINE 1302635: protected ITransformNode KADGPAFBOAC; // 0x738
+LINE 1302636: protected ITransformNode EECJAPHIMMI; // 0x740
+LINE 1302637: protected ITransformNode AAPGFKBKNCI; // 0x748
+LINE 1302638: protected ITransformNode DPLNKFDAHPP; // 0x750
+LINE 1302639: protected ITransformNode APHIAECBMMD; // 0x758
+LINE 1302640: protected ITransformNode EEFKPLNIDLN; // 0x760
+LINE 1302641: protected ITransformNode OFOPKIODGPG; // 0x768
+LINE 1302642: protected ITransformNode EFHCJPCCEHA; // 0x770
+LINE 1302643: protected ITransformNode MKDLGMJMGGK; // 0x778
+LINE 1302644: protected Transform DHAEKPLOBKB; // 0x780
+LINE 1302645: protected ITransformNode MICENIOIEPG; // 0x788
+LINE 1302646: protected ITransformNode DIDMKIFFHKD; // 0x790
+LINE 1302647: protected ITransformNode FOGNMODFNDO; // 0x798
+LINE 1302648: protected ITransformNode CFHOCGBOEEH; // 0x7A0
+LINE 1302649: protected ITransformNode JJHDJGHFMEL; // 0x7A8
+LINE 1302650: protected ITransformNode AFPCCHJCJHB; // 0x7B0
+LINE 1302657: protected PlayerAttributes PPDMHPONIEF; // 0x7E8
+LINE 1302662: protected BigHeadComponent HCJLFIBKMMA; // 0x810
+LINE 1302664: protected BigHeadDataConfig APHJCBHPCDM; // 0x820
+LINE 1302685: private uint <HHBBPIJHPFN>k__BackingField; // 0x860
+LINE 1302708: private Player.BJIMBEGFOKP FAEEDECOOHP; // 0x8D4
+LINE 1302712: private EntityInfo AFPIMELEADF; // 0x8F0
+LINE 1302714: private EntityInfo PCGFPGJGILJ; // 0x910
+LINE 1302717: private List<EntityInfo> CMGANJFACGK; // 0x938
+LINE 1302733: protected Vector3 HBKPFHPPFGI; // 0x9A8
+LINE 1302758: protected ITransformNode LJIGGAOOHDF; // 0xA80
+LINE 1302759: protected ITransformNode CNLGKDEADPG; // 0xA88
+LINE 1302760: protected ITransformNode CMHCMICFMKN; // 0xA90
+LINE 1302761: protected ITransformNode AEBHJNEMBIC; // 0xA98
+LINE 1302762: protected ITransformNode DNHGJONNPIJ; // 0xAA0
+LINE 1302763: protected ITransformNode PNJPOBFEBGP; // 0xAA8
+LINE 1302764: protected ITransformNode AFGDBLGPDBF; // 0xAB0
+LINE 1302804: private bool HPMMEPKFMFB; // 0xB41
+LINE 1302809: public Nullable<Vector3> ServerGetOffPosition; // 0xB4C
+LINE 1302838: public const uint ISVISIBLE_ALIVE = 32;
+LINE 1302841: public const uint ISVISIBLE_Transform = 256;
+LINE 1302844: public const uint ISVISIBLE_WereWolfDead = 2048;
+LINE 1302869: protected Transform DNOMEDPKBOC; // 0xB88

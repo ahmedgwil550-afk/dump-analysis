@@ -1,0 +1,6 @@
+Player class declarations: 1
+Player field matches: 53
+Player-related classes: 770
+GameFacade/player-list names: 10047
+Transform methods: 272
+Player methods: 932
