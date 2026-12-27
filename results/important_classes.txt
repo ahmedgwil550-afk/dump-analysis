@@ -1,0 +1,2624 @@
+
+=======================================================
+CLASS: GameFacade | LINE: 360676
+=======================================================
+360678: 	// Fields
+360681: 	// Methods
+
+=======================================================
+CLASS: GameFacade | LINE: 360707
+=======================================================
+360709: 	// Fields
+360723: 	public static ulong LocalPlayerUserID; // 0x58
+360747: 	private static MapLayer m_GameServerMapLayer; // 0xF0
+360797: 	public static List<ulong> LobbyUGCLoadingUnfinishedPlayers; // 0x1D0
+360915: 	public static bool IsCameraMode { get; set; }
+360916: 	public static bool IsCameraModeZooming { get; set; }
+360917: 	public static bool IsInVerticalCameraMode { get; set; }
+360919: 	public static bool IsLocalPlayerHideByCameraMode { get; set; }
+360920: 	public static bool IsTeammateHideByCameraMode { get; set; }
+360921: 	public static bool IsEnemyHideByCameraMode { get; set; }
+360922: 	public static bool CanShowEnemyToggleInCameraMode { get; }
+360923: 	public static MapLayer GameServerMapLayer { get; }
+360935: 	public static uint DefaultFollowEmoteItemId { get; set; }
+360965: 	// Methods
+360992: 	public static bool get_IsCameraMode() { }
+360995: 	public static void set_IsCameraMode(bool value) { }
+360998: 	public static bool get_IsCameraModeZooming() { }
+361001: 	public static void set_IsCameraModeZooming(bool value) { }
+361004: 	public static bool get_IsInVerticalCameraMode() { }
+361007: 	public static void set_IsInVerticalCameraMode(bool value) { }
+361016: 	public static bool get_IsLocalPlayerHideByCameraMode() { }
+361019: 	public static void set_IsLocalPlayerHideByCameraMode(bool value) { }
+361022: 	public static bool get_IsTeammateHideByCameraMode() { }
+361025: 	public static void set_IsTeammateHideByCameraMode(bool value) { }
+361028: 	public static bool get_IsEnemyHideByCameraMode() { }
+361031: 	public static void set_IsEnemyHideByCameraMode(bool value) { }
+361034: 	public static bool get_CanShowEnemyToggleInCameraMode() { }
+361037: 	public static bool CheckVisibleByCameraMode(HMGPJFPFGNN playerID) { }
+361040: 	public static bool IsCameraModeEnable() { }
+361046: 	public static bool IsFullCameraModeGameMode() { }
+361049: 	public static MapLayer get_GameServerMapLayer() { }
+361061: 	private static void RefreshMapLayer() { }
+361113: 	public static void ToggleAllCameraUI() { }
+361146: 	public static uint get_DefaultFollowEmoteItemId() { }
+361149: 	public static void set_DefaultFollowEmoteItemId(uint value) { }
+361152: 	public static void ClearManualFollowEmoteDefaultIfRemovedFromWheel(UIModelInventory inventory) { }
+361155: 	public static bool IsFollowEmoteMode() { }
+361158: 	public static bool IsFollowEmoteHudClosed() { }
+361161: 	public static bool CanShowFollowEmoteHud() { }
+361164: 	public static bool CanShowEnemyFollowMoveEmoteToLocalViewer() { }
+361215: 	public static PIPCPNCPOKF GetSpecatorBuffHUDDataByUID(ulong uid, HMGPJFPFGNN playerID) { }
+361218: 	public static List<PIPCPNCPOKF> GetAllSpectatorBuffHUDDataByPlayerID(HMGPJFPFGNN playerID) { }
+361227: 	public static List<Player.HHGFFNFHCGI> GetAllDebuffDataList() { }
+361238: 	public static bool UsePlayerUpMiniMap() { }
+361301: 	public static HHINIDMHHNH CurrentCameraModeManager() { }
+361340: 	public static void TrySelectLobbySocialAreaInteractionTarget(Player target, EventLogger.ESocialHubPersonalInfoTriggerSource source) { }
+361349: 	public static ulong GetLocalPlayerUserID() { }
+361355: 	public static Player GetLocalPlayerOrObServer() { }
+361358: 	public static bool IsLocalTeammate(Player player) { }
+361361: 	public static bool IsLocalTeammateIncludeDead(Player player) { }
+361364: 	public static bool IsLocalPlayerOrObServerFPPMode() { }
+361373: 	public static Player CurrentLocalPlayer() { }
+361376: 	public static AttackableEntity GetPlayerByIDIncludePendingReviveOrMatchAI(HMGPJFPFGNN playerID) { }
+361379: 	public static PlayerWereWolves CurrentLocalWereWolvesPlayer() { }
+361382: 	public static Player CurrentLocalPlayerWithPending() { }
+361385: 	public static HMGPJFPFGNN CurrentLocalPlayerID() { }
+361388: 	public static Player GetLocalDeadGhostOwnerPlayer() { }
+361391: 	public static Player GetViewingDeadGhostOwnerPlayer() { }
+361394: 	public static HMGPJFPFGNN GetViewingDeadGhostOwnerPlayerId() { }
+361400: 	public static uint CurrentLocalPlayerTeamIndex() { }
+361406: 	public static Player GetLocalTeammateByTeamIndex(int teamIndex) { }
+361424: 	public static Player GetLocalPlayerOrObserverTarget() { }
+361430: 	public static Player GetReplayOrKillCamViewPlayer() { }
+361436: 	public static HMGPJFPFGNN GetLocalPlayerOrObserverTargetId() { }
+361439: 	public static bool IsLocalPlayerOrObserverTarget(HMGPJFPFGNN playerID) { }
+361442: 	public static bool IsLocalPlayerOrObserverTargetTeammate(HMGPJFPFGNN playerID) { }
+361523: 	public static bool IsSameFaction(Player p1, Player p2) { }
+361527: 	public static bool IsSameTeam(Player p1, Player p2) { }
+361535: 	public static EFactionRelationType GetRelationWithTrackedPlayer(HMGPJFPFGNN playerID) { }
+361539: 	public static EFactionRelationType GetRelationWithTrackedPlayer(HMGPJFPFGNN playerID, HMGPJFPFGNN trackedPlayerID) { }
+361542: 	public static bool CheckSameTeam(Player p1, Player p2) { }
+361601: 	public static CameraControllerManager CurrentCameraControllerManager() { }
+361681: 	public static bool IsFuncAliveLoadingShowPlayerInfo() { }
+361684: 	public static bool IsFuncAliveBRLoadingShowPlayerInfo() { }
+361687: 	public static bool IsFuncAliveCSPeakLoadingShowPlayerInfo() { }
+361690: 	public static bool DoesLoadingShowPlayerInfo() { }
+361726: 	private static bool IsPlayerInExecuteSkill(Player player) { }
+361729: 	private static bool HasPlayerInExecuteSkill() { }
+361773: 	public static bool NeedShowSkillEffect(Player skillOwnerOrEffectTaker) { }
+361776: 	private static bool NeedShowSkillEffectV2(Player skillOwnerOrEffectTaker) { }
+361779: 	public static bool IsInvisibleInCabinWaitingPhase(Player player) { }
+361794: 	private static bool IsWithinBRTutorialTaskPlayerLevel() { }
+361830: 	public static bool UseNewDeathCamera() { }
+361918: 	public static bool IsEnableInviteInGamePlayerSwitchOpen() { }
+361922: 	public static bool IsEnableInviteInGamePlayerSwitchOpen(uint gameMode, uint matchMode) { }
+361952: 	public static bool IsSinglePlayerGame() { }
+362091: 	public static bool IsPlayerReadyNeedDelay() { }
+362291: 	public static bool NeedSyncInfoInTrainingMode(HMGPJFPFGNN fromPlayerID) { }
+362304: 	public static ANFFLNNNPCM GetSinglePlayerForceTutorialGame() { }
+362307: 	public static bool IsSinglePlayerForceTutorialGame() { }
+362313: 	public static KBHFJMHFIKJ GetSingleplayerCollectionTrialGame() { }
+362316: 	public static bool IsSinglePlayerCollectionTrialGame() { }
+362325: 	public static MultiplePlayerWereWolvesGame GetWereWolvesGame() { }
+362331: 	public static PlayerWereWolves GetLocalWereWolvesPlayer() { }
+362364: 	public static bool IsShowPlayerDeadPopMsg() { }
+362367: 	public static bool IsPlayerEnterPendingReviveNeedHideModel() { }
+362421: 	public static bool EnableSocialPlayerDetail() { }
+362427: 	public static IUGCModuleTransform GetUGCTransformManager() { }
+362483: 	public static uint GetLocalPlayerTreasuryUpgradeCost() { }
+362486: 	public static ResourceID GetHealEffectResourceId(Player p) { }
+362548: 	public static Dictionary<HMGPJFPFGNN, Player> LocalUGCFactionMembers() { }
+362551: 	public static bool IsPlayerInLocalUGCFaction(Player player) { }
+362569: 	public static bool IsPlayerInLocalUGCTeam(Player player) { }
+362755: 	public static int GetCurGroupModeOneSidePlayerCount(MHDHIJFMCHE groupMode) { }
+362776: 	public static void PlaySFXAccordingToRole(HMGPJFPFGNN playerID, ResourceID sound, float volumeSelf = 0.9, float volumeTeammate = 0.9, float volumeEnemy = 1, bool lp2D = False) { }
+
+=======================================================
+CLASS: AutoPickUpHelper | LINE: 376575
+=======================================================
+376577: 	// Fields
+376581: 	// Methods
+
+=======================================================
+CLASS: AutoPickUpHelper | LINE: 376595
+=======================================================
+376597: 	// Fields
+376600: 	// Methods
+
+=======================================================
+CLASS: AutoPickUpHelper | LINE: 376610
+=======================================================
+376612: 	// Fields
+376620: 	private Player m_LocalPlayer; // 0x38
+376640: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297468
+=======================================================
+1297468: private class Player.ANIKAFJJJMK // TypeDefIndex: 33889
+1297470: 	// Fields
+1297473: 	public PlayerAttributes.LMFODJALCBJ BIMPGNHOFHJ; // 0x18
+1297476: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297484
+=======================================================
+1297484: private class Player.AddPlayerBeDmgIncreaseRatioParams // TypeDefIndex: 33890
+1297486: 	// Fields
+1297489: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297496
+=======================================================
+1297496: private class Player.GEKNAHLNEBH // TypeDefIndex: 33891
+1297498: 	// Fields
+1297503: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297510
+=======================================================
+1297510: private class Player.PCBFKJMEMIG // TypeDefIndex: 33892
+1297512: 	// Fields
+1297521: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297529
+=======================================================
+1297529: private class Player.SkillCdReductionClientParams // TypeDefIndex: 33893
+1297531: 	// Fields
+1297534: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297542
+=======================================================
+1297542: private sealed class Player.GDBNHCNEEJE.CPBHKLLGPME // TypeDefIndex: 33894
+1297544: 	// Fields
+1297545: 	public Player.GDBNHCNEEJE GNOIJAKDDPN; // 0x10
+1297548: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297558
+=======================================================
+1297558: private sealed class Player.GDBNHCNEEJE : IDisposable // TypeDefIndex: 33895
+1297560: 	// Fields
+1297561: 	private readonly Player APHCKJEAOHA; // 0x10
+1297571: 	// Methods
+1297574: 	public void .ctor(Player CPPADHGBCEG, ResourceID BPKHAGEHPGH, string BLCMAGICAGH, List<int> EBGOHEANIOK) { }
+
+=======================================================
+CLASS: Player | LINE: 1297587
+=======================================================
+1297587: private class Player.IPHJJEBANLI // TypeDefIndex: 33896
+1297589: 	// Fields
+1297593: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297600
+=======================================================
+1297600: private class Player.FCKMILOGOFF // TypeDefIndex: 33897
+1297602: 	// Fields
+1297607: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297614
+=======================================================
+1297614: private class Player.EKEDADOLANC // TypeDefIndex: 33898
+1297616: 	// Fields
+1297620: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297627
+=======================================================
+1297627: private class Player.GJGFNGFMMAP // TypeDefIndex: 33899
+1297629: 	// Fields
+1297634: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297641
+=======================================================
+1297641: private class Player.PNFEIFFLAML // TypeDefIndex: 33900
+1297643: 	// Fields
+1297648: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297655
+=======================================================
+1297655: protected class Player.FHINCLNDNLD // TypeDefIndex: 33901
+1297657: 	// Fields
+1297661: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297677
+=======================================================
+1297677: public class Player.PEEAPHEFEGD : GEvent // TypeDefIndex: 33902
+1297679: 	// Fields
+1297685: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297695
+=======================================================
+1297695: public class Player.MNHMDDLNBME : GEvent // TypeDefIndex: 33903
+1297697: 	// Fields
+1297703: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297725
+=======================================================
+1297725: public class Player.MMMLMCNDFDO : GEvent // TypeDefIndex: 33905
+1297727: 	// Fields
+1297728: 	public Player.IHBFIPOLCDC CKINDOGIGFP; // 0x10
+1297733: 	// Methods
+1297736: 	public void ABHCFALJGHO(Player.IHBFIPOLCDC NFGODEOKJDM, HMGPJFPFGNN EBJFCDMDKEM, uint APILFEKPGLL, uint LIPNEKMPCEF) { }
+
+=======================================================
+CLASS: Player | LINE: 1297743
+=======================================================
+1297743: public class Player.FANJCCEMMAH : GEvent // TypeDefIndex: 33906
+1297745: 	// Fields
+1297749: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297759
+=======================================================
+1297759: public class Player.NPBHAGEDMLL : GEvent // TypeDefIndex: 33907
+1297761: 	// Fields
+1297766: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297776
+=======================================================
+1297776: public class Player.IFOHMGLFMCJ : GEvent // TypeDefIndex: 33908
+1297778: 	// Fields
+1297783: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297793
+=======================================================
+1297793: public class Player.HKBMFHCMBKN : GEvent // TypeDefIndex: 33909
+1297795: 	// Fields
+1297802: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297812
+=======================================================
+1297812: public class Player.ABDFGGBFAOA : GEvent // TypeDefIndex: 33910
+1297814: 	// Fields
+1297818: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297828
+=======================================================
+1297828: public class Player.GNIDMOIIDOP : GEvent // TypeDefIndex: 33911
+1297830: 	// Fields
+1297837: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297847
+=======================================================
+1297847: public class Player.GJADLKKNMAA : GEvent // TypeDefIndex: 33912
+1297849: 	// Fields
+1297859: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297869
+=======================================================
+1297869: public class Player.KLIGIIDNIFG : GEvent // TypeDefIndex: 33913
+1297871: 	// Fields
+1297877: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297887
+=======================================================
+1297887: public class Player.BGPHLFDNCBG : GEvent // TypeDefIndex: 33914
+1297889: 	// Fields
+1297895: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297905
+=======================================================
+1297905: public class Player.IEMHAKOMAJJ : GEvent // TypeDefIndex: 33915
+1297907: 	// Fields
+1297913: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297923
+=======================================================
+1297923: public class Player.CNFBGMLAIBF : GEvent // TypeDefIndex: 33916
+1297925: 	// Fields
+1297932: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297942
+=======================================================
+1297942: public class Player.IDJFPBHDBHA : GEvent // TypeDefIndex: 33917
+1297944: 	// Fields
+1297950: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297960
+=======================================================
+1297960: public class Player.EMJGIBCJLOF : GEvent // TypeDefIndex: 33918
+1297962: 	// Fields
+1297968: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297978
+=======================================================
+1297978: public class Player.LDKKKGOJCMB : GEvent // TypeDefIndex: 33919
+1297980: 	// Fields
+1297986: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1297996
+=======================================================
+1297996: public class Player.AOABLHIIKFC : GEvent // TypeDefIndex: 33920
+1297998: 	// Fields
+1298001: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1298011
+=======================================================
+1298011: public class Player.FNMPCKBJAAG : GEvent // TypeDefIndex: 33921
+1298013: 	// Fields
+1298016: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1298026
+=======================================================
+1298026: public class Player.MKOKPCMGJHK : GEvent // TypeDefIndex: 33922
+1298028: 	// Fields
+1298032: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1298042
+=======================================================
+1298042: public class Player.LJHFPAPOOIN : GEvent // TypeDefIndex: 33923
+1298044: 	// Fields
+1298063: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1298073
+=======================================================
+1298073: public class Player.AHOBOJNHDEB : GEvent // TypeDefIndex: 33924
+1298075: 	// Fields
+1298079: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1298089
+=======================================================
+1298089: public class Player.DHABMIBMENJ : GEvent // TypeDefIndex: 33925
+1298091: 	// Fields
+1298095: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1298105
+=======================================================
+1298105: public class Player.DOODOOJMPCC : GEvent // TypeDefIndex: 33926
+1298107: 	// Fields
+1298116: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1298137
+=======================================================
+1298137: public class Player.OEJDEAOGEGF : GEvent // TypeDefIndex: 33928
+1298139: 	// Fields
+1298140: 	public Player.DALIFDIADGG BACLOENHAGG; // 0x10
+1298143: 	// Methods
+1298146: 	public void ABHCFALJGHO(Player.DALIFDIADGG BACLOENHAGG, int JFIFCJIBKFJ) { }
+
+=======================================================
+CLASS: Player | LINE: 1298153
+=======================================================
+1298153: public class Player.HGMJFCMJAGC : GEvent // TypeDefIndex: 33929
+1298155: 	// Fields
+1298158: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1298168
+=======================================================
+1298168: public class Player.EDNCHBCACFE : GEvent // TypeDefIndex: 33930
+1298170: 	// Fields
+1298174: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1298184
+=======================================================
+1298184: public class Player.ICDHPFKEDKO : GEvent // TypeDefIndex: 33931
+1298186: 	// Fields
+1298191: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1298201
+=======================================================
+1298201: public class Player.PONHGFMOCNL : GEvent // TypeDefIndex: 33932
+1298203: 	// Fields
+1298207: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1298217
+=======================================================
+1298217: public class Player.CMGFOIMCBHN : GEvent // TypeDefIndex: 33933
+1298219: 	// Fields
+1298225: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1298235
+=======================================================
+1298235: public class Player.PNMKAFJOPBC : GEvent, IEventContext // TypeDefIndex: 33934
+1298237: 	// Fields
+1298246: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1298256
+=======================================================
+1298256: public class Player.OLONMBAMCBM // TypeDefIndex: 33935
+1298258: 	// Fields
+1298259: 	public UIHudPlayerSPItem.ESPVisualType IIHFLLHCLAH; // 0x10
+1298267: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1298323
+=======================================================
+1298323: private struct Player.DCOMLFDLHPO // TypeDefIndex: 33939
+1298325: 	// Fields
+
+=======================================================
+CLASS: Player | LINE: 1298353
+=======================================================
+1298353: public class Player.JILFIOFILDJ // TypeDefIndex: 33942
+1298355: 	// Fields
+1298362: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1298423
+=======================================================
+1298423: public class Player.OKGEDBJPAKE // TypeDefIndex: 33947
+1298425: 	// Fields
+1298432: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1298457
+=======================================================
+1298457: private sealed class Player.IONIBEJBKKI // TypeDefIndex: 33948
+1298459: 	// Fields
+1298461: 	public Transform PFBJBHLFOBM; // 0x18
+1298467: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1298505
+=======================================================
+1298505: public sealed class Player.BPIPJHNGBCD : MulticastDelegate // TypeDefIndex: 33952
+1298507: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1298545
+=======================================================
+1298545: public class Player.OLGANGPPNLA // TypeDefIndex: 33955
+1298547: 	// Fields
+1298550: 	public Camera BJFAMDMLLFO; // 0x20
+1298552: 	public CameraEvent EPJFBPNFEHJ; // 0x2C
+1298560: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1298567
+=======================================================
+1298567: private class Player.KMBMJJFPDGD : Player.DHOPOCELBFA // TypeDefIndex: 33956
+1298569: 	// Methods
+1298572: 	public void .ctor(Player CPPADHGBCEG) { }
+1298575: 	public override Player.FMMPPDGAMIJ HKBNNKGFKNI() { }
+1298578: 	protected override void PFMMNANCCHK(Player.FMMPPDGAMIJ JFPMEAGNLHN) { }
+1298581: 	protected override void HPECLKLODDP(Player.FMMPPDGAMIJ MIGJDKNOKIF) { }
+1298584: 	protected override void AGDMMLIBOHE(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1298587: 	public void <>iFixBaseProxy_PFMMNANCCHK(Player.FMMPPDGAMIJ P0) { }
+1298590: 	public void <>iFixBaseProxy_HPECLKLODDP(Player.FMMPPDGAMIJ P0) { }
+1298593: 	public void <>iFixBaseProxy_AGDMMLIBOHE(Player.FMMPPDGAMIJ P0, JKLBHBEFFAI P1) { }
+
+=======================================================
+CLASS: Player | LINE: 1298597
+=======================================================
+1298597: private class Player.FANGACKLLON : Player.DHOPOCELBFA // TypeDefIndex: 33957
+1298599: 	// Methods
+1298602: 	public void .ctor(Player CPPADHGBCEG) { }
+1298605: 	public override Player.FMMPPDGAMIJ HKBNNKGFKNI() { }
+1298608: 	protected override void PFMMNANCCHK(Player.FMMPPDGAMIJ JFPMEAGNLHN) { }
+1298611: 	protected override void HPECLKLODDP(Player.FMMPPDGAMIJ MIGJDKNOKIF) { }
+1298614: 	protected override void AGDMMLIBOHE(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1298617: 	public void <>iFixBaseProxy_PFMMNANCCHK(Player.FMMPPDGAMIJ P0) { }
+1298620: 	public void <>iFixBaseProxy_HPECLKLODDP(Player.FMMPPDGAMIJ P0) { }
+1298623: 	public void <>iFixBaseProxy_AGDMMLIBOHE(Player.FMMPPDGAMIJ P0, JKLBHBEFFAI P1) { }
+
+=======================================================
+CLASS: Player | LINE: 1298648
+=======================================================
+1298648: public class Player.AvatarTransformer : MonoBehaviour // TypeDefIndex: 33960
+1298650: 	// Fields
+1298652: 	public bool playerRawIsFemale; // 0x28
+1298654: 	public PlayerAudioComponent rawAudioComponent; // 0x38
+1298655: 	public AvatarTransformData transformData; // 0x40
+1298662: 	public Player owner; // 0x78
+1298676: 	// Methods
+1298689: 	|-Player.AvatarTransformer.NJCBMNPEDOF<object>
+1298692: 	|-Player.AvatarTransformer.NJCBMNPEDOF<__Il2CppFullySharedGenericType>
+1298738: 	public void MakeAllTransformEffectVisible(bool GCDNEOOIDCF) { }
+
+=======================================================
+CLASS: Player | LINE: 1298751
+=======================================================
+1298751: public class Player.ADMNGLOGIDL : ITransformNode // TypeDefIndex: 33961
+1298753: 	// Fields
+1298755: 	private Transform <HPPOGHMAJMN>k__BackingField; // 0x10
+1298756: 	private List<Transform> IMHLELEJFHA; // 0x18
+1298759: 	public Transform CPJIBNMJADJ { get; set; }
+1298761: 	// Methods
+1298765: 	public Transform get_transform() { }
+1298769: 	public void CEINMPPELOI(Transform JMBIHKHIHFF) { }
+1298778: 	public void EOBJIAJJLNL(Transform HDADBNFAALP) { }
+
+=======================================================
+CLASS: Player | LINE: 1298785
+=======================================================
+1298785: public class Player.JOACEPLLDFP // TypeDefIndex: 33962
+1298787: 	// Fields
+1298789: 	private static List<Transform> POKKJEGJBJM; // 0x8
+1298790: 	private Dictionary<string, Player.ADMNGLOGIDL> OBLMHDPLIMA; // 0x10
+1298791: 	private Transform OCJJBCMJDIM; // 0x18
+1298792: 	private Player.ADMNGLOGIDL DEHOFGMFAJG; // 0x20
+1298795: 	// Methods
+1298798: 	public void BNADPKBHBPA(Transform LPBMCDHLCGI) { }
+1298802: 	public Player.ADMNGLOGIDL FMMPBNALGJA(string LICGKLIPMHI) { }
+1298806: 	public void FMMPBNALGJA(Dictionary<string, Action<Player.ADMNGLOGIDL>> EFJAFCHJHCE) { }
+1298810: 	public void FMMPBNALGJA(List<string> CCBFLALBFCO, Dictionary<string, Player.ADMNGLOGIDL> OJBANHJHAIN) { }
+1298813: 	public void HBBANGHAGCP(Transform DKJAJJCLMFL) { }
+
+=======================================================
+CLASS: Player | LINE: 1298829
+=======================================================
+1298829: public class Player.HHGFFNFHCGI : ObjectPoolCallbackBase, IComparable<Player.HHGFFNFHCGI> // TypeDefIndex: 33963
+1298831: 	// Fields
+1298840: 	// Methods
+1298851: 	public int CompareTo(Player.HHGFFNFHCGI IOKLCGOOKLO) { }
+
+=======================================================
+CLASS: Player | LINE: 1298858
+=======================================================
+1298858: public class Player.JFGHMAMCHDI // TypeDefIndex: 33964
+1298860: 	// Fields
+1298865: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1298882
+=======================================================
+1298882: public struct Player.GHGGJEBFBGP // TypeDefIndex: 33966
+1298884: 	// Fields
+
+=======================================================
+CLASS: Player | LINE: 1298890
+=======================================================
+1298890: public class Player.MHFFDELDCJF // TypeDefIndex: 33967
+1298892: 	// Fields
+1298899: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1298912
+=======================================================
+1298912: public class Player.NGCJJAIKDPN // TypeDefIndex: 33968
+1298914: 	// Fields
+1298918: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1298955
+=======================================================
+1298955: private sealed class Player.ADEKJJOBDJK // TypeDefIndex: 33972
+1298957: 	// Fields
+1298966: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1298976
+=======================================================
+1298976: private struct Player.DLKANKDOOGB // TypeDefIndex: 33973
+1298978: 	// Fields
+
+=======================================================
+CLASS: Player | LINE: 1298986
+=======================================================
+1298986: private struct Player.MPHEGMEDPAI // TypeDefIndex: 33974
+1298988: 	// Fields
+
+=======================================================
+CLASS: Player | LINE: 1298996
+=======================================================
+1298996: private struct Player.NMODMHBLNCH // TypeDefIndex: 33975
+1298998: 	// Fields
+1299000: 	public Camera BJFAMDMLLFO; // 0x18
+
+=======================================================
+CLASS: Player | LINE: 1299011
+=======================================================
+1299011: private struct Player.NHNPBDJMBEC // TypeDefIndex: 33976
+1299013: 	// Fields
+1299016: 	public Player FPAAKPPLDID; // 0x8
+
+=======================================================
+CLASS: Player | LINE: 1299025
+=======================================================
+1299025: private sealed class Player.BLABECAAFFO // TypeDefIndex: 33977
+1299027: 	// Fields
+1299028: 	public Player HOJBNACNALK; // 0x10
+1299035: 	public Transform ILBFNGAAAGC; // 0x40
+1299040: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1299047
+=======================================================
+1299047: private struct Player.MHCOMBHKKMK // TypeDefIndex: 33978
+1299049: 	// Fields
+1299050: 	public Player FPAAKPPLDID; // 0x0
+
+=======================================================
+CLASS: Player | LINE: 1299060
+=======================================================
+1299060: public class Player.DPOJFHJMAPD // TypeDefIndex: 33979
+1299062: 	// Fields
+1299074: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1299081
+=======================================================
+1299081: public class Player.DLELIGPICPB // TypeDefIndex: 33980
+1299083: 	// Fields
+1299084: 	private Player APHCKJEAOHA; // 0x10
+1299085: 	private Player.FMMPPDGAMIJ MDKEIFMGKIA; // 0x18
+1299087: 	private Player.DHOPOCELBFA <LHMHGMPCPPA>k__BackingField; // 0x20
+1299097: 	public Player.DHOPOCELBFA BBKLPMHEHKK { get; set; }
+1299098: 	public Player.FMMPPDGAMIJ DHOPOCELBFA { get; }
+1299127: 	// Methods
+1299131: 	public Player.DHOPOCELBFA OANCMGMKICC() { }
+1299135: 	private void MIGLMLNKJME(Player.DHOPOCELBFA JMBIHKHIHFF) { }
+1299138: 	public Player.FMMPPDGAMIJ OAEABOHGKNE() { }
+1299228: 	public void .ctor(Player CPPADHGBCEG) { }
+1299231: 	public void DFNKHLHKJDO(Player.DHOPOCELBFA MIGJDKNOKIF) { }
+
+=======================================================
+CLASS: Player | LINE: 1299254
+=======================================================
+1299254: public class Player.HMLDBIELBHL // TypeDefIndex: 33983
+1299256: 	// Fields
+1299262: 	// Methods
+1299271: 	public static bool BFPOOEPICCJ(Player.HMLDBIELBHL EIBNDNKFOLI) { }
+
+=======================================================
+CLASS: Player | LINE: 1299407
+=======================================================
+1299407: public class Player.KLDIAMABPHM.LFFLKAPNAGG // TypeDefIndex: 33992
+1299409: 	// Fields
+1299414: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1299421
+=======================================================
+1299421: public class Player.KLDIAMABPHM : Player.HMLDBIELBHL // TypeDefIndex: 33993
+1299423: 	// Fields
+1299424: 	protected Player HEGNGKMMKJG; // 0x30
+1299427: 	public Dictionary<uint, Player.KLDIAMABPHM.LFFLKAPNAGG> KBFKJMNJGCP; // 0x48
+1299430: 	// Methods
+1299433: 	public void NLKFMNFGMOA(Player EBJFCDMDKEM) { }
+
+=======================================================
+CLASS: Player | LINE: 1299536
+=======================================================
+1299536: private class Player.ONLNCEEFABD // TypeDefIndex: 33999
+1299538: 	// Fields
+1299542: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1299549
+=======================================================
+1299549: public class Player.EBDEOHGGDGH : GEvent // TypeDefIndex: 34000
+1299551: 	// Fields
+1299552: 	public Player OFLDPDCLHEC; // 0x10
+1299553: 	public Player.FMMPPDGAMIJ CFGBMPGBIME; // 0x18
+1299554: 	public Player.FMMPPDGAMIJ AICBIFOBBGA; // 0x1C
+1299556: 	// Methods
+1299559: 	public void ABHCFALJGHO(Player EBJFCDMDKEM, Player.FMMPPDGAMIJ JFPMEAGNLHN, Player.FMMPPDGAMIJ MIGJDKNOKIF) { }
+
+=======================================================
+CLASS: Player | LINE: 1299579
+=======================================================
+1299579: public abstract class Player.DHOPOCELBFA // TypeDefIndex: 34002
+1299581: 	// Fields
+1299584: 	private Player <NPLGDPBPNIM>k__BackingField; // 0x18
+1299587: 	protected Player OJFPLOFMLHL { get; set; }
+1299589: 	// Methods
+1299593: 	protected Player NKAEGKDHLPP() { }
+1299597: 	private void ONKDPFDNACK(Player JMBIHKHIHFF) { }
+1299600: 	public void .ctor(Player CPPADHGBCEG) { }
+1299603: 	public abstract Player.FMMPPDGAMIJ HKBNNKGFKNI();
+1299609: 	public void POHDEINNDOA(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG, JKLBHBEFFAI GEFBNGGJDEA) { }
+1299615: 	public void MNICJGJAAAI(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI GEFBNGGJDEA) { }
+1299618: 	protected void DJOHPPNFCMN(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG, JKLBHBEFFAI GEFBNGGJDEA) { }
+1299621: 	protected void PDLBEJGPCAN(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI GEFBNGGJDEA) { }
+1299624: 	protected virtual void HPECLKLODDP(Player.FMMPPDGAMIJ MIGJDKNOKIF) { }
+1299627: 	protected virtual void PFMMNANCCHK(Player.FMMPPDGAMIJ JFPMEAGNLHN) { }
+1299630: 	protected virtual void CIKNNKNPEMM(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI GEFBNGGJDEA) { }
+1299633: 	protected virtual void AGDMMLIBOHE(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299639: 	protected bool GBLBNDKOOND(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI GEFBNGGJDEA) { }
+
+=======================================================
+CLASS: Player | LINE: 1299643
+=======================================================
+1299643: protected class Player.LOJKGOIPMJA : Player.DHOPOCELBFA // TypeDefIndex: 34003
+1299645: 	// Methods
+1299648: 	public void .ctor(Player CPPADHGBCEG) { }
+1299651: 	public override Player.FMMPPDGAMIJ HKBNNKGFKNI() { }
+1299657: 	protected override void CIKNNKNPEMM(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI GEFBNGGJDEA) { }
+1299660: 	protected override void AGDMMLIBOHE(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299663: 	private void ABDAMOCMGOE(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299666: 	private void JEENEBJOPJE(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299669: 	private void EIHDPFOKANG(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299672: 	protected virtual void LLOFGCIIICM(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299675: 	private void GHBINNKPKMF(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299678: 	private void KBGADBKPLBH(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299681: 	private void EPKEIACMDAH(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299684: 	private void PMNACIFEGGO(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299687: 	private void JEIPMEBBHDI(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299690: 	private void ACNPOGGOIDC(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299693: 	private void HFDDCJNIKFJ(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299696: 	private void OPCDEIFACJK(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI GEFBNGGJDEA) { }
+1299699: 	private void DHMDFIDMACG(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI GEFBNGGJDEA) { }
+1299702: 	private void IIOOOLDNBFP(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI GEFBNGGJDEA) { }
+1299705: 	private void FIOKEKJBCJP(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI GEFBNGGJDEA) { }
+1299708: 	private void NNAJEJPFMPL(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI GEFBNGGJDEA) { }
+1299711: 	private void MCFFGGJOPED(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI GEFBNGGJDEA) { }
+1299714: 	private void OEAMMLBAKPH(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299717: 	private void IMGAHFGFGCJ(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299720: 	private void PJAJDGALAEL(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299723: 	private void HPLIJIFDEMG(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI GEFBNGGJDEA) { }
+1299729: 	public void <>iFixBaseProxy_CIKNNKNPEMM(Player.FMMPPDGAMIJ P0, JKLBHBEFFAI P1) { }
+1299732: 	public void <>iFixBaseProxy_AGDMMLIBOHE(Player.FMMPPDGAMIJ P0, JKLBHBEFFAI P1) { }
+
+=======================================================
+CLASS: Player | LINE: 1299736
+=======================================================
+1299736: protected class Player.MCDFPGIJOMF : Player.DHOPOCELBFA // TypeDefIndex: 34004
+1299738: 	// Methods
+1299741: 	public void .ctor(Player CPPADHGBCEG) { }
+1299744: 	public override Player.FMMPPDGAMIJ HKBNNKGFKNI() { }
+1299747: 	protected override void PFMMNANCCHK(Player.FMMPPDGAMIJ JFPMEAGNLHN) { }
+1299750: 	protected override void HPECLKLODDP(Player.FMMPPDGAMIJ MIGJDKNOKIF) { }
+1299756: 	protected override void AGDMMLIBOHE(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299759: 	protected virtual void LLOFGCIIICM(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299762: 	protected virtual void EHKKHDEELJH(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299765: 	protected virtual void BKLPJNEJDPM(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299768: 	protected virtual void JABPBFGBLJL(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299771: 	private void GDEFBBEIDCK(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299774: 	private void DJKHGAMNCAM(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299777: 	private void BAOFMDMEHFI(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299780: 	private void HPCCFBNAPFF(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299783: 	private void EKIGCHMEOCG(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299786: 	private void JENNOPPCIBC(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299789: 	private void HFDDCJNIKFJ(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299792: 	private void OPCDEIFACJK(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI GEFBNGGJDEA) { }
+1299795: 	private void GAJGHHJOKKB(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299801: 	protected override void CIKNNKNPEMM(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI GEFBNGGJDEA) { }
+1299804: 	public void <>iFixBaseProxy_PFMMNANCCHK(Player.FMMPPDGAMIJ P0) { }
+1299807: 	public void <>iFixBaseProxy_HPECLKLODDP(Player.FMMPPDGAMIJ P0) { }
+1299813: 	public void <>iFixBaseProxy_AGDMMLIBOHE(Player.FMMPPDGAMIJ P0, JKLBHBEFFAI P1) { }
+1299816: 	public void <>iFixBaseProxy_CIKNNKNPEMM(Player.FMMPPDGAMIJ P0, JKLBHBEFFAI P1) { }
+
+=======================================================
+CLASS: Player | LINE: 1299820
+=======================================================
+1299820: private class Player.OEDAAOPEMPN : Player.DHOPOCELBFA // TypeDefIndex: 34005
+1299822: 	// Methods
+1299825: 	public void .ctor(Player CPPADHGBCEG) { }
+1299828: 	public override Player.FMMPPDGAMIJ HKBNNKGFKNI() { }
+1299831: 	protected override void PFMMNANCCHK(Player.FMMPPDGAMIJ JFPMEAGNLHN) { }
+1299834: 	protected override void HPECLKLODDP(Player.FMMPPDGAMIJ MIGJDKNOKIF) { }
+1299837: 	public void <>iFixBaseProxy_PFMMNANCCHK(Player.FMMPPDGAMIJ P0) { }
+1299840: 	public void <>iFixBaseProxy_HPECLKLODDP(Player.FMMPPDGAMIJ P0) { }
+
+=======================================================
+CLASS: Player | LINE: 1299844
+=======================================================
+1299844: private class Player.IHKCMIPLKNB : Player.DHOPOCELBFA // TypeDefIndex: 34006
+1299846: 	// Methods
+1299849: 	public void .ctor(Player CPPADHGBCEG) { }
+1299852: 	public override Player.FMMPPDGAMIJ HKBNNKGFKNI() { }
+1299858: 	protected override void PFMMNANCCHK(Player.FMMPPDGAMIJ JFPMEAGNLHN) { }
+1299861: 	protected override void HPECLKLODDP(Player.FMMPPDGAMIJ MIGJDKNOKIF) { }
+1299867: 	public void <>iFixBaseProxy_PFMMNANCCHK(Player.FMMPPDGAMIJ P0) { }
+1299870: 	public void <>iFixBaseProxy_HPECLKLODDP(Player.FMMPPDGAMIJ P0) { }
+
+=======================================================
+CLASS: Player | LINE: 1299874
+=======================================================
+1299874: private class Player.JIOGDPAFPCH : Player.DHOPOCELBFA // TypeDefIndex: 34007
+1299876: 	// Methods
+1299879: 	public void .ctor(Player CPPADHGBCEG) { }
+1299882: 	public override Player.FMMPPDGAMIJ HKBNNKGFKNI() { }
+1299888: 	protected override void PFMMNANCCHK(Player.FMMPPDGAMIJ JFPMEAGNLHN) { }
+1299891: 	protected override void HPECLKLODDP(Player.FMMPPDGAMIJ MIGJDKNOKIF) { }
+1299897: 	public void <>iFixBaseProxy_PFMMNANCCHK(Player.FMMPPDGAMIJ P0) { }
+1299900: 	public void <>iFixBaseProxy_HPECLKLODDP(Player.FMMPPDGAMIJ P0) { }
+
+=======================================================
+CLASS: Player | LINE: 1299904
+=======================================================
+1299904: private class Player.MIPFPKDCKNE : Player.DHOPOCELBFA // TypeDefIndex: 34008
+1299906: 	// Methods
+1299909: 	public void .ctor(Player CPPADHGBCEG) { }
+1299912: 	public override Player.FMMPPDGAMIJ HKBNNKGFKNI() { }
+1299918: 	protected override void PFMMNANCCHK(Player.FMMPPDGAMIJ JFPMEAGNLHN) { }
+1299921: 	protected override void HPECLKLODDP(Player.FMMPPDGAMIJ MIGJDKNOKIF) { }
+1299924: 	protected override void AGDMMLIBOHE(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299927: 	private void JDEHMKLDKPC(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299930: 	private void DKMIGHLMDPM(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299933: 	private void DCKAECMCCKK(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299939: 	public void <>iFixBaseProxy_PFMMNANCCHK(Player.FMMPPDGAMIJ P0) { }
+1299942: 	public void <>iFixBaseProxy_HPECLKLODDP(Player.FMMPPDGAMIJ P0) { }
+1299945: 	public void <>iFixBaseProxy_AGDMMLIBOHE(Player.FMMPPDGAMIJ P0, JKLBHBEFFAI P1) { }
+
+=======================================================
+CLASS: Player | LINE: 1299949
+=======================================================
+1299949: private class Player.DNJMFGJDHKD : Player.DHOPOCELBFA // TypeDefIndex: 34009
+1299951: 	// Fields
+1299954: 	// Methods
+1299957: 	public void .ctor(Player CPPADHGBCEG) { }
+1299960: 	public override Player.FMMPPDGAMIJ HKBNNKGFKNI() { }
+1299963: 	protected override void PFMMNANCCHK(Player.FMMPPDGAMIJ JFPMEAGNLHN) { }
+1299966: 	protected override void HPECLKLODDP(Player.FMMPPDGAMIJ MIGJDKNOKIF) { }
+1299969: 	public void <>iFixBaseProxy_PFMMNANCCHK(Player.FMMPPDGAMIJ P0) { }
+1299972: 	public void <>iFixBaseProxy_HPECLKLODDP(Player.FMMPPDGAMIJ P0) { }
+
+=======================================================
+CLASS: Player | LINE: 1299976
+=======================================================
+1299976: protected class Player.DAMALDCMALN : Player.DHOPOCELBFA // TypeDefIndex: 34010
+1299978: 	// Methods
+1299981: 	public void .ctor(Player CPPADHGBCEG) { }
+1299984: 	public override Player.FMMPPDGAMIJ HKBNNKGFKNI() { }
+1299987: 	protected override void PFMMNANCCHK(Player.FMMPPDGAMIJ JFPMEAGNLHN) { }
+1299990: 	protected override void AGDMMLIBOHE(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1299993: 	protected override void HPECLKLODDP(Player.FMMPPDGAMIJ MIGJDKNOKIF) { }
+1299999: 	public void <>iFixBaseProxy_PFMMNANCCHK(Player.FMMPPDGAMIJ P0) { }
+1300002: 	public void <>iFixBaseProxy_AGDMMLIBOHE(Player.FMMPPDGAMIJ P0, JKLBHBEFFAI P1) { }
+1300005: 	public void <>iFixBaseProxy_HPECLKLODDP(Player.FMMPPDGAMIJ P0) { }
+
+=======================================================
+CLASS: Player | LINE: 1300012
+=======================================================
+1300012: protected class Player.JMHCJANCOFJ : Player.DHOPOCELBFA // TypeDefIndex: 34011
+1300014: 	// Methods
+1300017: 	public void .ctor(Player CPPADHGBCEG) { }
+1300020: 	public override Player.FMMPPDGAMIJ HKBNNKGFKNI() { }
+1300023: 	protected override void PFMMNANCCHK(Player.FMMPPDGAMIJ JFPMEAGNLHN) { }
+1300026: 	protected override void AGDMMLIBOHE(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1300029: 	protected override void CIKNNKNPEMM(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI GEFBNGGJDEA) { }
+1300032: 	protected override void HPECLKLODDP(Player.FMMPPDGAMIJ MIGJDKNOKIF) { }
+1300038: 	public void <>iFixBaseProxy_PFMMNANCCHK(Player.FMMPPDGAMIJ P0) { }
+1300041: 	public void <>iFixBaseProxy_AGDMMLIBOHE(Player.FMMPPDGAMIJ P0, JKLBHBEFFAI P1) { }
+1300044: 	public void <>iFixBaseProxy_CIKNNKNPEMM(Player.FMMPPDGAMIJ P0, JKLBHBEFFAI P1) { }
+1300047: 	public void <>iFixBaseProxy_HPECLKLODDP(Player.FMMPPDGAMIJ P0) { }
+
+=======================================================
+CLASS: Player | LINE: 1300054
+=======================================================
+1300054: private class Player.FCCIKBMPFCB : Player.DHOPOCELBFA // TypeDefIndex: 34012
+1300056: 	// Methods
+1300059: 	public void .ctor(Player CPPADHGBCEG) { }
+1300062: 	public override Player.FMMPPDGAMIJ HKBNNKGFKNI() { }
+1300068: 	protected override void PFMMNANCCHK(Player.FMMPPDGAMIJ JFPMEAGNLHN) { }
+1300071: 	protected override void HPECLKLODDP(Player.FMMPPDGAMIJ MIGJDKNOKIF) { }
+1300074: 	protected override void AGDMMLIBOHE(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1300077: 	protected override void CIKNNKNPEMM(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI GEFBNGGJDEA) { }
+1300080: 	private void HGCMADKOIOH(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1300083: 	private void NMIJNHHGLMK(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1300086: 	private void IAGIOEIBGJJ(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1300089: 	private void DIBAGPFEOGM(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1300092: 	private void MPLBANLIGIE(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI GEFBNGGJDEA) { }
+1300095: 	private void HDAHBGOLEAH(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI GEFBNGGJDEA) { }
+1300101: 	public void <>iFixBaseProxy_PFMMNANCCHK(Player.FMMPPDGAMIJ P0) { }
+1300104: 	public void <>iFixBaseProxy_HPECLKLODDP(Player.FMMPPDGAMIJ P0) { }
+1300107: 	public void <>iFixBaseProxy_AGDMMLIBOHE(Player.FMMPPDGAMIJ P0, JKLBHBEFFAI P1) { }
+1300110: 	public void <>iFixBaseProxy_CIKNNKNPEMM(Player.FMMPPDGAMIJ P0, JKLBHBEFFAI P1) { }
+
+=======================================================
+CLASS: Player | LINE: 1300114
+=======================================================
+1300114: private class Player.FGLLHJLEFOA : Player.DHOPOCELBFA // TypeDefIndex: 34013
+1300116: 	// Methods
+1300119: 	public void .ctor(Player CPPADHGBCEG) { }
+1300122: 	public override Player.FMMPPDGAMIJ HKBNNKGFKNI() { }
+
+=======================================================
+CLASS: Player | LINE: 1300126
+=======================================================
+1300126: private class Player.HDCJGPLFKDO : Player.DHOPOCELBFA // TypeDefIndex: 34014
+1300128: 	// Methods
+1300131: 	public void .ctor(Player CPPADHGBCEG) { }
+1300134: 	public override Player.FMMPPDGAMIJ HKBNNKGFKNI() { }
+1300137: 	protected override void PFMMNANCCHK(Player.FMMPPDGAMIJ JFPMEAGNLHN) { }
+1300140: 	protected override void HPECLKLODDP(Player.FMMPPDGAMIJ MIGJDKNOKIF) { }
+1300143: 	public void <>iFixBaseProxy_PFMMNANCCHK(Player.FMMPPDGAMIJ P0) { }
+1300146: 	public void <>iFixBaseProxy_HPECLKLODDP(Player.FMMPPDGAMIJ P0) { }
+
+=======================================================
+CLASS: Player | LINE: 1300150
+=======================================================
+1300150: private class Player.BIBGFBLLKJM : Player.DHOPOCELBFA // TypeDefIndex: 34015
+1300152: 	// Methods
+1300155: 	public void .ctor(Player CPPADHGBCEG) { }
+1300158: 	public override Player.FMMPPDGAMIJ HKBNNKGFKNI() { }
+1300161: 	protected override void PFMMNANCCHK(Player.FMMPPDGAMIJ JFPMEAGNLHN) { }
+1300164: 	protected override void HPECLKLODDP(Player.FMMPPDGAMIJ MIGJDKNOKIF) { }
+1300167: 	public void <>iFixBaseProxy_PFMMNANCCHK(Player.FMMPPDGAMIJ P0) { }
+1300170: 	public void <>iFixBaseProxy_HPECLKLODDP(Player.FMMPPDGAMIJ P0) { }
+
+=======================================================
+CLASS: Player | LINE: 1300174
+=======================================================
+1300174: private class Player.HPNPHJCKHDM : Player.DHOPOCELBFA // TypeDefIndex: 34016
+1300176: 	// Methods
+1300179: 	public void .ctor(Player CPPADHGBCEG) { }
+1300182: 	public override Player.FMMPPDGAMIJ HKBNNKGFKNI() { }
+1300185: 	protected override void PFMMNANCCHK(Player.FMMPPDGAMIJ JFPMEAGNLHN) { }
+1300188: 	protected override void HPECLKLODDP(Player.FMMPPDGAMIJ MIGJDKNOKIF) { }
+1300191: 	public void <>iFixBaseProxy_PFMMNANCCHK(Player.FMMPPDGAMIJ P0) { }
+1300194: 	public void <>iFixBaseProxy_HPECLKLODDP(Player.FMMPPDGAMIJ P0) { }
+
+=======================================================
+CLASS: Player | LINE: 1300198
+=======================================================
+1300198: private class Player.GHNCPJPJEPC : Player.DHOPOCELBFA // TypeDefIndex: 34017
+1300200: 	// Methods
+1300203: 	public void .ctor(Player CPPADHGBCEG) { }
+1300206: 	public override Player.FMMPPDGAMIJ HKBNNKGFKNI() { }
+1300209: 	protected override void PFMMNANCCHK(Player.FMMPPDGAMIJ JFPMEAGNLHN) { }
+1300212: 	protected override void HPECLKLODDP(Player.FMMPPDGAMIJ MIGJDKNOKIF) { }
+1300218: 	protected override void AGDMMLIBOHE(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1300221: 	protected virtual void LLOFGCIIICM(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1300224: 	public void <>iFixBaseProxy_PFMMNANCCHK(Player.FMMPPDGAMIJ P0) { }
+1300227: 	public void <>iFixBaseProxy_HPECLKLODDP(Player.FMMPPDGAMIJ P0) { }
+1300233: 	public void <>iFixBaseProxy_AGDMMLIBOHE(Player.FMMPPDGAMIJ P0, JKLBHBEFFAI P1) { }
+
+=======================================================
+CLASS: Player | LINE: 1300237
+=======================================================
+1300237: private class Player.AJANLJBFGIK : Player.DHOPOCELBFA // TypeDefIndex: 34018
+1300239: 	// Methods
+1300242: 	public void .ctor(Player CPPADHGBCEG) { }
+1300245: 	public override Player.FMMPPDGAMIJ HKBNNKGFKNI() { }
+1300251: 	protected override void PFMMNANCCHK(Player.FMMPPDGAMIJ JFPMEAGNLHN) { }
+1300254: 	protected override void HPECLKLODDP(Player.FMMPPDGAMIJ MIGJDKNOKIF) { }
+1300260: 	public void <>iFixBaseProxy_PFMMNANCCHK(Player.FMMPPDGAMIJ P0) { }
+1300263: 	public void <>iFixBaseProxy_HPECLKLODDP(Player.FMMPPDGAMIJ P0) { }
+
+=======================================================
+CLASS: Player | LINE: 1300267
+=======================================================
+1300267: private class Player.IEBEMIOLKDO : Player.DHOPOCELBFA // TypeDefIndex: 34019
+1300269: 	// Methods
+1300272: 	public void .ctor(Player CPPADHGBCEG) { }
+1300275: 	public override Player.FMMPPDGAMIJ HKBNNKGFKNI() { }
+1300278: 	protected override void HPECLKLODDP(Player.FMMPPDGAMIJ MIGJDKNOKIF) { }
+1300281: 	protected override void PFMMNANCCHK(Player.FMMPPDGAMIJ JFPMEAGNLHN) { }
+1300284: 	protected override void CIKNNKNPEMM(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI GEFBNGGJDEA) { }
+1300287: 	protected override void AGDMMLIBOHE(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1300293: 	private void CECMEHKPNEB(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1300296: 	private void EAPELCOPPEN(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1300299: 	private void GKNFPAOMGLJ(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1300302: 	public void <>iFixBaseProxy_HPECLKLODDP(Player.FMMPPDGAMIJ P0) { }
+1300305: 	public void <>iFixBaseProxy_PFMMNANCCHK(Player.FMMPPDGAMIJ P0) { }
+1300308: 	public void <>iFixBaseProxy_CIKNNKNPEMM(Player.FMMPPDGAMIJ P0, JKLBHBEFFAI P1) { }
+1300311: 	public void <>iFixBaseProxy_AGDMMLIBOHE(Player.FMMPPDGAMIJ P0, JKLBHBEFFAI P1) { }
+
+=======================================================
+CLASS: Player | LINE: 1300318
+=======================================================
+1300318: private class Player.GPKPGKGGDEK : Player.DHOPOCELBFA // TypeDefIndex: 34020
+1300320: 	// Methods
+1300323: 	public void .ctor(Player CPPADHGBCEG) { }
+1300326: 	public override Player.FMMPPDGAMIJ HKBNNKGFKNI() { }
+1300329: 	protected override void PFMMNANCCHK(Player.FMMPPDGAMIJ JFPMEAGNLHN) { }
+1300332: 	protected override void HPECLKLODDP(Player.FMMPPDGAMIJ MIGJDKNOKIF) { }
+1300335: 	protected override void AGDMMLIBOHE(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1300338: 	protected override void CIKNNKNPEMM(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI GEFBNGGJDEA) { }
+1300344: 	public void <>iFixBaseProxy_PFMMNANCCHK(Player.FMMPPDGAMIJ P0) { }
+1300347: 	public void <>iFixBaseProxy_HPECLKLODDP(Player.FMMPPDGAMIJ P0) { }
+1300350: 	public void <>iFixBaseProxy_AGDMMLIBOHE(Player.FMMPPDGAMIJ P0, JKLBHBEFFAI P1) { }
+1300353: 	public void <>iFixBaseProxy_CIKNNKNPEMM(Player.FMMPPDGAMIJ P0, JKLBHBEFFAI P1) { }
+
+=======================================================
+CLASS: Player | LINE: 1300360
+=======================================================
+1300360: private class Player.HBGEBNNNLPK : Player.DHOPOCELBFA // TypeDefIndex: 34021
+1300362: 	// Methods
+1300365: 	public void .ctor(Player CPPADHGBCEG) { }
+1300368: 	public override Player.FMMPPDGAMIJ HKBNNKGFKNI() { }
+1300371: 	protected override void PFMMNANCCHK(Player.FMMPPDGAMIJ JFPMEAGNLHN) { }
+1300374: 	protected override void HPECLKLODDP(Player.FMMPPDGAMIJ MIGJDKNOKIF) { }
+1300377: 	public void <>iFixBaseProxy_PFMMNANCCHK(Player.FMMPPDGAMIJ P0) { }
+1300380: 	public void <>iFixBaseProxy_HPECLKLODDP(Player.FMMPPDGAMIJ P0) { }
+
+=======================================================
+CLASS: Player | LINE: 1300384
+=======================================================
+1300384: protected class Player.GOBIAGLDJBP : Player.MCDFPGIJOMF // TypeDefIndex: 34022
+1300386: 	// Methods
+1300389: 	public void .ctor(Player CPPADHGBCEG) { }
+1300392: 	protected override void BKLPJNEJDPM(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1300395: 	protected override void EHKKHDEELJH(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1300398: 	protected override void LLOFGCIIICM(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1300401: 	public void <>iFixBaseProxy_BKLPJNEJDPM(Player.FMMPPDGAMIJ P0, JKLBHBEFFAI P1) { }
+1300404: 	public void <>iFixBaseProxy_EHKKHDEELJH(Player.FMMPPDGAMIJ P0, JKLBHBEFFAI P1) { }
+1300407: 	public void <>iFixBaseProxy_LLOFGCIIICM(Player.FMMPPDGAMIJ P0, JKLBHBEFFAI P1) { }
+
+=======================================================
+CLASS: Player | LINE: 1300411
+=======================================================
+1300411: protected class Player.MBHGLOEDEOP : Player.DAMALDCMALN // TypeDefIndex: 34023
+1300413: 	// Methods
+1300416: 	public void .ctor(Player CPPADHGBCEG) { }
+1300419: 	protected override void PFMMNANCCHK(Player.FMMPPDGAMIJ JFPMEAGNLHN) { }
+1300422: 	public void <>iFixBaseProxy_PFMMNANCCHK(Player.FMMPPDGAMIJ P0) { }
+
+=======================================================
+CLASS: Player | LINE: 1300426
+=======================================================
+1300426: protected class Player.CGLBIGNBDHB : Player.LOJKGOIPMJA // TypeDefIndex: 34024
+1300428: 	// Methods
+1300431: 	public void .ctor(Player CPPADHGBCEG) { }
+1300434: 	protected override void LLOFGCIIICM(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1300437: 	public void <>iFixBaseProxy_LLOFGCIIICM(Player.FMMPPDGAMIJ P0, JKLBHBEFFAI P1) { }
+
+=======================================================
+CLASS: Player | LINE: 1300441
+=======================================================
+1300441: public sealed class Player.CFCBIBMBDBI : MulticastDelegate // TypeDefIndex: 34025
+1300443: 	// Methods
+1300449: 	public virtual void Invoke(Player EBJFCDMDKEM, NHAGBEDAOKH CNLDIBPAHOA, float BFLGDMDPLCA = 0, float DJJIKEJCNJG = 0) { }
+1300452: 	public virtual IAsyncResult BeginInvoke(Player EBJFCDMDKEM, NHAGBEDAOKH CNLDIBPAHOA, float BFLGDMDPLCA, float DJJIKEJCNJG, AsyncCallback PKDILIFGKIM, object BOAAMDCEEAH) { }
+
+=======================================================
+CLASS: Player | LINE: 1300459
+=======================================================
+1300459: public sealed class Player.FJLGOBJDCBA : MulticastDelegate // TypeDefIndex: 34026
+1300461: 	// Methods
+1300467: 	public virtual void Invoke(Player EBJFCDMDKEM, Player.FMMPPDGAMIJ EPFIBCFCEIM, Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI PGMCBPMHNMM, JKLBHBEFFAI GEFBNGGJDEA) { }
+1300470: 	public virtual IAsyncResult BeginInvoke(Player EBJFCDMDKEM, Player.FMMPPDGAMIJ EPFIBCFCEIM, Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI PGMCBPMHNMM, JKLBHBEFFAI GEFBNGGJDEA, AsyncCallback PKDILIFGKIM, object BOAAMDCEEAH) { }
+
+=======================================================
+CLASS: Player | LINE: 1300477
+=======================================================
+1300477: public sealed class Player.DHHEOHBGFAN : MulticastDelegate // TypeDefIndex: 34027
+1300479: 	// Methods
+1300485: 	public virtual void Invoke(Player EBJFCDMDKEM, Vector3 MGKHONPDKDN, Quaternion KJODBCPDJGL, float JFNNEFJACOK) { }
+1300488: 	public virtual IAsyncResult BeginInvoke(Player EBJFCDMDKEM, Vector3 MGKHONPDKDN, Quaternion KJODBCPDJGL, float JFNNEFJACOK, AsyncCallback PKDILIFGKIM, object BOAAMDCEEAH) { }
+
+=======================================================
+CLASS: Player | LINE: 1300506
+=======================================================
+1300506: private sealed class Player.CNMAFBMHCEE // TypeDefIndex: 34029
+1300508: 	// Fields
+1300519: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1300536
+=======================================================
+1300536: public class Player.GKKGJHNIFKJ // TypeDefIndex: 34031
+1300538: 	// Fields
+1300542: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1300552
+=======================================================
+1300552: private sealed class Player.UGCRigidbodyCollisionHandler : MonoBehaviour // TypeDefIndex: 34032
+1300554: 	// Fields
+1300555: 	private Player HEGNGKMMKJG; // 0x20
+1300557: 	// Methods
+1300560: 	public void Init(Player EBJFCDMDKEM) { }
+
+=======================================================
+CLASS: Player | LINE: 1300609
+=======================================================
+1300609: public class Player.IHCIBIOELFA // TypeDefIndex: 34035
+1300611: 	// Fields
+1300625: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1300634
+=======================================================
+1300634: private sealed class Player.<>c // TypeDefIndex: 34036
+1300636: 	// Fields
+1300637: 	public static readonly Player.<>c <>9; // 0x0
+1300646: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1300678
+=======================================================
+1300678: private sealed class Player.POHHJMFLCPN // TypeDefIndex: 34037
+1300680: 	// Fields
+1300681: 	public Player GNOIJAKDDPN; // 0x10
+1300682: 	public ITransformNode HILILDJEPAL; // 0x18
+1300684: 	// Methods
+1300690: 	internal void INDOGPMLCMG(Player.ADMNGLOGIDL DIBKHPCCFBE) { }
+1300693: 	internal void BNCDELLCBCK(Player.ADMNGLOGIDL DIBKHPCCFBE) { }
+1300696: 	internal void GNFHOHFILGC(Player.ADMNGLOGIDL DIBKHPCCFBE) { }
+1300699: 	internal void CMJDJIPAILG(Player.ADMNGLOGIDL DIBKHPCCFBE) { }
+1300702: 	internal void KIFAFINCHFN(Player.ADMNGLOGIDL DIBKHPCCFBE) { }
+1300705: 	internal void AJHBHHAAGKG(Player.ADMNGLOGIDL DIBKHPCCFBE) { }
+1300708: 	internal void NBKLCOHPFNM(Player.ADMNGLOGIDL DIBKHPCCFBE) { }
+1300711: 	internal void AEBFMOLMLCI(Player.ADMNGLOGIDL DIBKHPCCFBE) { }
+1300714: 	internal void EGCBPHNJOOK(Player.ADMNGLOGIDL DIBKHPCCFBE) { }
+1300717: 	internal void FPFAGECELGM(Player.ADMNGLOGIDL DIBKHPCCFBE) { }
+1300720: 	internal void ONKDEFNJEHH(Player.ADMNGLOGIDL DIBKHPCCFBE) { }
+1300723: 	internal void MDIDONMMBKC(Player.ADMNGLOGIDL DIBKHPCCFBE) { }
+1300726: 	internal void HBICKIGNCBB(Player.ADMNGLOGIDL DIBKHPCCFBE) { }
+1300729: 	internal void OGJDGOEDNBA(Player.ADMNGLOGIDL DIBKHPCCFBE) { }
+1300732: 	internal void PADMIIDKOCP(Player.ADMNGLOGIDL DIBKHPCCFBE) { }
+1300735: 	internal void NCMHDNGJCJD(Player.ADMNGLOGIDL DIBKHPCCFBE) { }
+1300738: 	internal void PJJOBCNEIIC(Player.ADMNGLOGIDL DIBKHPCCFBE) { }
+1300741: 	internal void AIFEPOIJAGG(Player.ADMNGLOGIDL DIBKHPCCFBE) { }
+1300744: 	internal void AOBMEGLCCKD(Player.ADMNGLOGIDL DIBKHPCCFBE) { }
+
+=======================================================
+CLASS: Player | LINE: 1300749
+=======================================================
+1300749: private sealed class Player.EKCALDFABLK // TypeDefIndex: 34038
+1300751: 	// Fields
+1300752: 	public Player CPPADHGBCEG; // 0x10
+1300756: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1300767
+=======================================================
+1300767: private sealed class Player.BEKOFKAMKCO // TypeDefIndex: 34039
+1300769: 	// Fields
+1300772: 	public Player GNOIJAKDDPN; // 0x18
+1300774: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1300788
+=======================================================
+1300788: private sealed class Player.DGNGBGHHCJJ // TypeDefIndex: 34040
+1300790: 	// Fields
+1300791: 	public Player GNOIJAKDDPN; // 0x10
+1300795: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1300806
+=======================================================
+1300806: private sealed class Player.LKFOJNMCCGE // TypeDefIndex: 34041
+1300808: 	// Fields
+1300809: 	public Player GNOIJAKDDPN; // 0x10
+1300812: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1300823
+=======================================================
+1300823: private sealed class Player.LJDFFAFGLHH // TypeDefIndex: 34042
+1300825: 	// Fields
+1300827: 	public Player GNOIJAKDDPN; // 0x18
+1300829: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1300840
+=======================================================
+1300840: private sealed class Player.DHONIPCBGIB // TypeDefIndex: 34043
+1300842: 	// Fields
+1300843: 	public Player GNOIJAKDDPN; // 0x10
+1300846: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1300857
+=======================================================
+1300857: private sealed class Player.FOACLHKODDA // TypeDefIndex: 34044
+1300859: 	// Fields
+1300860: 	public Player GNOIJAKDDPN; // 0x10
+1300864: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1300875
+=======================================================
+1300875: private sealed class Player.MLEKALIJEAB // TypeDefIndex: 34045
+1300877: 	// Fields
+1300878: 	public TransformData BAEEFHFKOJL; // 0x10
+1300879: 	public Player GNOIJAKDDPN; // 0x18
+1300885: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1300896
+=======================================================
+1300896: private sealed class Player.COJCMFOKHGF // TypeDefIndex: 34046
+1300898: 	// Fields
+1300899: 	public TransformData BAEEFHFKOJL; // 0x10
+1300900: 	public Player GNOIJAKDDPN; // 0x18
+1300906: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1300917
+=======================================================
+1300917: private sealed class Player.OHNAKPHPIGO // TypeDefIndex: 34047
+1300919: 	// Fields
+1300920: 	public TransformData BAEEFHFKOJL; // 0x10
+1300921: 	public Player GNOIJAKDDPN; // 0x18
+1300927: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1300938
+=======================================================
+1300938: private sealed class Player.FKEGLAEJBEI // TypeDefIndex: 34048
+1300940: 	// Fields
+1300941: 	public Player GNOIJAKDDPN; // 0x10
+1300942: 	public AvatarTransformData HKIGNLKOEOB; // 0x18
+1300944: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1300955
+=======================================================
+1300955: private sealed class Player.LLJIGJKIKCJ // TypeDefIndex: 34049
+1300957: 	// Fields
+1300959: 	public Player GNOIJAKDDPN; // 0x18
+1300961: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1300972
+=======================================================
+1300972: private sealed class Player.AFNBBNHICPC // TypeDefIndex: 34050
+1300974: 	// Fields
+1300975: 	public Player GNOIJAKDDPN; // 0x10
+1300978: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1300992
+=======================================================
+1300992: private sealed class Player.FJBJHCKNFDM // TypeDefIndex: 34051
+1300994: 	// Fields
+1300997: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301008
+=======================================================
+1301008: private sealed class Player.KHPDKDHKHMP // TypeDefIndex: 34052
+1301010: 	// Fields
+1301012: 	public Player GNOIJAKDDPN; // 0x18
+1301016: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301027
+=======================================================
+1301027: private sealed class Player.AFOPLKHAENI // TypeDefIndex: 34053
+1301029: 	// Fields
+1301030: 	public Player GNOIJAKDDPN; // 0x10
+1301034: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301045
+=======================================================
+1301045: private sealed class Player.IKFIMDKMKMI // TypeDefIndex: 34054
+1301047: 	// Fields
+1301048: 	public Player GNOIJAKDDPN; // 0x10
+1301052: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301063
+=======================================================
+1301063: private sealed class Player.PKHEFGEAIEE // TypeDefIndex: 34055
+1301065: 	// Fields
+1301066: 	public Player GNOIJAKDDPN; // 0x10
+1301071: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301082
+=======================================================
+1301082: private sealed class Player.MLJBPLPLOOA // TypeDefIndex: 34056
+1301084: 	// Fields
+1301085: 	public Player GNOIJAKDDPN; // 0x10
+1301090: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301101
+=======================================================
+1301101: private sealed class Player.NPONFMBMJFK // TypeDefIndex: 34057
+1301103: 	// Fields
+1301104: 	public Player GNOIJAKDDPN; // 0x10
+1301109: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301120
+=======================================================
+1301120: private sealed class Player.MGHBLCJCCOP // TypeDefIndex: 34058
+1301122: 	// Fields
+1301123: 	public Player GNOIJAKDDPN; // 0x10
+1301124: 	public Player KHJBOLAOENH; // 0x18
+1301132: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301143
+=======================================================
+1301143: private sealed class Player.LELKJELCPLC // TypeDefIndex: 34059
+1301145: 	// Fields
+1301146: 	public Player GNOIJAKDDPN; // 0x10
+1301147: 	public Camera PDELAEGKADJ; // 0x18
+1301149: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301160
+=======================================================
+1301160: private sealed class Player.EINDIPAKPGF // TypeDefIndex: 34060
+1301162: 	// Fields
+1301163: 	public Player GNOIJAKDDPN; // 0x10
+1301168: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301182
+=======================================================
+1301182: private sealed class Player.LNDJDLBFHJM // TypeDefIndex: 34061
+1301184: 	// Fields
+1301185: 	public Player GNOIJAKDDPN; // 0x10
+1301189: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301200
+=======================================================
+1301200: private sealed class Player.FPNNFAHCOAL // TypeDefIndex: 34062
+1301202: 	// Fields
+1301203: 	public Player GNOIJAKDDPN; // 0x10
+1301206: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301217
+=======================================================
+1301217: private sealed class Player.PFNLEPANJOI // TypeDefIndex: 34063
+1301219: 	// Fields
+1301220: 	public Player GNOIJAKDDPN; // 0x10
+1301223: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301237
+=======================================================
+1301237: private sealed class Player.JIEFCDBAMEG // TypeDefIndex: 34064
+1301239: 	// Fields
+1301240: 	public Player GNOIJAKDDPN; // 0x10
+1301243: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301254
+=======================================================
+1301254: private sealed class Player.JEPFPPJLJOF // TypeDefIndex: 34065
+1301256: 	// Fields
+1301257: 	public Player GNOIJAKDDPN; // 0x10
+1301260: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301271
+=======================================================
+1301271: private sealed class Player.HMPAELEFAFP // TypeDefIndex: 34066
+1301273: 	// Fields
+1301274: 	public Player GNOIJAKDDPN; // 0x10
+1301278: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301292
+=======================================================
+1301292: private sealed class Player.KCKJHHKEHNJ // TypeDefIndex: 34067
+1301294: 	// Fields
+1301295: 	public Player GNOIJAKDDPN; // 0x10
+1301296: 	public Player IFGKCEHGDAA; // 0x18
+1301299: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301310
+=======================================================
+1301310: private sealed class Player.KIFMBIFFFBP // TypeDefIndex: 34068
+1301312: 	// Fields
+1301313: 	public Player GNOIJAKDDPN; // 0x10
+1301317: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301328
+=======================================================
+1301328: private sealed class Player.GCCEDMAPECM // TypeDefIndex: 34069
+1301330: 	// Fields
+1301331: 	public Player GNOIJAKDDPN; // 0x10
+1301334: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301345
+=======================================================
+1301345: private sealed class Player.CKIKKNFCDIF // TypeDefIndex: 34070
+1301347: 	// Fields
+1301348: 	public Player GNOIJAKDDPN; // 0x10
+1301351: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301362
+=======================================================
+1301362: private sealed class Player.JGBFDFJFGNJ // TypeDefIndex: 34071
+1301364: 	// Fields
+1301367: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301378
+=======================================================
+1301378: private sealed class Player.ABIGBOCICAI // TypeDefIndex: 34072
+1301380: 	// Fields
+1301381: 	public Player GNOIJAKDDPN; // 0x10
+1301385: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301396
+=======================================================
+1301396: private sealed class Player.KBGDGEKJKPA : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 34073
+1301398: 	// Fields
+1301401: 	public Player GNOIJAKDDPN; // 0x20
+1301408: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301436
+=======================================================
+1301436: private sealed class Player.KICEBODPFKL : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 34074
+1301438: 	// Fields
+1301441: 	public Player GNOIJAKDDPN; // 0x20
+1301448: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301476
+=======================================================
+1301476: private sealed class Player.LAICGCHGAPP : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 34075
+1301478: 	// Fields
+1301481: 	public Player GNOIJAKDDPN; // 0x20
+1301487: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301515
+=======================================================
+1301515: private sealed class Player.CMAHBGENPFB : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 34076
+1301517: 	// Fields
+1301520: 	public Player GNOIJAKDDPN; // 0x20
+1301526: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301554
+=======================================================
+1301554: private sealed class Player.GKPCDJOCECE : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 34077
+1301556: 	// Fields
+1301559: 	public Player GNOIJAKDDPN; // 0x20
+1301565: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301593
+=======================================================
+1301593: private sealed class Player.PICOGFEOKHP : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 34078
+1301595: 	// Fields
+1301600: 	public Player.LJHFPAPOOIN HPDEEAFNDKH; // 0x30
+1301606: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301634
+=======================================================
+1301634: private sealed class Player.GODEOPINMPK : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 34079
+1301636: 	// Fields
+1301639: 	public Player GNOIJAKDDPN; // 0x20
+1301646: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301674
+=======================================================
+1301674: private sealed class Player.MOPGKJJDJCN : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 34080
+1301676: 	// Fields
+1301679: 	public Player GNOIJAKDDPN; // 0x20
+1301690: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301718
+=======================================================
+1301718: private sealed class Player.FHAIDKICDNO : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 34081
+1301720: 	// Fields
+1301723: 	public Player GNOIJAKDDPN; // 0x20
+1301729: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301757
+=======================================================
+1301757: private sealed class Player.NOJGJGHCFDA : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 34082
+1301759: 	// Fields
+1301762: 	public Player GNOIJAKDDPN; // 0x20
+1301768: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301796
+=======================================================
+1301796: private sealed class Player.HPEDGICBMPK : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 34083
+1301798: 	// Fields
+1301802: 	public Player GNOIJAKDDPN; // 0x28
+1301809: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301837
+=======================================================
+1301837: private sealed class Player.NKBCFIKOFHC : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 34084
+1301839: 	// Fields
+1301842: 	public Player GNOIJAKDDPN; // 0x20
+1301850: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301878
+=======================================================
+1301878: private sealed class Player.LDOGKIFJDLD : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 34085
+1301880: 	// Fields
+1301883: 	public Player GNOIJAKDDPN; // 0x20
+1301889: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301917
+=======================================================
+1301917: private sealed class Player.EAFIKIMDFLF : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 34086
+1301919: 	// Fields
+1301922: 	public Player GNOIJAKDDPN; // 0x20
+1301929: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301957
+=======================================================
+1301957: private sealed class Player.PFMGGNDLIIA : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 34087
+1301959: 	// Fields
+1301962: 	public Player GNOIJAKDDPN; // 0x20
+1301969: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1301997
+=======================================================
+1301997: private sealed class Player.OKLNGMMMLDO : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 34088
+1301999: 	// Fields
+1302002: 	public Player GNOIJAKDDPN; // 0x20
+1302012: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1302040
+=======================================================
+1302040: private sealed class Player.CAMFKFGBPHI : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 34089
+1302042: 	// Fields
+1302045: 	public Player GNOIJAKDDPN; // 0x20
+1302052: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1302080
+=======================================================
+1302080: private sealed class Player.DPENINABDEJ : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 34090
+1302082: 	// Fields
+1302085: 	public Player GNOIJAKDDPN; // 0x20
+1302091: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1302119
+=======================================================
+1302119: private sealed class Player.HKDHPOOBMDB : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 34091
+1302121: 	// Fields
+1302124: 	public Player GNOIJAKDDPN; // 0x20
+1302130: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1302158
+=======================================================
+1302158: private sealed class Player.PJELAODJOJC : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 34092
+1302160: 	// Fields
+1302163: 	public Player GNOIJAKDDPN; // 0x20
+1302169: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1302197
+=======================================================
+1302197: private sealed class Player.GFDBCNEPMKL : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 34093
+1302199: 	// Fields
+1302202: 	public Player GNOIJAKDDPN; // 0x20
+1302211: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1302239
+=======================================================
+1302239: private sealed class Player.BLPGAJKJJCH : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 34094
+1302241: 	// Fields
+1302244: 	public Player GNOIJAKDDPN; // 0x20
+1302251: 	// Methods
+
+=======================================================
+CLASS: Player | LINE: 1302278
+=======================================================
+1302278: internal class Player : AttackableEntity, AJFNBOLNFHD, JOOIOMGCLOO, ONIFEDDFOOH, IReusableObjectOwner, JMFCHMAHLBB, MOIBDFMJKDI, IEventContext // TypeDefIndex: 34095
+1302280: 	// Fields
+1302296: 	private Dictionary<ulong, Player.ANIKAFJJJMK> BPMKICHIOIA; // 0xF0
+1302302: 	private Dictionary<uint, Player.GEKNAHLNEBH> EANAIGMMDDN; // 0x120
+1302304: 	private Dictionary<uint, Player.PCBFKJMEMIG> OFDLGIHGNKI; // 0x130
+1302308: 	private readonly Dictionary<uint, Player.GDBNHCNEEJE> LOGIPIEKHPK; // 0x150
+1302330: 	private Dictionary<uint, Player.IPHJJEBANLI> OMPMPBOHIIJ; // 0x1E8
+1302334: 	private Dictionary<ulong, Player.FCKMILOGOFF> IJDPFIFFPKC; // 0x208
+1302335: 	private Dictionary<uint, Player.EKEDADOLANC> FMKNDOJFLCP; // 0x210
+1302336: 	private Dictionary<ulong, Player.GJGFNGFMMAP> EANDPNHNKPO; // 0x218
+1302342: 	private Dictionary<uint, Player.PNFEIFFLAML> MFEDADKAHKK; // 0x240
+1302361: 	private Player DNGPCBHMAAG; // 0x2A8
+1302376: 	public static Player.PEEAPHEFEGD m_PlayerFiringEvt; // 0x0
+1302377: 	public static Player.MNHMDDLNBME m_PlayerHPChangeEvt; // 0x8
+1302378: 	public static Player.FANJCCEMMAH m_PlayerEPChangeEvt; // 0x10
+1302379: 	public static Player.NPBHAGEDMLL m_PlayerIncreaseShootAndMoveSpeedSyncEvt; // 0x18
+1302380: 	public static Player.IFOHMGLFMCJ m_PlayerTeamShieldEvt; // 0x20
+1302381: 	public static Player.GJADLKKNMAA m_PlayerLandingFightProtectionInfoChangeEvt; // 0x28
+1302382: 	public static Player.HKBMFHCMBKN m_PlayerSerachEvt; // 0x30
+1302383: 	public static Player.ABDFGGBFAOA m_PlayerAimEvt; // 0x38
+1302384: 	public static Player.BGPHLFDNCBG PlayerSkillBrightEvt; // 0x40
+1302385: 	public static Player.IEMHAKOMAJJ PetSkillBrightEvt; // 0x48
+1302386: 	public static Player.GNIDMOIIDOP PlayerSkillPassiveCDEvt; // 0x50
+1302387: 	public static Player.KLIGIIDNIFG PetSkillCDEvt; // 0x58
+1302388: 	public static Player.CNFBGMLAIBF HudPlayerSkillBrightAnimEvt; // 0x60
+1302389: 	public static Player.IDJFPBHDBHA HudPetSkillBrightAnimEvt; // 0x68
+1302390: 	public static Player.AOABLHIIKFC HudPlayerSkillFlashAnimEvt; // 0x70
+1302391: 	public static Player.FNMPCKBJAAG HudPetSkillFlashAnimEvt; // 0x78
+1302392: 	public static Player.MKOKPCMGJHK HudPetSkillChangeIconEvt; // 0x80
+1302393: 	public static Player.EMJGIBCJLOF HudPlayerSkillPassiveCDAnimEvt; // 0x88
+1302394: 	public static Player.LDKKKGOJCMB HudPetSkillCDAnimEvt; // 0x90
+1302395: 	public static Player.LJHFPAPOOIN m_LocalPlayerHitEvt; // 0x98
+1302396: 	public static Player.AHOBOJNHDEB m_LPickupAreaEvt; // 0xA0
+1302397: 	public static Player.DHABMIBMENJ m_PickupAreaEvt; // 0xA8
+1302398: 	public static Player.DOODOOJMPCC m_PreparationCancelEvt; // 0xB0
+1302399: 	public static Player.MMMLMCNDFDO m_PlayerSPChangeEvt; // 0xB8
+1302400: 	public static Player.OEJDEAOGEGF hitArmorEvent; // 0xC0
+1302401: 	public static Player.HGMJFCMJAGC PlayerIDEvt; // 0xC8
+1302402: 	public static Player.EDNCHBCACFE PlayerBoolStateEvt; // 0xD0
+1302403: 	public static Player.ICDHPFKEDKO PlayerKillEvt; // 0xD8
+1302404: 	public static Player.PONHGFMOCNL PersonaHitEvt; // 0xE0
+1302405: 	public static Player.CMGFOIMCBHN PersonaBreakEvt; // 0xE8
+1302406: 	public static Player.PNMKAFJOPBC PlayerChangeTeamEvt; // 0xF0
+1302408: 	private static readonly Player.OLONMBAMCBM POAMMCEGBPE; // 0xF8
+1302409: 	private Player.OLONMBAMCBM AADEKPOLKKP; // 0x2F8
+1302412: 	protected Player.FHINCLNDNLD HKMILBAMPFC; // 0x310
+1302413: 	protected Dictionary<HMGPJFPFGNN, Player.FHINCLNDNLD> CJJPDDLANKN; // 0x318
+1302453: 	private static Dictionary<string, Player.ADMNGLOGIDL> KMCAJJMJFHA; // 0x118
+1302462: 	private List<Player.HHGFFNFHCGI> CGGCIFBFKNA; // 0x400
+1302480: 	public Transform MainCameraTransform; // 0x460
+1302481: 	private Player.PPEBAKCDIGC OJLJBBPAOEJ; // 0x468
+1302542: 	private AvatarEffect.EPlayerLastKillState <KCPDLPECIMI>k__BackingField; // 0x578
+1302598: 	public bool lockTransformMusicWhenUpdate; // 0x660
+1302612: 	private static Player EGGFMHCAJKD; // 0x120
+1302630: 	protected FollowCamera NPIGAIENJIN; // 0x710
+1302631: 	protected ITransformNode JPACKCKBADE; // 0x718
+1302632: 	protected ITransformNode HMLALBOMDAL; // 0x720
+1302633: 	protected ITransformNode INEPNBALPHG; // 0x728
+1302634: 	protected ITransformNode KNJOKBDGPMN; // 0x730
+1302635: 	protected ITransformNode KADGPAFBOAC; // 0x738
+1302636: 	protected ITransformNode EECJAPHIMMI; // 0x740
+1302637: 	protected ITransformNode AAPGFKBKNCI; // 0x748
+1302638: 	protected ITransformNode DPLNKFDAHPP; // 0x750
+1302639: 	protected ITransformNode APHIAECBMMD; // 0x758
+1302640: 	protected ITransformNode EEFKPLNIDLN; // 0x760
+1302641: 	protected ITransformNode OFOPKIODGPG; // 0x768
+1302642: 	protected ITransformNode EFHCJPCCEHA; // 0x770
+1302643: 	protected ITransformNode MKDLGMJMGGK; // 0x778
+1302644: 	protected Transform DHAEKPLOBKB; // 0x780
+1302645: 	protected ITransformNode MICENIOIEPG; // 0x788
+1302646: 	protected ITransformNode DIDMKIFFHKD; // 0x790
+1302647: 	protected ITransformNode FOGNMODFNDO; // 0x798
+1302648: 	protected ITransformNode CFHOCGBOEEH; // 0x7A0
+1302649: 	protected ITransformNode JJHDJGHFMEL; // 0x7A8
+1302650: 	protected ITransformNode AFPCCHJCJHB; // 0x7B0
+1302656: 	protected NewPlayerAnimationSystemComponent FCJAEEBIPPK; // 0x7E0
+1302657: 	protected PlayerAttributes PPDMHPONIEF; // 0x7E8
+1302663: 	private PlayerAdminAbuseShapeComponent FHCOFHINIBJ; // 0x818
+1302706: 	private Player.CEIIKFIIFHB CBOPILCNJMN; // 0x8CC
+1302708: 	private Player.BJIMBEGFOKP FAEEDECOOHP; // 0x8D4
+1302713: 	private Player.JILFIOFILDJ JAHJOCFDKNP; // 0x908
+1302715: 	protected List<Player.JILFIOFILDJ> FIHDNPIHHHH; // 0x928
+1302716: 	protected List<Player.JILFIOFILDJ> DBOIJDDNLLF; // 0x930
+1302758: 	protected ITransformNode LJIGGAOOHDF; // 0xA80
+1302759: 	protected ITransformNode CNLGKDEADPG; // 0xA88
+1302760: 	protected ITransformNode CMHCMICFMKN; // 0xA90
+1302761: 	protected ITransformNode AEBHJNEMBIC; // 0xA98
+1302762: 	protected ITransformNode DNHGJONNPIJ; // 0xAA0
+1302763: 	protected ITransformNode PNJPOBFEBGP; // 0xAA8
+1302764: 	protected ITransformNode AFGDBLGPDBF; // 0xAB0
+1302770: 	private PlayerLagHint HJLDNLHCBMA; // 0xAE0
+1302833: 	public const uint ISVISIBLE_CAMERA = 1;
+1302841: 	public const uint ISVISIBLE_Transform = 256;
+1302854: 	public const uint ISVISIBLE_CAMERA_MODE = 2097152;
+1302858: 	public const uint ISVISIBLE_CAMERA_MODE_FREEZE_TEMPLATE = 33554432;
+1302869: 	protected Transform DNOMEDPKBOC; // 0xB88
+1302904: 	private Player.COGAFBDFOMJ AGJELKCBHGH; // 0xC58
+1302950: 	public Player.FMMPPDGAMIJ PrevFallingState; // 0xCF0
+1302954: 	protected PlayerAudioComponent PNPGKLHDFBE; // 0xD10
+1303004: 	private Player.PBCEEDHGGOF <BCNBPKFNCFJ>k__BackingField; // 0xE48
+1303010: 	private Player.JILFIOFILDJ CGPJEGBEHEI; // 0xE60
+1303051: 	private Player.EFCIAAAGKIN HCBACBJLPDL; // 0xF38
+1303054: 	private static readonly Stack<Player.LJHFPAPOOIN> OEFFPBKCIKI; // 0x138
+1303162: 	protected Player.OKGEDBJPAKE PGGPNNJACKM; // 0x1130
+1303176: 	private Dictionary<GameObject, Transform> MLOKAMNJNEK; // 0x1198
+1303183: 	private readonly List<Player.IONIBEJBKKI> KKPPKDJDCGJ; // 0x11C0
+1303190: 	public const uint ISOUTLINEVISIBLE_LOCALPLAYER_ALIVE = 1;
+1303191: 	public const uint ISOUTLINEVISIBLE_SKILL_TRANSFORM = 2;
+1303288: 	public Player.BPIPJHNGBCD ActSkillUpdateKinmaticsCall; // 0x13A8
+1303305: 	private Player.CKNKKGAGBII BLFPBPGJAIG; // 0x13EC
+1303307: 	public GameObject m_TransformObject; // 0x13F8
+1303313: 	public NBSkillTransformAnimCtrl m_NBTransformAnimator; // 0x1428
+1303314: 	public GBGPFootballAnimatorController m_GBGPTransformAnimator; // 0x1430
+1303326: 	public ResourceID PlayerSkillBlowUpIceWallExplorEffect; // 0x1474
+1303327: 	private Transform KPOBCPJBJJI; // 0x1478
+1303328: 	private CameraAnimationManager GCJLIFLGHGP; // 0x1480
+1303330: 	private LazyDictionary<int, Player.OLGANGPPNLA> EEAPLGCMBBB; // 0x1490
+1303350: 	private Player.HNHAGOANOBB JAOBBOJBFLA; // 0x14C8
+1303351: 	private Player.PPLLMJIMLLE DPCJMCAMEHK; // 0x14CC
+1303406: 	private Player.AvatarTransformer FPHBGKMMBFP; // 0x1610
+1303418: 	private PlayerBigHeadPreHangUpdater EEPHPIGGBDK; // 0x1640
+1303437: 	protected Player.JOACEPLLDFP EODMMLFFFEK; // 0x16B8
+1303440: 	private Dictionary<uint, Player.JFGHMAMCHDI> LIPHBDEMEIJ; // 0x16C8
+1303441: 	private ObjectPool<Player.HHGFFNFHCGI> ALNFGCDMMBD; // 0x16D0
+1303455: 	private Player JCHKCNIEEKK; // 0x1730
+1303456: 	private Player PIIGAECLOEE; // 0x1738
+1303463: 	private Player.FPDHGNAKIKE EBHEFIGMKMM; // 0x175C
+1303493: 	private Dictionary<HMGPJFPFGNN, Player.MHFFDELDCJF> IPJCNHIJBBJ; // 0x1830
+1303495: 	private static Dictionary<HMGPJFPFGNN, Player.NGCJJAIKDPN> IPEHHDHFJJL; // 0x158
+1303504: 	protected Player.LAHFFAEJGKP POGGHGFGLMD; // 0x1870
+1303521: 	public HMGPJFPFGNN DuoPlayerId; // 0x18D0
+1303524: 	public LazyDictionary<HMGPJFPFGNN, int> CooperateEmoteServantPlayerInfo; // 0x18F8
+1303526: 	public HMGPJFPFGNN CooperateEmoteLeadPlayerID; // 0x1908
+1303534: 	private CameraAnimationManager IGBOKDLMBPC; // 0x1940
+1303564: 	public bool IsPlayExecutorCamera; // 0x19E9
+1303568: 	protected Player JIGDMOHIMJC; // 0x19F8
+1303569: 	private Transform FPOOLCGJCEO; // 0x1A00
+1303570: 	private CameraAnimationManager KHIEMCHHBNH; // 0x1A08
+1303618: 	private FollowMoveEmoteTrigger HEAJCAOLNMI; // 0x1B38
+1303671: 	private TransformNode FNLAIGFGBPB; // 0x1C10
+1303674: 	private Player_FPPModel JHMPJAANFEK; // 0x1C20
+1303677: 	private TransformNode IPGEBBKKAEJ; // 0x1C38
+1303714: 	private Player.GDOBNCPLKIB DGDGEFBCPBI; // 0x1D40
+1303739: 	private Player.ADEKJJOBDJK[] DHDLHNODAIH; // 0x1D90
+1303763: 	private List<Player> ALJMKGILJEH; // 0x1E28
+1303767: 	private Player JIMAGABICDC; // 0x1E48
+1303771: 	private Dictionary<Collider, Player.BLABECAAFFO> IKGNOGIKMEJ; // 0x1E58
+1303772: 	private List<Player.MHCOMBHKKMK> POOIEFAMHFC; // 0x1E60
+1303794: 	private Transform[] MJLAKGGGLPH; // 0x1F08
+1303847: 	private readonly Player.DPOJFHJMAPD LFPFOLCGIAA; // 0x2018
+1303849: 	private Action<Player.DPOJFHJMAPD> PHOAGJGHJON; // 0x2020
+1303882: 	private Player LKNPBLALDEO; // 0x20B0
+1303923: 	protected Player.DLELIGPICPB MIFFPBABMFI; // 0x2178
+1304000: 	public Player.HMLDBIELBHL DisableJump; // 0x22B0
+1304001: 	public Player.HMLDBIELBHL LockInput; // 0x22B8
+1304002: 	public Player.HMLDBIELBHL LockInput_ExcludeSkillCancel; // 0x22C0
+1304003: 	public Player.HMLDBIELBHL LockInput_ExcludeChangeWeapon; // 0x22C8
+1304004: 	public Player.HMLDBIELBHL LockInput_ExcludeReloadWeapon; // 0x22D0
+1304005: 	public Player.HMLDBIELBHL LockMove; // 0x22D8
+1304008: 	public Player.HMLDBIELBHL BlockUserMoveControlByReason; // 0x22E8
+1304009: 	public Player.HMLDBIELBHL lockUpdateRotation; // 0x22F0
+1304010: 	public Player.HMLDBIELBHL lockCameraRotationUpdate; // 0x22F8
+1304011: 	public Player.HMLDBIELBHL lockForward; // 0x2300
+1304012: 	public Player.KLDIAMABPHM lockFire; // 0x2308
+1304013: 	public Player.HMLDBIELBHL LockAnim; // 0x2310
+1304014: 	public Player.HMLDBIELBHL ForceMove; // 0x2318
+1304015: 	public Player.HMLDBIELBHL ForceMoveToForward; // 0x2320
+1304016: 	public Player.HMLDBIELBHL LockFreeMove; // 0x2328
+1304017: 	public Player.HMLDBIELBHL LockFastRun; // 0x2330
+1304019: 	private Dictionary<uint, Player.HMLDBIELBHL> IDHPICEIBAB; // 0x2340
+1304050: 	private Dictionary<uint, Player.ONLNCEEFABD> MLBKACICIKL; // 0x23F0
+1304054: 	private Player.OKGEDBJPAKE LJFNHLKDBCA; // 0x2400
+1304055: 	private Player.OKGEDBJPAKE COJEGELBCOJ; // 0x2408
+1304056: 	private Player.OKGEDBJPAKE ONOHOMHLBCC; // 0x2410
+1304057: 	private Player.OKGEDBJPAKE GNEGOGGDOMA; // 0x2418
+1304074: 	private VehicleDriverCameraTarget CCMOCDAADCN; // 0x2480
+1304089: 	private Player.OKGEDBJPAKE AAEANCBOGHP; // 0x24B0
+1304134: 	private PlayerSocialLobbyDeformPreHangUpdater PJFKMNANDHF; // 0x2560
+1304138: 	protected ITransformNode NAOBLNFAEJC; // 0x2580
+1304139: 	protected ITransformNode JKAENFKDPIL; // 0x2588
+1304140: 	protected ITransformNode LCBMKMLMIFC; // 0x2590
+1304141: 	protected ITransformNode KFIKFKHBELE; // 0x2598
+1304142: 	protected ITransformNode OPNDKABIKOH; // 0x25A0
+1304143: 	protected ITransformNode ODFBCCDNCBE; // 0x25A8
+1304144: 	protected ITransformNode JLCNILKIBNE; // 0x25B0
+1304145: 	protected ITransformNode NAAFENAFNFD; // 0x25B8
+1304146: 	protected ITransformNode KLKFBKEJOCK; // 0x25C0
+1304147: 	private Transform DEMCFCGEGFM; // 0x25C8
+1304151: 	protected Player.EBDEOHGGDGH IDEMJHAKKPB; // 0x25E8
+1304159: 	private Player.MKEPIHCHMJF BEFIPCKLPBH; // 0x25FC
+1304160: 	protected ArrayMap<Player.DHOPOCELBFA> HEICDNPHNMC; // 0x2600
+1304185: 	private SuperEmoteCameraAnimationManager COPGMIIBEJI; // 0x2658
+1304200: 	public bool LocalPlayerWaitingAsyncSuperEmote; // 0x26B9
+1304227: 	public Player.CFCBIBMBDBI m_TeamParachuteCallBack; // 0x2730
+1304228: 	public Player.FJLGOBJDCBA m_OnPlayerPhysxStateSwtich; // 0x2738
+1304229: 	public Player.DHHEOHBGFAN m_OnLeaderWantChangeTransfom; // 0x2740
+1304243: 	private Player.ODGOJDLNIME JABHGPNJKBK; // 0x2790
+1304257: 	private Dictionary<int, Player.CNMAFBMHCEE> GGJMHLACAPI; // 0x27D0
+1304259: 	private UGCCustomPlayer <JIMAOJEFEOL>k__BackingField; // 0x27D8
+1304273: 	private Player.GKKGJHNIFKJ DCNICNAPNNJ; // 0x27E8
+1304275: 	private UGCPlayerBridge <FLIBCJAKHEP>k__BackingField; // 0x27F0
+1304278: 	private Player.UGCRigidbodyCollisionHandler EMBIGEDJEDA; // 0x27F8
+1304285: 	private Dictionary<uint, Player.BBHNGGPAEMD> LANANAAALEK; // 0x2830
+1304303: 	private Player.IHCIBIOELFA NHFNFFIDDEL; // 0x28A8
+1304324: 	public Player KMPMHGBNLHM { get; }
+1304329: 	public Player.OLONMBAMCBM KLGFIECCFIG { get; set; }
+1304336: 	public List<Player.HHGFFNFHCGI> HLBMBEKKFIN { get; }
+1304382: 	public AvatarEffect.EPlayerLastKillState EGKEPMGKDMF { get; set; }
+1304413: 	public FollowCamera FOPKHOOLGGD { get; set; }
+1304416: 	public NewPlayerAnimationSystemComponent KBIJGJGNGMD { get; }
+1304419: 	public PlayerAttributes OKBHMHKHEAM { get; }
+1304422: 	public Transform LNGNKJGNCPN { get; }
+1304423: 	public Transform FMEHLJBOBOI { get; }
+1304424: 	public Transform MIDFDBBCFAP { get; }
+1304425: 	public Transform GEFKJOLBMIC { get; }
+1304426: 	public Transform NACHLIKEGKJ { get; }
+1304427: 	public Transform OFMAAHKBENM { get; }
+1304428: 	public Transform KPECFICCIMO { get; }
+1304429: 	public Transform NCEAKPFOECO { get; }
+1304447: 	public Player.CEIIKFIIFHB BOGLMJBGHGD { get; }
+1304449: 	public Player.JILFIOFILDJ MCHNLOEIBKN { get; }
+1304497: 	public Transform CCJNPBAGMDC { get; }
+1304498: 	public Transform PENMGADLBDH { get; }
+1304499: 	public Transform PGGHMGELOAF { get; }
+1304500: 	public Transform NNDBEOFAINM { get; }
+1304501: 	public Transform JFODHDNIBMO { get; }
+1304502: 	public Transform OFGDOGNNJOM { get; }
+1304503: 	public Transform MHLMPDJNKCJ { get; }
+1304504: 	public Transform LBCJMMLBMFF { get; }
+1304505: 	public Transform AOCBNFDHCLK { get; }
+1304506: 	public Transform AOKAMBCBHMC { get; }
+1304541: 	public Player.COGAFBDFOMJ KCLIHCNFILK { get; set; }
+1304569: 	public PlayerAudioComponent IFDGEJJICMI { get; }
+1304574: 	public Player.PBCEEDHGGOF OFIEOOCENNB { get; set; }
+1304605: 	public Player DNBNNJBNHOJ { get; }
+1304610: 	private Dictionary<GameObject, Transform> LBBDKLKBJGP { get; }
+1304667: 	public AvatarTransformData NMAPOEOPDKK { get; }
+1304671: 	public Player JLIKFDIKGMM { get; }
+1304672: 	public Player OOFACFDCDLD { get; }
+1304676: 	public Player FKJFHHJBGOI { get; }
+1304690: 	private Dictionary<HMGPJFPFGNN, Player.MHFFDELDCJF> NMMIEBLJGIM { get; }
+1304737: 	public Player_FPPModel IINAFBGBJCM { get; }
+1304778: 	public Player JLAOOIIMBGE { get; set; }
+1304800: 	public Player.DLELIGPICPB DMLPMLACFFA { get; }
+1304980: 	public VehicleDriverCameraTarget EHPOPLNEICA { get; }
+1304994: 	public Transform FFBHIFIADPJ { get; }
+1304995: 	public Transform KEBOBGGMIHD { get; }
+1304996: 	public Transform ABNEIJLLACG { get; }
+1304997: 	public Transform GEMENLHJJIA { get; }
+1304998: 	public Transform BDKEINIFNFI { get; }
+1304999: 	public Transform HGNHAHKDJLP { get; }
+1305000: 	public Transform DHKPGNOFOGA { get; }
+1305001: 	public Transform NDEIBPKAAEK { get; }
+1305002: 	public Transform FBJODDNBLNN { get; }
+1305005: 	public Player.MKEPIHCHMJF AOBEDFOLFIO { get; set; }
+1305022: 	public Transform JLDFALMPODA { get; }
+1305028: 	public UGCCustomPlayer MMGABHEMIOC { get; set; }
+1305034: 	public virtual UGCCameraConfigRepItem PIJIHGIINCK { get; set; }
+1305035: 	public virtual UGCBasicCameraEntity JHIDFOJCDMN { get; set; }
+1305041: 	public Player.FDPFGOFGNMI BFPNNJAKENF { get; }
+1305042: 	public Player.FDPFGOFGNMI MBCBNOMEECL { get; }
+1305043: 	public Player.FDPFGOFGNMI AIFICPEKMNL { get; }
+1305044: 	public Player.FDPFGOFGNMI JACHBCGOFBM { get; }
+1305045: 	public Player.FDPFGOFGNMI DIAOKFGGIAF { get; }
+1305046: 	public Player.FDPFGOFGNMI CKHCLILKAPB { get; }
+1305047: 	public Player.FDPFGOFGNMI FAPAMEIPEKP { get; }
+1305048: 	public Player.FDPFGOFGNMI BBILABJMOBA { get; }
+1305049: 	public Player.FDPFGOFGNMI PABFKMEFNGH { get; }
+1305052: 	public UGCPlayerBridge CMAFKGDMDIM { get; set; }
+1305053: 	public UGCPlayerRepItem DPBCABNMGJJ { get; }
+1305054: 	public UGCPlayerBehaviorRepItem BIAPDJOPIKP { get; }
+1305065: 	// Methods
+1305091: 	public uint GetPlayerActCommonShowVisualEffectUIDByBuffDataID(uint LMNDIIGKCPM) { }
+1305160: 	public void ProcessPlayerGiveDeltaSpeedScaleAction(ulong OGHCEKNFEME, ODNNEPANGHC FPAKIKGFGFF, INLJBPFLJLE FAFEAIOJGOO) { }
+1305265: 	public void ProcessPlayerGiveIceWallMakerSpeedScaleAction(ulong OGHCEKNFEME, ODNNEPANGHC FPAKIKGFGFF) { }
+1305268: 	public void ProcessAddPlayerWeaponDamageScaleAction(ODNNEPANGHC FPAKIKGFGFF, INLJBPFLJLE FAFEAIOJGOO) { }
+1305274: 	public void ProcessAddPlayerDmgIncreaseRatioAction(ODNNEPANGHC FPAKIKGFGFF, INLJBPFLJLE FAFEAIOJGOO) { }
+1305277: 	public void ProcessAddPlayerBeDmgIncreaseRatioAction(ODNNEPANGHC FPAKIKGFGFF, INLJBPFLJLE FAFEAIOJGOO) { }
+1305280: 	public void ProcessPlayerModifyBeHealRatioAction(ODNNEPANGHC FPAKIKGFGFF, INLJBPFLJLE FAFEAIOJGOO) { }
+1305382: 	public void ProcessBuffEcaRangedPlayerVfx(ODNNEPANGHC FPAKIKGFGFF, INLJBPFLJLE DPCLBBLJBKN) { }
+1305385: 	public void ProcessBuffEcaRangedPlayerCanXRayMe(ODNNEPANGHC FPAKIKGFGFF, INLJBPFLJLE DPCLBBLJBKN) { }
+1305562: 	private Player.IPHJJEBANLI BIOGJMNMBNJ(LLKBKJNHFAO GFAPOPBAAMJ) { }
+1305565: 	public bool TryPlayPredictedEnemyHitGunTrace(LLKBKJNHFAO GFAPOPBAAMJ, Player CCPIDIPIAJB, Vector3 HNPNAPLEFIP, Vector3 ABHHHKIJLIM) { }
+1305598: 	private void NDJFFEFAKGE(EBEHNAGDPCA HKMMKMOFEBN, Player.FCKMILOGOFF BHALEMFNGJN) { }
+1305619: 	private void NDDLDGIPPBK(LCHMBAEGBAB JJENEIGENNF, Player.GJGFNGFMMAP BHALEMFNGJN) { }
+1305708: 	[IteratorStateMachine(typeof(Player.OKLNGMMMLDO))]
+1305731: 	public void GBFootballTryHitFlyPlayer(Player EBJFCDMDKEM) { }
+1305763: 	public Player get_TargetCanBeKickPlayer() { }
+1305781: 	public void KickBall(Player EBJFCDMDKEM, Vector3 GDODGDMMEME, float BBPCBKGLLGJ, bool PKHIGABHPNF) { }
+1305786: 	[IteratorStateMachine(typeof(Player.PJELAODJOJC))]
+1305852: 	public Player.OLONMBAMCBM get_CurSPVisualInfo() { }
+1305855: 	public void set_CurSPVisualInfo(Player.OLONMBAMCBM JMBIHKHIHFF) { }
+1305864: 	public void SetSPVisualType(Player.OLONMBAMCBM MKOLKMHOIFN) { }
+1305917: 	public List<Player.HHGFFNFHCGI> get_OwnedDebuffInfos() { }
+1305996: 	public Transform GetRuntimeMainCameraTransform() { }
+1306017: 	public HMGPJFPFGNN get_PlayerID() { }
+1306029: 	public ulong get_TrackingPlayerServiceGroup() { }
+1306045: 	public HMGPJFPFGNN get_KillerPlayerID() { }
+1306248: 	public AvatarEffect.EPlayerLastKillState get_LastKillEffectState() { }
+1306252: 	public void set_LastKillEffectState(AvatarEffect.EPlayerLastKillState JMBIHKHIHFF) { }
+1306346: 	public void RequireFollowCameraRotationUpdateTracing() { }
+1306349: 	public bool IsTracingFollowCameraRotationUpdate() { }
+1306352: 	public bool IsFollowCameraRotationUpdateTracingFinished() { }
+1306355: 	public void UpdateFollowCameraRotationUpdateTracing(bool NGHJECKCJIF, bool KCOHNKDOMCG) { }
+1306369: 	private Player.DCOMLFDLHPO FFCLJHJOBHJ() { }
+1306439: 	public GBLBPEIBBFE GetSightCameraRot() { }
+1306472: 	public FollowCamera get_MyFollowCamera() { }
+1306475: 	public void set_MyFollowCamera(FollowCamera JMBIHKHIHFF) { }
+1306481: 	public virtual Transform RootTF() { }
+1306493: 	public NewPlayerAnimationSystemComponent get_NewAnimComponent() { }
+1306505: 	public PlayerAttributes get_Attributes() { }
+1306524: 	public Transform get_WeaponMountTF() { }
+1306527: 	public Transform get_WeaponSecondaryMountTF() { }
+1306530: 	public Transform get_LeftDummyWeaponMountTF() { }
+1306533: 	public Transform get_RightHandTF() { }
+1306536: 	public Transform get_LeftHandTF() { }
+1306539: 	public Transform get_LeftForeArmTF() { }
+1306542: 	public Transform get_RightForeArmTF() { }
+1306545: 	public Transform get_LeftWeaponTF() { }
+1306559: 	public bool get_IsPetHiddenByLocalPlayer() { }
+1306562: 	public void set_IsPetHiddenByLocalPlayer(bool JMBIHKHIHFF) { }
+1306654: 	public Player.CEIIKFIIFHB get_CancelHudTarget() { }
+1306657: 	public void ReleaseCancelTargetExcept(Player.CEIIKFIIFHB AKABBNMIHHD) { }
+1306660: 	public Player.CEIIKFIIFHB GetCancelTarget() { }
+1306683: 	public void SetCancelTargetPressed(bool LJMBOHFBEAK, Player.CEIIKFIIFHB CCPIDIPIAJB) { }
+1306689: 	public Player.JILFIOFILDJ get_CurTriggerEntityInfoDetailed() { }
+1306892: 	public bool get_PlayerInBuildingArea() { }
+1306895: 	public void set_PlayerInBuildingArea(bool JMBIHKHIHFF) { }
+1306898: 	public bool get_PlayerInMusicElement() { }
+1306901: 	public void set_PlayerInMusicElement(bool JMBIHKHIHFF) { }
+1306964: 	public Transform get_SpineBoneTransform() { }
+1306967: 	public Transform get_RootTransform() { }
+1306970: 	public Transform get_BipTransform() { }
+1306973: 	public Transform get_BoneRootTransform() { }
+1306976: 	public Transform get_ShoulderBoneTransform() { }
+1306979: 	public Transform get_RightLegBoneTransform() { }
+1306982: 	public Transform get_HipsBoneTransform() { }
+1306985: 	public Transform get_BipBoneTransform() { }
+1306988: 	public Transform get_HeadBoneTransform() { }
+1306991: 	public Transform get_BoneLeftWeapon() { }
+1307091: 	public bool IsOnlyFlagHidePlayer(uint GCDNEOOIDCF) { }
+1307151: 	public static Player.COGAFBDFOMJ GetReasonFromRescueMethod(MNLACJJKGDP BNJHGGIFGFF) { }
+1307154: 	public Player.COGAFBDFOMJ get_PlayerRescureReason() { }
+1307157: 	public void set_PlayerRescureReason(Player.COGAFBDFOMJ JMBIHKHIHFF) { }
+1307166: 	public virtual BaseProfileInfo PlayerBaseProfile() { }
+1307253: 	public static Player CreatePlayer<T>(Transform DNJDEBJMCGP, ulong DAIHBNJBKAA, ulong PEHKEMDHFLE, HMGPJFPFGNN FOJGBPIKPAM, bool PGEGJPOPKGE = False, object MHOINGDMEHF, bool IAAALLMOHII = False) { }
+1307257: 	|-Player.CreatePlayer<object>
+1307296: 	[IteratorStateMachine(typeof(Player.LDOGKIFJDLD))]
+1307359: 	private List<Player.JILFIOFILDJ> GGPHNLKLBDK(bool EFEHGEHDELE) { }
+1307410: 	public void PlayerExitElectricZone() { }
+1307416: 	public bool get_PlayerInElectricZone() { }
+1307419: 	public void RefrehPlayerInElectricZone(bool ANJIIHHGFFK) { }
+1307434: 	private void GINHLFJMJLH(Transform KJLGILHEHIB, Transform CCPIDIPIAJB, bool ALGJICOIMLH) { }
+1307497: 	public PlayerAudioComponent get_PlayerAudio() { }
+1307515: 	protected Transform BGHMOOBGDFH() { }
+1307522: 	public Player.PBCEEDHGGOF get_CachedNeedShowClothes() { }
+1307526: 	public void set_CachedNeedShowClothes(Player.PBCEEDHGGOF JMBIHKHIHFF) { }
+1307532: 	public void SwitchReadyState(Player.PPEBAKCDIGC HKFDKOHDDEG) { }
+1307535: 	public bool IsStateReady(Player.PPEBAKCDIGC HKFDKOHDDEG) { }
+1307556: 	public void ShowShieldAttackedEffect(Player FPEMDFLILAF) { }
+1307569: 	public static bool IsLocalPlayer(ulong DAIHBNJBKAA, HMGPJFPFGNN FOJGBPIKPAM, bool OKGBCIAEBMK = True) { }
+1307573: 	public bool IsLocalPlayer() { }
+1307588: 	public bool IsInLocalPlayerServiceGroup() { }
+1307680: 	public Player.FMMPPDGAMIJ GetPhysXState() { }
+1307740: 	public virtual void OnPlayerBeTouch() { }
+1307775: 	private bool AJHIINONEAD(List<Player.JILFIOFILDJ> DJGJNJLHBGD, ref EntityInfo NIEAAMKJFDA) { }
+1307963: 	public Player.JILFIOFILDJ GetTriggerEntityInfoDetailed(EntityInfo NIEAAMKJFDA) { }
+1308074: 	protected bool DBLMNPGCHOF(Transform BJPBPGKHIDC, bool LLGBOKOLAAL = False, float HOIJMHKMKND = 0, float DOLIEOGCGPE = 0, bool HMJLJIAKCPB = False) { }
+1308077: 	protected void OJINJNDIFAC(Transform BJPBPGKHIDC, float HOIJMHKMKND = 0, float DOLIEOGCGPE = 0, bool OJOPCGPCKOA = False) { }
+1308095: 	public void UpdateKnockdownIsInCamera() { }
+1308189: 	private static bool DJBOMKAOMLD(Player.EFCIAAAGKIN CPCDBPHDLAC, Player.EFCIAAAGKIN ALKCMAGBHAL) { }
+1308221: 	private void EDBCEKNDHHC(Player.LJHFPAPOOIN HPDEEAFNDKH) { }
+1308223: 	[IteratorStateMachine(typeof(Player.PICOGFEOKHP))]
+1308225: 	private IEnumerator HFCEEGBELPD(Player.LJHFPAPOOIN HPDEEAFNDKH, BaseGame NEKJJCNKBKC, EventDispatcher JCFIPKBPJKP) { }
+1308228: 	private static Player.LJHFPAPOOIN OILGKFOFFBO(Player.LJHFPAPOOIN ABOIEBPGOPA) { }
+1308231: 	private static void EGGGGMEMBIG(Player.LJHFPAPOOIN HPDEEAFNDKH) { }
+1308234: 	private void JHAFLEEMKJK(Player LNNELHKPJFC, HMGPJFPFGNN JMFBIBMAPGC) { }
+1308294: 	public void ShowADSPortalEffect(bool EFOAPKBHKGO, Player.JJKJNDEMEAD EPAFLCAHJMH) { }
+1308303: 	private GameObject MEBGJAPJJFF(Player.JJKJNDEMEAD EPAFLCAHJMH) { }
+1308342: 	public void ResetPlayerRescureReason() { }
+1308439: 	public bool IsOutOfControlIgnoringFollow() { }
+1308562: 	[IteratorStateMachine(typeof(Player.FHAIDKICDNO))]
+1308569: 	[IteratorStateMachine(typeof(Player.MOPGKJJDJCN))]
+1308591: 	[IteratorStateMachine(typeof(Player.HPEDGICBMPK))]
+1308599: 	protected void BKBHOFHDMOJ(Player.FMMPPDGAMIJ ODAMNLLNGLC) { }
+1308607: 	[IteratorStateMachine(typeof(Player.NOJGJGHCFDA))]
+1308822: 	public PlayerAdminAbuseShapeComponent GetOrAddAdminAbuseShapeComponent() { }
+1308846: 	public float GetAdminAbuseShapeCameraBackScale() { }
+1308849: 	public float GetAdminAbuseShapeCameraArmRightOffset() { }
+1308873: 	public virtual Transform GetHeadTF() { }
+1308876: 	public virtual Transform GetHipTF() { }
+1308882: 	public virtual Transform GetLeftAnkleTF() { }
+1308885: 	public virtual Transform GetRightAnkleTF() { }
+1308888: 	public virtual Transform GetLeftToeTF() { }
+1308891: 	public virtual Transform GetRightToeTF() { }
+1308992: 	[IteratorStateMachine(typeof(Player.EAFIKIMDFLF))]
+1308999: 	[IteratorStateMachine(typeof(Player.DPENINABDEJ))]
+1309006: 	[IteratorStateMachine(typeof(Player.HKDHPOOBMDB))]
+1309013: 	[IteratorStateMachine(typeof(Player.CAMFKFGBPHI))]
+1309020: 	[IteratorStateMachine(typeof(Player.PFMGGNDLIIA))]
+1309117: 	public void SetQTEWeaponToTransform(LLKBKJNHFAO HPAKKCNDGNG, string IABOLBGKOJD) { }
+1309234: 	public void SceneEditUpdateTransform() { }
+1309237: 	public void SceneEditDisablePlayer() { }
+1309240: 	public void SceneEditEnablePlayer() { }
+1309443: 	public Vector3 GetCameraTrackableEntityPosition() { }
+1309446: 	public Quaternion GetCameraTrackableEntityAimRotation() { }
+1309449: 	public virtual Vector3 GetCameraTrackableEntityTopPosition() { }
+1309452: 	public Transform GetCameraTrackableEntityTransfrom() { }
+1309455: 	public bool IsCameraTrackableEntityAlive() { }
+1309483: 	public virtual bool IsLocalPlayerOutOfControlNeedUpdataAimRotaion() { }
+1309582: 	public void PlayTransformSound(ResourceID HJLKOPNDBLO) { }
+1309673: 	private void CIGKJHFGOFP(Player MEKEKFPNCEF, EmoteData NICMOIBDBEO, bool GCAHCMEAIGB) { }
+1309679: 	public void FollowEmote(HMGPJFPFGNN GIEHEJHPHIE, bool FBBEMIAJANH = False, bool GCAHCMEAIGB = False) { }
+1309712: 	public CheckBoxCrossHairTrigger get_TeleportDoorPlayerOverlapChecker() { }
+1309721: 	public void SetTeleportDoorPlayerOverlapCheckerActive(bool LECGLOKJGPI) { }
+1309768: 	[IteratorStateMachine(typeof(Player.GKPCDJOCECE))]
+1309781: 	[IteratorStateMachine(typeof(Player.LAICGCHGAPP))]
+1309788: 	[IteratorStateMachine(typeof(Player.CMAHBGENPFB))]
+1309811: 	public Player get_TrackingPlayer() { }
+1309822: 	public int get_PlayerPendingReviveEndTimeMs() { }
+1309971: 	public GameObject PlayEffect(ResourceID FDFPKMCDEIL, Transform CGBFKGHCDGL) { }
+1309974: 	public void PlayEffectAsync(ResourceID FDFPKMCDEIL, Transform CGBFKGHCDGL, float GMMIPLCDLJE = 3) { }
+1310001: 	public virtual bool UpdateWaitToDestroyPlayer(float JGPEBEGNBGC, float JFNNEFJACOK) { }
+1310037: 	protected void JDFBPOOFICC(Player.OKGEDBJPAKE PACALFLMOPP) { }
+1310040: 	protected bool OHMKKFPMAFM(Player.OKGEDBJPAKE PACALFLMOPP) { }
+1310043: 	protected float LNHJPOOGDHJ(Player.OKGEDBJPAKE PACALFLMOPP) { }
+1310046: 	protected float PEFBIAIIDMO(Player.OKGEDBJPAKE PACALFLMOPP) { }
+1310154: 	public void SetAllPlayerThermalView(bool NKJBGGDEANL) { }
+1310157: 	private void MGEBFFOPOHG(Dictionary<HMGPJFPFGNN, Player> ENMPKNBCMAA, bool NKJBGGDEANL) { }
+1310184: 	public virtual bool IsIgnorePlayerAudioComponent() { }
+1310229: 	private Dictionary<GameObject, Transform> GCHOALBMFBF() { }
+1310235: 	public void SyncVehicleHornAccordingToDistance(bool KKJBAFFKOCF, Transform ABJEPPNPNDP, Transform JPLPCKEMLMA, ref GameObject FKPCCLAGMEO, ResourceID HCKFFONPIKD) { }
+1310298: 	public override bool CanAssitByWeapon(Player GBPMNNACEMP, LLKBKJNHFAO GFAPOPBAAMJ) { }
+1310301: 	public virtual void OnPlayerTriggerCheckPoint() { }
+1310390: 	private void EBENHLOOGHF(ResourceID BPKHAGEHPGH, Transform DMNLKHIKMBH, ref GameObject OJKJFJCGJPP) { }
+1310408: 	public void EnterWalking(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG) { }
+1310423: 	public void InfectionOnPlayerBeAttacked() { }
+1310438: 	public virtual bool IsCameraUseTargetBackOffset() { }
+1310441: 	public virtual void OnEnterFlightChangeCamera() { }
+1310444: 	public virtual void OnExitFlightChangeCamera() { }
+1310492: 	public void UpdatePlayerSpotLight() { }
+1310513: 	public void SyncPlayerAvatar(AvatarManager.GPLKFKCPKLO BJLEBIHMEJD, bool FGODNMGHLAO) { }
+1310593: 	private uint LMOPGLJOIPM(ResourceID BPKHAGEHPGH, Transform DMNLKHIKMBH) { }
+1310662: 	public void SetVisualEffectUniqueID(Player.ADAHCNCLGOP MEJOOBMDCGJ, uint KBIIDBAKGBJ) { }
+1310665: 	public uint GetVisualEffectUniqueID(Player.ADAHCNCLGOP MEJOOBMDCGJ) { }
+1310668: 	public void CancelOrDetachEntityVisualEffect(Player.ADAHCNCLGOP LJODGNIEKLL) { }
+1310704: 	public CLFDDBIAOKA GetPlayerForceMoveManager() { }
+1310725: 	public virtual void DoCacheAfterPlayerJoin() { }
+1310728: 	public void OnWL26_GPDoCacheAfterPlayerJoin() { }
+1310734: 	public void OnActivityBuildDoCacheAfterPlayerJoin() { }
+1310809: 	public List<MHHNLEJBAJL> GetPlayerPendingSelectAttributes() { }
+1310812: 	public Dictionary<byte, uint> GetPlayerSelectedAttributes() { }
+1311022: 	public void TeleportBotAroundPlayerAtTutorialBR() { }
+1311028: 	public bool get_IsLockCameraRotationUpdate() { }
+1311032: 	public bool get_IsActSkillForwardFollowAimRot() { }
+1311036: 	public void set_IsActSkillForwardFollowAimRot(bool JMBIHKHIHFF) { }
+1311040: 	public bool get_IsActSkillFowardFollowMoveDirection() { }
+1311044: 	public void set_IsActSkillFowardFollowMoveDirection(bool JMBIHKHIHFF) { }
+1311084: 	public void ResetActSkillPlayerLockState() { }
+1311087: 	public void ClearSkillVfxEffect(Player.IHOAKJLCCHF EPAFLCAHJMH) { }
+1311143: 	public bool IsTransformSkillTakingEffect() { }
+1311185: 	public ResourceID MonkeyKingTransformResID() { }
+1311188: 	public void BloodPoolTransformAnimExit() { }
+1311191: 	public Transform GetSkillTransformerParent(Player.CKNKKGAGBII NFGODEOKJDM) { }
+1311194: 	public void PutOnTransformer(Player.CKNKKGAGBII MECJNEJBGND) { }
+1311197: 	public Vector3 GetSkillTransformerCenter() { }
+1311200: 	public void TakeOffTransformer() { }
+1311203: 	public bool IsInInvincibleTransform() { }
+1311206: 	public bool IsInSkillTransform() { }
+1311209: 	public bool IsInGBFootBallTransform() { }
+1311212: 	public void ChangeSkillTransformVisibiliy() { }
+1311230: 	public void SetVisibiliyByTransformer(bool POOILEMNPDH) { }
+1311242: 	public void PlayActiveSkillCameraAnim(ResourceID DHOAGPPIFPJ, float DKONFKCJICJ) { }
+1311245: 	public void ChangeCameraTypeFromActiveSkillToFollow() { }
+1311248: 	public Transform GetActiveSkillCameraReferenceTransform() { }
+1311254: 	public int SetAdditiveEffect(Material OJFIGLEONID, Camera AIBFFBBDMFG, JDKPNDFPAPC IFDAMALPENG = 5, float OBGKCOPBFAK = -1, Action<int> BILBMMECGCE, CameraEvent CIGCLFODFNA = 17, Action<int> IOMOHCKGHBA, bool EFGNICKABOP = False) { }
+1311446: 	private void BJAAGCDGJNJ(Player.PPLLMJIMLLE NKJOEAFFPEM) { }
+1311536: 	private void MDCALMKMHLI(ResourceID BPKHAGEHPGH, Transform HJILECBGOBH) { }
+1311542: 	public void ClearSlidePlayerEffect() { }
+1311560: 	public void OnPlayerSlideVisibleChanged(bool PKDCMPPAHPC) { }
+1311646: 	private Player JLIIILAPFNF() { }
+1311683: 	public void RemoveCurrentPlayerMarkEntityShow() { }
+1311689: 	public string GetPlayerNickName(ref bool FDACNEFCKPA) { }
+1311707: 	public bool IsSceneEditFreeCameraHiddenPlayer() { }
+1311857: 	public void SetStopByPlayer(bool KCBAANKPPNN) { }
+1311873: 	public EAvatarModelIngameType get_AvatarTransformSourceModelType() { }
+1311881: 	public EAvatarModelIngameType get_AvatarTransformTargetModelType() { }
+1311888: 	public void MarkTransformTransition(EAvatarModelIngameType ABOIEBPGOPA, EAvatarModelIngameType CCPIDIPIAJB) { }
+1311894: 	public AvatarTransformData get_AvaterTransformingData() { }
+1311897: 	public bool get_AvatarTransformerRowIsFemale() { }
+1311900: 	public SkinnedMeshRenderer[] GetAvatarTransformRenderers() { }
+1311903: 	public void MakeTransformEffectVisible(bool GCDNEOOIDCF) { }
+1311907: 	public uint get_TransformerID() { }
+1311914: 	public bool IsPlayingTransformAnim() { }
+1311917: 	public void MarkTransformAnimPlaying(ResourceID EGAHPBKFIEN) { }
+1311920: 	public void PlayTransformer(uint EHPFPGALJPM, Action<bool> PKDILIFGKIM, EAvatarModelIngameType EDPCPMOEDOO = 0) { }
+1311935: 	private void ACEDEHNOKFK(TransformData JPDPCHLPLKM, bool FBAPNBIODFJ) { }
+1311938: 	public void TryCacheTransformCollection() { }
+1311941: 	public void TryCacheTransformCollection3P() { }
+1311944: 	public virtual bool CanAvatarTransform() { }
+1311947: 	public void TrySwitchToAvatarTransformer(uint DACLCHIKPMD, uint OFHPBINJCKI) { }
+1311953: 	private void HPIPDPCAIJL(AvatarTransformData BAEEFHFKOJL, ResourceID OCFCMKPKFDJ, GameObject BIDKJNLKBJB) { }
+1311956: 	public void QuitAvatarTransformer(bool LHGPOBFDHDN = False) { }
+1311962: 	private void LAGLBBGIGBM(AvatarTransformData BAEEFHFKOJL, GameObject BIDKJNLKBJB) { }
+1311971: 	public bool canShowAvatarTransform(AvatarTransformData BHALEMFNGJN) { }
+1311977: 	public virtual void OnTransformerChanged(Transform GKLCKGBNGHN) { }
+1311998: 	private PlayerBigHeadPreHangUpdater HOGNJMLDHNF() { }
+1312001: 	public void RegisterLocalPlayerBTFishTailCallback(Action<int> PKDILIFGKIM) { }
+1312007: 	public void RegisterLocalPlayerJSGPVengefulSoulTailCallback(Action<int> PKDILIFGKIM) { }
+1312033: 	[IteratorStateMachine(typeof(Player.KICEBODPFKL))]
+1312076: 	[IteratorStateMachine(typeof(Player.KBGDGEKJKPA))]
+1312087: 	public void OnLocalPlayerFinishedBubbleAccelerate() { }
+1312112: 	public override ITransformNode GetTransformNode(string AJMECPJJKMB) { }
+1312119: 	public void GetTransformNode(Dictionary<string, Action<Player.ADMNGLOGIDL>> EFJAFCHJHCE) { }
+1312123: 	public void GetTransformNode(List<string> CCBFLALBFCO, Dictionary<string, Player.ADMNGLOGIDL> FMIGLIIMPCH) { }
+1312149: 	public Dictionary<uint, Player.JFGHMAMCHDI> TryGetActiveBuffs() { }
+1312170: 	public Player get_CarriedByPlayer() { }
+1312173: 	public Player get_CarryingPlayer() { }
+1312185: 	public Player get_CarryBattlePartner() { }
+1312194: 	public void StartCarrying(Player EHJGNKKDPFE) { }
+1312272: 	private Player.GHGGJEBFBGP LIADCLAFHKA(Player EHJGNKKDPFE) { }
+1312281: 	public bool CanCarryPlayer(Player CCPIDIPIAJB) { }
+1312290: 	public void SendCarryPlayerReq(uint NMGEHCDFLDE) { }
+1312299: 	public void OnCarryPlayerRes(KKOPHPLNPJF EAGECFPGCCI) { }
+1312305: 	private static void MBHNCIMIMON(Player GNIEMPKEKNM, Player EHJGNKKDPFE) { }
+1312311: 	private static void MICMHLEDKPB(Player GNIEMPKEKNM, Player EHJGNKKDPFE) { }
+1312398: 	public void UpdateClimbCamera(float JGPEBEGNBGC, float JFNNEFJACOK) { }
+1312434: 	private Dictionary<HMGPJFPFGNN, Player.MHFFDELDCJF> FMDLCKPPFNB() { }
+1312437: 	public Dictionary<HMGPJFPFGNN, Player.MHFFDELDCJF> GetCurCommonMarkInfos() { }
+1312446: 	public bool ClientMarkPlayer(HMGPJFPFGNN MNPCOFBHGPE, bool MIMBGMCCJLN, byte GFAOCOBNOCB) { }
+1312449: 	private void KCIMLADKGHJ(Dictionary<HMGPJFPFGNN, Player.NGCJJAIKDPN> FNIFICBDEIA) { }
+1312503: 	public bool CheckDamageConditionToMovingPlayer(DGJHNGMHEAG BHALEMFNGJN) { }
+1312539: 	public void SwitchDashEffectType(Player.LAHFFAEJGKP FBDDMDHFEAK) { }
+1312641: 	public void ShowPlayerEighthInfiniteItemEffect(HCCGMPEBCEE EPAFLCAHJMH) { }
+1312644: 	public void DestroyPlayerEighthInfiniteItemEffect() { }
+1312663: 	public bool get_IsPlayingEmoteWithCameraAnim() { }
+1312756: 	private float LOHDLKJHMID(Player GFMDIOJPJHH, uint DEKJCDHOMCE) { }
+1312765: 	public void PlayEmoteCameraAnimation(ResourceID BLGFFDBDDEN) { }
+1312768: 	public void StopEmoteCameraAnimation() { }
+1312771: 	public Transform GetEmoteCameraReferenceTransform() { }
+1312774: 	public Animator GetEmoteCameraAnimator() { }
+1312822: 	public bool IsValidToExecuteTarget(Player CCPIDIPIAJB, float LGKMLKOJPKJ = 1) { }
+1312837: 	public float GetExecutionCameraFinishLerpTime() { }
+1312879: 	public Player GetExecutor() { }
+1312912: 	public void ChangeExecutionCameToFollow(bool FPOFNNGNDAO = False) { }
+1312915: 	public static void ChangeCameTypeFromExecutionSkillToFollow(Player CCPIDIPIAJB, bool FPOFNNGNDAO = False) { }
+1312924: 	private void PPMHBKFCJAO(LJFBECKELBP JLJAOFOHGJB, ref Transform FPBLPOKPEFD, Transform LEHNEMMIFLA, bool BAFLCJGOBCA, bool BCMHGKBMKJI) { }
+1312930: 	public Transform GetCameraReferenceTransform() { }
+1313113: 	public static uint get_DefaultFollowMoveEmoteID() { }
+1313116: 	public static bool IsPaidFollowMoveEmote(uint HBPOJMNDCDH) { }
+1313134: 	public HMGPJFPFGNN get_FollowEmoteTeamID() { }
+1313137: 	public HMGPJFPFGNN get_FollowEmoteLeaderID() { }
+1313143: 	public static bool IsFollowMoveEmoteSkinBypassScene() { }
+1313149: 	public EBLOHCPPINK get_FollowMode() { }
+1313161: 	public bool get_IsFollowing() { }
+1313164: 	public bool get_IsFollowEmoteActiveLeader() { }
+1313167: 	public bool get_ShouldShowFollowEmoteDriverEntryAfterBreak() { }
+1313170: 	public bool get_ShouldSuppressFollowEmoteFirstFollowBubble() { }
+1313173: 	public bool CanBeFollowEmoteTarget() { }
+1313194: 	private bool KPNHABMIAPH(Player CCPIDIPIAJB) { }
+1313197: 	public bool TryRequestJoinFollowMoveEmote(HMGPJFPFGNN CFIBGDPNLHI) { }
+1313203: 	public bool IsFollowMoveBecomeLeaderBlockedState() { }
+1313212: 	public bool IsInFollowEmoteState() { }
+1313215: 	public bool IsFollowEmotePassenger() { }
+1313221: 	public bool HasPredictedExitFollowLocally() { }
+1313224: 	public bool ShouldPreservePredictedFollowExitPose() { }
+1313233: 	public bool CanShowFollowMoveEmoteJoinHudAction() { }
+1313236: 	public bool CanShowFollowMoveEmoteJoinHudActionForTarget(uint ALHLOGHNGIC) { }
+1313242: 	public bool IsFollowEmoteLeaderPlayingPaidMoveEmote() { }
+1313245: 	public bool IsFollowEmoteButtonBlocked(bool EEPFKAAMOCF = False) { }
+1313248: 	public bool CanRequestFollowEmoteDriver(bool EEPFKAAMOCF = True) { }
+1313251: 	public bool TryRequestFollowEmoteDriver() { }
+1313254: 	public bool TryRequestFollowEmoteDriverByFollowMoveButton() { }
+1313257: 	public bool TryRequestFollowEmoteDriverByEmotionItem(uint HBPOJMNDCDH) { }
+1313264: 	public void SetFollowTarget(HMGPJFPFGNN CCPIDIPIAJB) { }
+1313268: 	public void SetFollowTarget(HMGPJFPFGNN CCPIDIPIAJB, HMGPJFPFGNN MEKEKFPNCEF) { }
+1313271: 	public void SetFollowEmoteActiveLeaderFlag(bool JCJICEOADFH) { }
+1313274: 	public void SetFollowMode(EBLOHCPPINK MCKPAINKNPJ, bool KFICMEEBAKJ = False) { }
+1313277: 	public void RequestCancelFollow(bool PBPMODFFPHD = False) { }
+1313289: 	public void TryReportLeaderFollowEmoteActionInterrupt(CIHPKKHNGCH JNHAGFAKJPF = 15) { }
+1313292: 	public void CancelFollowEmoteByOperationInput(bool LAJLMBHAOAK = True) { }
+1313295: 	public void PredictExitFollowLocally() { }
+1313298: 	public bool TryPredictExitFollowToPose(JKLBHBEFFAI AECDEACBOPA) { }
+1313301: 	public bool get_IsFollowJumpPoseLocked() { }
+1313304: 	public bool TryConsumeFollowPoseInput(JKLBHBEFFAI AECDEACBOPA) { }
+1313307: 	public void RequestFollowJump() { }
+1313313: 	public void InterruptFollowMoveEmoteOnTeleport() { }
+1313316: 	public void CancelFollow(bool PBPMODFFPHD = False) { }
+1313331: 	public void TryCancelFollowEmoteForOperationInput() { }
+1313334: 	public void InterruptFollowEmoteOnIceWallRelease() { }
+1313337: 	public void LeaveFollowAndStopEmoteOnStealthEnter() { }
+1313340: 	public void InterruptFollowEmoteOnLeaderFire(LLKBKJNHFAO KLICAHOKIPO) { }
+1313346: 	public bool TryLeaveFollowMoveEmoteForSightToggle(LGDPEFPFOBK GEJJCKLJBDB, JDGEPLPBDMC GFGIDOPGHDG) { }
+1313349: 	public bool TryLeaveFollowMoveEmoteForFire(JDGEPLPBDMC GFGIDOPGHDG) { }
+1313352: 	public bool RequestDisbandFollowTeamAsLeader() { }
+1313355: 	public bool RequestStopFollowLeaderEmoteKeepQueue() { }
+1313358: 	public void ApplyServerFollowMoveEmoteStop() { }
+1313361: 	public void RequestPlayFollowDriverEmote(uint HBPOJMNDCDH = 0, bool LKFOJNAHPFI = False) { }
+1313409: 	public bool CanRequestJoinOtherFollowEmote(HMGPJFPFGNN CFIBGDPNLHI, bool CAEGAAADOBD = False) { }
+1313412: 	public void RequestJoinOtherFollowEmote(uint DCHNCGFFOFM) { }
+1313418: 	public void EnsureCabinVisibleForFollowEmote() { }
+1313421: 	private Player MMKKIHFBKGA() { }
+1313424: 	private bool LCBKIIAJPDA(uint GCNEOBLDBEE, Player ABOIEBPGOPA, out float JLOEJDIKKGO) { }
+1313466: 	public void PlayFollowMoveEmote(uint KEKDMJBGJNA = 0, int HHCIIONKMIC = -1, bool AHPCFBBMODN = True, Player KHJBOLAOENH) { }
+1313472: 	public void PlayFollowEmoteSound() { }
+1313475: 	public void UpdateFollowEmoteSound() { }
+1313478: 	public void StopFollowEmoteSound() { }
+1313481: 	public void ChangeFollowEmoteCamera(bool FEAKNICFIJP) { }
+1313490: 	public bool CheckFollowEmoteInterrupt() { }
+1313493: 	public void InterruptFollowEmoteOnMovePlatformTouch() { }
+1313503: 	public void InterruptFollowEmoteOnSpecialLocomotionEntry() { }
+1313507: 	public void InterruptFollowEmoteOnSpecialLocomotionEntry(CIHPKKHNGCH JNHAGFAKJPF) { }
+1313531: 	private void FAAKDFBADPE(Player MEKEKFPNCEF) { }
+1313542: 	[IteratorStateMachine(typeof(Player.BLPGAJKJJCH))]
+1313550: 	private void NBNHPMLGGCL(uint KNLCPOHBCGB, Player KHJBOLAOENH) { }
+1313655: 	public void ResetPlayerWardrobeForFootball() { }
+1313658: 	public void UpdatePlayerWardrobe(uint HPNDPNOFMPL) { }
+1313694: 	private Transform KOOHBCFFNND(Transform DMNLKHIKMBH) { }
+1313724: 	public Player_FPPModel get_PlayerFPPModel() { }
+1313736: 	public void AddPlayerFPPModel() { }
+1313772: 	public void UpdateFPPPlayerOffset() { }
+1313796: 	public bool IsWantedPlayer(HMGPJFPFGNN LFAPFFBCNIB) { }
+1313866: 	public Quaternion UpdateFollowEmoteCameraRotationWithInput(Quaternion KIGHAHKLIFD) { }
+1313884: 	public void UpdateClimbCameraHighFrame(float JGPEBEGNBGC, float JFNNEFJACOK) { }
+1313965: 	private bool MPKGLGKPPJD(Player.ADEKJJOBDJK BEPGICKNDCO, ref Player.DLKANKDOOGB GAFEEAKIPGG) { }
+1313968: 	private bool MPDDNEFHDHG(ref Player.DLKANKDOOGB GAFEEAKIPGG) { }
+1313983: 	private bool OPPNLLFGCPN(ref Player.DLKANKDOOGB GAFEEAKIPGG) { }
+1313986: 	private bool KIHMKICKLCN(Vector3 IPEIHOPGCMG, Vector3 EJNOAAFPGDF, ref Player.DLKANKDOOGB JBIOPKNHHFI, bool MHBKKDGHAMJ, ref Player.DLKANKDOOGB DBLMBJLHKFP) { }
+1314007: 	private Player.DLKANKDOOGB IMHEDBCCLMH(Vector3 DDJNJHKNOED) { }
+1314010: 	private Player.DLKANKDOOGB HHJHFPEOCEO(Vector3 DDJNJHKNOED) { }
+1314025: 	private static bool FEMCKLFHIBH(Player.ADEKJJOBDJK BEPGICKNDCO) { }
+1314078: 	public Player GetItemMarkParachuteLandingPlayer() { }
+1314132: 	private bool BOGDPDEFADD(uint INOLKHCMLNA, Vector3 JJOEDJDGBGH, float BKGJFNMBHMO, out Player.MPHEGMEDPAI NNKKOEJFKCJ) { }
+1314135: 	private void FCCCLONINHI(Player.MPHEGMEDPAI NNKKOEJFKCJ, ref BaseLevelObject CCPIDIPIAJB, ref Vector3 DDJNJHKNOED, out bool AEAKLOFDCAF) { }
+1314138: 	private void OKIDNJNBBGI(Player.MPHEGMEDPAI NNKKOEJFKCJ, ref PBJNFPCLIJA CCPIDIPIAJB, ref Vector3 DDJNJHKNOED, out bool AEAKLOFDCAF) { }
+1314153: 	public Player GetItemMarkSnappedEnemy() { }
+1314156: 	public static ODCBFLLAEKD GetItemMarkEnemyPointType(Player KNGJNFIOGDP) { }
+1314159: 	private bool KIDJEAFCPDI(Player EMBNFCOHEIG, Player LNNELHKPJFC) { }
+1314162: 	public bool IsItemMarkEnemyPreviewResultValid(uint INOLKHCMLNA, Vector3 JJOEDJDGBGH, Player KNGJNFIOGDP) { }
+1314183: 	private static bool DHJNJCBNIKD(Camera EJEOIJHHHGE, Vector3 CABHIFKGMCO) { }
+1314195: 	private static float NGICAFEAIFO(ref Player.NMODMHBLNCH NNKKOEJFKCJ, Vector3 NFMGOMILCBB, out float NNMBFBKILKN) { }
+1314198: 	private static bool IHNIELPGCBH(ref Player.NHNPBDJMBEC KLNFPGNKHGG, int IFDAMALPENG, float JBLMHCPDOHE, float NNMBFBKILKN, bool LKBJKEPNLPM) { }
+1314201: 	private static bool LBGNLOPKKFL(ref Player.NMODMHBLNCH NNKKOEJFKCJ, Vector3 EJAIEPIEOFG, bool LKBJKEPNLPM) { }
+1314204: 	private bool OGFOGAPLHIB(ref Player.NMODMHBLNCH NNKKOEJFKCJ, Vector3 EJAIEPIEOFG, Player KNGJNFIOGDP, BaseLevelObject OIOFEBGKHEA, PBJNFPCLIJA NEDJPCIIMNG) { }
+1314207: 	private bool EPMFLOJEPCF(ref Player.NMODMHBLNCH NNKKOEJFKCJ, Vector3 BIMPCNMEBAF, BaseLevelObject OIOFEBGKHEA, PBJNFPCLIJA NEDJPCIIMNG) { }
+1314210: 	private static Vector3 CMKNICCCGMI(Player KNGJNFIOGDP) { }
+1314213: 	private static float MIKDCKHDLJA(Player KNGJNFIOGDP, Vector3 EJAIEPIEOFG, ref Player.NMODMHBLNCH NNKKOEJFKCJ, out float NNMBFBKILKN) { }
+1314216: 	private bool EJNJCIDBCNI(ref Player.NMODMHBLNCH NNKKOEJFKCJ, Vector3 EJAIEPIEOFG, Player KNGJNFIOGDP) { }
+1314219: 	private static Vector3 IKMOPKGNBCI(Camera EJEOIJHHHGE, Vector2 ADNCIMDFAEL, Vector3 PEPEEBKDHDJ, Vector3 JBIJFIGOFMH, out float HIIBDFLFKIG) { }
+1314222: 	private static Vector3 EIIMAAPIHJK(Player KNGJNFIOGDP, Camera EJEOIJHHHGE, Vector3 JJOEDJDGBGH) { }
+1314228: 	private bool EKFKFOLOAMB(ref Player.NMODMHBLNCH NNKKOEJFKCJ, Collider PKINKLNLCAM, Ray FEAHNKHDAOF, RaycastHit BPNJIGOPLNB, bool PGCFGDOFEFD, out Vector3 HDFECLCGFFN) { }
+1314234: 	private void IODCAIKCOKL(Player KNGJNFIOGDP, Player LNNELHKPJFC, ref Player.NMODMHBLNCH NNKKOEJFKCJ, bool CMAMJOHDMKO, Vector3 EJAIEPIEOFG, ref Player.NHNPBDJMBEC KLNFPGNKHGG) { }
+1314237: 	private void DPAPCKDFMPB(BaseLevelObject EMBNFCOHEIG, ref Player.NMODMHBLNCH NNKKOEJFKCJ, bool CMAMJOHDMKO, Vector3 EJAIEPIEOFG, bool JNBLCBMEEEH, ref Player.NHNPBDJMBEC KLNFPGNKHGG) { }
+1314240: 	private void HMIMAAFMONI(PBJNFPCLIJA EMBNFCOHEIG, ref Player.NMODMHBLNCH NNKKOEJFKCJ, bool CMAMJOHDMKO, Vector3 EJAIEPIEOFG, bool JNBLCBMEEEH, ref Player.NHNPBDJMBEC KLNFPGNKHGG) { }
+1314243: 	private static bool KELEGFPAALE(Collider PKINKLNLCAM, Player.BLABECAAFFO CPPADHGBCEG) { }
+1314246: 	private static DJPPHMNBDGN EJPFLGPONBP(Player.BLABECAAFFO CPPADHGBCEG) { }
+1314249: 	private Player.BLABECAAFFO KONMAPNOBAN(Collider PKINKLNLCAM) { }
+1314252: 	private void BOMHICHDJJG(Player KNGJNFIOGDP, BaseLevelObject OIOFEBGKHEA, PBJNFPCLIJA NEDJPCIIMNG, bool CMAMJOHDMKO, Vector3 EJAIEPIEOFG, bool JNBLCBMEEEH) { }
+1314255: 	private Player.NHNPBDJMBEC ANALILNANEA(Player LNNELHKPJFC, ref Player.NMODMHBLNCH NNKKOEJFKCJ) { }
+1314261: 	private bool HKAHNGBENDO(uint INOLKHCMLNA, Vector3 JJOEDJDGBGH, bool NIOOGKPCPBL, float BKGJFNMBHMO, BaseLevelObject BLEOFANNOIE, PBJNFPCLIJA MJBEHGLMNFP, out Player DGIEKEPNCKE, out BaseLevelObject JBONFJLFALA, out PBJNFPCLIJA MKDIMINJIBB) { }
+1314264: 	private bool EJALCOKKDFF(uint INOLKHCMLNA, Vector3 JJOEDJDGBGH, bool NIOOGKPCPBL, float BKGJFNMBHMO, BaseLevelObject BLEOFANNOIE, PBJNFPCLIJA MJBEHGLMNFP, out Player DGIEKEPNCKE, out BaseLevelObject JBONFJLFALA, out PBJNFPCLIJA MKDIMINJIBB, bool OMHKBLKJBHD, Player.MPHEGMEDPAI NGLLCEHDEGK) { }
+1314267: 	private void KJNMLMIIGPM(uint INOLKHCMLNA, Vector3 JJOEDJDGBGH, bool NIOOGKPCPBL, float BKGJFNMBHMO, ref BaseLevelObject ODIKKOBEOHP, ref PBJNFPCLIJA AHMIECEICLA, ref Vector3 MBPOJCNGHAP, ref bool AEAKLOFDCAF, Player.MPHEGMEDPAI NGLLCEHDEGK) { }
+1314384: 	public virtual void SendJSGhostFollowClick() { }
+1314459: 	public bool IsDeadJSGhostFollowing() { }
+1314462: 	public HMGPJFPFGNN get_DeadJSGhostFollowTargetID() { }
+1314465: 	public bool TryFollowDeadJSGhostTarget(HMGPJFPFGNN CCPIDIPIAJB) { }
+1314468: 	public void ToggleOrSwitchDeadJSGhostFollow() { }
+1314471: 	public bool CanSwitchFollowDeadJSGhostTeammate() { }
+1314474: 	public void StartFollowDeadJSGhostTeammate() { }
+1314477: 	public void SwitchNextFollowDeadJSGhostTeammate() { }
+1314480: 	public void StopFollowDeadJSGhostTeammate() { }
+1314495: 	public Transform AcquireDeadJSGhostFollowSlot(uint AOONPDHBFHA) { }
+1314498: 	public int GetDeadJSGhostFollowSlot(uint AOONPDHBFHA) { }
+1314501: 	public void ReleaseDeadJSGhostFollowSlot(uint AOONPDHBFHA) { }
+1314504: 	public bool IsDeadJSGhostFollowMateModelHidden() { }
+1314507: 	public void HideDeadJSGhostFollowMateModel() { }
+1314510: 	public void HideDeadJSGhostFollowMateModelWhileFiring() { }
+1314513: 	public void StopHideDeadJSGhostFollowMateModelWhileFiring() { }
+1314528: 	public void ResetDeadJSGhostFollowState() { }
+1314586: 	public void add_SnowOwlFlightStateChanged(Action<Player.DPOJFHJMAPD> JMBIHKHIHFF) { }
+1314590: 	public void remove_SnowOwlFlightStateChanged(Action<Player.DPOJFHJMAPD> JMBIHKHIHFF) { }
+1314737: 	private void GFELGCJJNDL(Player.FMMPPDGAMIJ MIGJDKNOKIF) { }
+1314740: 	private void ABBDCEACHLO(Player.FMMPPDGAMIJ MIGJDKNOKIF) { }
+1314803: 	public Player.DPOJFHJMAPD GetSnowOwlFlightViewState() { }
+1315070: 	public void set_CurrentArrestTarget(Player JMBIHKHIHFF) { }
+1315073: 	public Player get_CurrentArrestTarget() { }
+1315130: 	public void OnPlayerMetropolisZoneTypeChanged(byte AFLOKFJINHC, byte PJNPMDCNNCA) { }
+1315166: 	private void DIMAJOGLGND(Player.FMMPPDGAMIJ JFPMEAGNLHN) { }
+1315334: 	public Player.DLELIGPICPB get_MyPhsXData() { }
+1315394: 	private Player.JOAGNBOJAEG KABLCIKNDFL(Vector3 PNEJHAAPLDF, Vector3 IAEIEIFLOKG, float MHBJPGIEICE, float KHOPBDFHFBG, out float DHNKCEHIKPE) { }
+1315400: 	private Player.JOAGNBOJAEG LHBHEFKFJGM(Vector3 BGAILENMDAO, Vector3 IAEIEIFLOKG, float MHBJPGIEICE, float KHOPBDFHFBG, out float DHNKCEHIKPE) { }
+1315533: 	public void PostParachutingTransformChange(Transform AGKEFFCFDLL, float JFNNEFJACOK) { }
+1315731: 	public bool IsDragonTaskPlayer() { }
+1315808: 	public int get_PLAYER_INGAME_SHOP_TOKEN() { }
+1315889: 	public JDCPPEDBDFA get_PlayerSkillImmortalityState() { }
+1316105: 	public void OnPlayerDeadCountChanged(byte AFLOKFJINHC, byte PJNPMDCNNCA) { }
+1316108: 	public void OnPlayerAssistCountChanged(byte AFLOKFJINHC, byte PJNPMDCNNCA) { }
+1316111: 	public void OnPlayerTotalDamageChanged(uint AFLOKFJINHC, uint PJNPMDCNNCA) { }
+1316114: 	public void OnPlayerCurCSShopReinforceChanged(uint AFLOKFJINHC, uint PJNPMDCNNCA) { }
+1316117: 	public void OnPlayerCurCoinChanged(int AFLOKFJINHC, int PJNPMDCNNCA) { }
+1316119: 	[IteratorStateMachine(typeof(Player.NKBCFIKOFHC))]
+1316124: 	public void OnPlayerEarnedCoinChanged(ushort AFLOKFJINHC, ushort PJNPMDCNNCA) { }
+1316127: 	public void OnPlayerFactionIDChanged(byte AFLOKFJINHC, byte PJNPMDCNNCA) { }
+1316130: 	public void OnPlayerSyncMatchStartBuff(uint AFLOKFJINHC, uint PJNPMDCNNCA) { }
+1316148: 	public void OnPlayerIdentityChanged(byte AFLOKFJINHC, byte PJNPMDCNNCA) { }
+1316151: 	public void OnPlayerODFactionChanged(byte AFLOKFJINHC, byte PJNPMDCNNCA) { }
+1316157: 	public void OnPlayerPVEKillCountChanged(uint AFLOKFJINHC, uint PJNPMDCNNCA) { }
+1316172: 	public void OnPlayerThrowKnifePhaseChanged(uint AFLOKFJINHC, uint PJNPMDCNNCA) { }
+1316175: 	public void OnPlayerMaxHypeChanged(ushort AFLOKFJINHC, ushort PJNPMDCNNCA) { }
+1316178: 	public void OnPLayerMaxHypeLevelChanged(byte AFLOKFJINHC, byte PJNPMDCNNCA) { }
+1316181: 	public void OnPlayerCurHypeChanged(ushort AFLOKFJINHC, ushort PJNPMDCNNCA) { }
+1316196: 	public void OnPlayerHypeLevelChanged(byte AFLOKFJINHC, byte PJNPMDCNNCA) { }
+1316199: 	public void OnPlayerTrainingGameQueueInfoChange(uint AFLOKFJINHC, uint PJNPMDCNNCA) { }
+1316202: 	public void OnPlayerTrainingZoneTypeIamInChanged(byte AFLOKFJINHC, byte PJNPMDCNNCA) { }
+1316298: 	public void OnPlayerInRoomChanged(bool AFLOKFJINHC, bool PJNPMDCNNCA) { }
+1316301: 	public void OnPlayerTrainingTokenChanged(uint AFLOKFJINHC, uint PJNPMDCNNCA) { }
+1316304: 	public void OnPlayerMiniGameEffectChanged(ushort AFLOKFJINHC, ushort PJNPMDCNNCA) { }
+1316307: 	public void OnPlayerAmuseLevelChanged(uint AFLOKFJINHC, uint PJNPMDCNNCA) { }
+1316316: 	public void OnPlayerMysteryBoxQualityChanged(uint AFLOKFJINHC, uint PJNPMDCNNCA) { }
+1316319: 	public void OnPlayerPickedBountyContract(bool AFLOKFJINHC, bool PJNPMDCNNCA) { }
+1316322: 	public void OnPlayerPickedMissionBountyContract(ulong AFLOKFJINHC, ulong PJNPMDCNNCA) { }
+1316325: 	public void OnPlayerAndrewSkillEffectCountChange(uint AFLOKFJINHC, uint PJNPMDCNNCA) { }
+1316334: 	public float get_PlayerArmorReduceDamageIncrement() { }
+1316364: 	internal void MIJGOEEBMMD(PlayerLagHint JCHLMIJEDCP) { }
+1316411: 	public void OnPlayerCurCapacityChange(uint AFLOKFJINHC, uint PJNPMDCNNCA) { }
+1316414: 	public void OnPlayerExtraCapacityChange(uint AFLOKFJINHC, uint PJNPMDCNNCA) { }
+1316417: 	public void OnPlayerMaxCapacityChange(uint AFLOKFJINHC, uint PJNPMDCNNCA) { }
+1316459: 	public void OnPlayerMetroArrestChanged(int AFLOKFJINHC, int PJNPMDCNNCA) { }
+1316468: 	public byte get_BattleLevelPlayerLevel() { }
+1316471: 	public ushort get_BattleLevelPlayerExp() { }
+1316480: 	public byte get_PlayerFFWSFlag() { }
+1316486: 	public byte get_PlayerFFWSCSOppoTeamFlag() { }
+1316501: 	public void OnPlayerIsRescuredStateChanged(byte AFLOKFJINHC, byte PJNPMDCNNCA) { }
+1316510: 	public byte get_BattleStylePlayerLevel() { }
+1316513: 	public ushort get_BattleStylePlayerExp() { }
+1316567: 	public uint get_IIVTemplePlayerCount() { }
+1316647: 	[IteratorStateMachine(typeof(Player.GODEOPINMPK))]
+1316703: 	public void OnPlayerNextTimeCanUseActiveSkill(uint AFLOKFJINHC, uint PJNPMDCNNCA) { }
+1316706: 	public void OnPlayerHippoCrisisMissionTokenChanged(uint AFLOKFJINHC, uint PJNPMDCNNCA) { }
+1316709: 	public uint GetPlayerHippoCrisisMissionToken() { }
+1316712: 	public uint PlayerNextTimeCanUseActiveSkill() { }
+1316846: 	public bool IsPlayerUnderWater() { }
+1316858: 	public bool get_CanPlayerChangeLoadout() { }
+1316861: 	public bool get_IsPlayerIsChangingSkill() { }
+1316864: 	public bool get_IsPlayerIsChangingLoadout() { }
+1316882: 	public Player.GJADLKKNMAA HandleLandingFightProtectionInfoChange(HMGPJFPFGNN FOJGBPIKPAM, uint PJNPMDCNNCA) { }
+1316935: 	public void SwitchPhysXStateByServerAuthorizedCascade(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI AECDEACBOPA) { }
+1316938: 	protected virtual void ODDFILGOKAG(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI AECDEACBOPA) { }
+1316941: 	protected virtual void ELJGELMKLBA(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI AECDEACBOPA) { }
+1316944: 	public virtual bool ShouldUseServerAuthorizedPhysXStateSwitch(Player.FMMPPDGAMIJ KJHADHAICOH, Player.FMMPPDGAMIJ LHIINGCGCMI, DNLGMAHPACG MKAGLAHMEAL) { }
+1316947: 	public virtual void RequestOrSwitchPhysXState(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI AECDEACBOPA, DNLGMAHPACG MKAGLAHMEAL) { }
+1316950: 	public virtual bool ShouldIgnoreSyncedPhysXState(Player.FMMPPDGAMIJ LADAKFINDGC, JKLBHBEFFAI BCDDPLNEMAF, uint FIGKJOMKBJL) { }
+1316989: 	public Transform GetChangeRoleVFXTrans() { }
+1317079: 	public uint AttachLinkPlayerEffect(ResourceID PFOMAKFPBLA, HMGPJFPFGNN EPJHPAAGLKA, uint JENOOJNNHFM = 0, ManagedVisualInstanceHolder.OnManagedInstanceAttached FCPONCJLMDH, ResourceManager.LoadPriority BHMINGIHOAP = 1) { }
+1317085: 	public void DetachLinkPlayerEffect(ref uint MABNMDCDBOG) { }
+1317109: 	public VehicleDriverCameraTarget get_SkateBoardCameraTarget() { }
+1317211: 	public void SetupSkateboardCamera() { }
+1317329: 	public bool get_IsInSnowSlideRotatePlayer() { }
+1317333: 	public void set_IsInSnowSlideRotatePlayer(bool JMBIHKHIHFF) { }
+1317388: 	public bool IsPlayerInSnowSlideDash() { }
+1317490: 	public void SnowSlideOnTransformSkillTakeEffect() { }
+1317529: 	public void OnPlayerSnowSlideVisibleChanged(bool JBIJFIGOFMH) { }
+1317559: 	public Transform get_LegBoneLeft() { }
+1317562: 	public Transform get_LegBoneRight() { }
+1317565: 	public Transform get_ArmBoneLeft() { }
+1317568: 	public Transform get_ArmBoneRight() { }
+1317571: 	public Transform get_FootBoneLeft() { }
+1317574: 	public Transform get_FootBoneRight() { }
+1317577: 	public Transform get_HandBoneLeft() { }
+1317580: 	public Transform get_HandBoneRight() { }
+1317583: 	public Transform get_NeckBone() { }
+1317646: 	private PlayerSocialLobbyDeformPreHangUpdater JDENEIIPLKE() { }
+1317721: 	public Player.MKEPIHCHMJF get_UGCPlayerState() { }
+1317724: 	public void set_UGCPlayerState(Player.MKEPIHCHMJF JMBIHKHIHFF) { }
+1317730: 	public void InitStatus(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI AECDEACBOPA) { }
+1317733: 	private bool MEKKHDBGNOF(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI GEFBNGGJDEA) { }
+1317736: 	public virtual void SwitchPhysXState(Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI AECDEACBOPA = 0) { }
+1317739: 	protected void OKKGNIOEMGA(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG, Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI AECDEACBOPA) { }
+1317748: 	private void GFAIBKNKNNG(Player.FMMPPDGAMIJ JFPMEAGNLHN, JKLBHBEFFAI JMLOOOFKICG, Player.FMMPPDGAMIJ MIGJDKNOKIF, JKLBHBEFFAI AECDEACBOPA) { }
+1317754: 	public void ResumeFootPrintsByPlayerStatus() { }
+1317757: 	public void PauseFootPrintsByPlayerStatus() { }
+1317760: 	public virtual IPetsPawnAnimPlayer GetPetsPawnAnimPlayer() { }
+1317790: 	private void AJOEGIOACFJ(Transform HBCLCIILEIP, bool FPAHCIECCPN = False) { }
+1317853: 	public virtual bool RequestPlaySuperEmoteInteractiveAnimation(uint BPEFAEBOLAE, Player IFGKCEHGDAA) { }
+1317856: 	private void OCICNHHMOGH(Player IFGKCEHGDAA, uint DEKJCDHOMCE) { }
+1317889: 	public void GetCameraViewPitchLimitsForFreeCamera(out float CLELPLDOFFI, out float CKLBMKNBBBJ) { }
+1317904: 	public Transform GetSuperEmoteCameraReferenceTransform() { }
+1317907: 	public Animator GetSuperEmoteCameraAnimator() { }
+1317993: 	public HMGPJFPFGNN get_ParachuteFollowTargetID() { }
+1318002: 	public bool get_IsNotFollowParachuteMode() { }
+1318005: 	public Transform get_ParachutingRootTF() { }
+1318058: 	public void ResetTeamParachuteFollowSimState(string MKAGLAHMEAL) { }
+1318165: 	public void OnBecomeFollower() { }
+1318183: 	public bool get_IsPlayerCanJumpIfOnBoard() { }
+1318198: 	public void NotifyServerFollowLeader() { }
+1318204: 	public void OnServerFollowLeaderFail() { }
+1318210: 	public bool IsFollowTeamFlight() { }
+1318261: 	public Player GetTeamFlightOwner() { }
+1318327: 	public void SetParent(Transform DMNLKHIKMBH) { }
+1318333: 	public void ExitTeamflightUnfollowPlayer(bool AOBIPGKFBAC) { }
+1318348: 	public MPMNEEGFDPD get_TransformPawn() { }
+1318351: 	public virtual void RequestTransform(ResourceID DIINECFGLLP, GameObject APDNDLCPIGF) { }
+1318355: 	public void EnterTransform(ResourceID DIINECFGLLP, GameObject APDNDLCPIGF) { }
+1318359: 	public void EnterTransform(GameObject LJKOKKODPDG) { }
+1318368: 	public virtual void RequestExitTransform() { }
+1318371: 	public void ExitTransform() { }
+1318443: 	[IteratorStateMachine(typeof(Player.GFDBCNEPMKL))]
+1318451: 	public void OnTreasureHuntDoCacheAfterPlayerJoin() { }
+1318463: 	private void OFHAIGDCHLN(Player.CNMAFBMHCEE JJENEIGENNF) { }
+1318466: 	private bool LDJCLKJOMKK(int MMFKBJDMOJB, Player.CNMAFBMHCEE JJENEIGENNF) { }
+1318469: 	private void PPIMJEMHONP(int MMFKBJDMOJB, Player.CNMAFBMHCEE JJENEIGENNF, UGCGameObjectManager BKNJIHFDGGI) { }
+1318475: 	private void EGFPJPIKKAC(Player.CNMAFBMHCEE JJENEIGENNF) { }
+1318482: 	public UGCCustomPlayer get_BindedCustomPlayer() { }
+1318486: 	public void set_BindedCustomPlayer(UGCCustomPlayer JMBIHKHIHFF) { }
+1318495: 	public void SetUGCFPSCameraSpecialState(bool EPHJNFKDJEA) { }
+1318544: 	public virtual UGCCameraConfigRepItem get_CurrentCameraConfig() { }
+1318547: 	protected virtual void JPOLDDCOOOG(UGCCameraConfigRepItem JMBIHKHIHFF) { }
+1318550: 	public virtual UGCBasicCameraEntity get_CurrentUGCCamera() { }
+1318553: 	protected virtual void GKFENCGOAEH(UGCBasicCameraEntity JMBIHKHIHFF) { }
+1318580: 	public Player.FDPFGOFGNMI get_AttackStatus() { }
+1318583: 	public Player.FDPFGOFGNMI get_JumpStatus() { }
+1318586: 	public Player.FDPFGOFGNMI get_MovementStatus() { }
+1318589: 	public Player.FDPFGOFGNMI get_SprintStatus() { }
+1318592: 	public Player.FDPFGOFGNMI get_ClimbStatus() { }
+1318601: 	public Player.FDPFGOFGNMI get_DriveStatus() { }
+1318604: 	public Player.FDPFGOFGNMI get_GetOnDrive() { }
+1318607: 	public Player.FDPFGOFGNMI get_GetOffDrive() { }
+1318610: 	public Player.FDPFGOFGNMI get_OpVehicle() { }
+1318616: 	public void SetPlayerHighlight(bool EPHJNFKDJEA) { }
+1318656: 	public UGCPlayerBridge get_UGCBridge() { }
+1318660: 	public void set_UGCBridge(UGCPlayerBridge JMBIHKHIHFF) { }
+1318663: 	public UGCPlayerRepItem get_PlayerCmpt() { }
+1318666: 	public UGCPlayerBehaviorRepItem get_PlayerBehaviorCmpt() { }
+1318699: 	public float GetUGCCameraSensitivity() { }
+1318726: 	public void ResetTransformerForUGCWardrobe() { }
+1318733: 	public HashSet<uint> get_m_XRayFlushedPlayerIds() { }
+1318749: 	public void SetXRay(bool OFHPDJDEDPB, Player.BBHNGGPAEMD OGEFIEMPOKF) { }
+1318761: 	public Player.BBHNGGPAEMD GetXRayController(uint FPLPLAHNIGN) { }
+1318764: 	private void KIGOECPOCJB(Player.BBHNGGPAEMD OGEFIEMPOKF) { }
+1318767: 	private void MEHJGBGMKHC(Player.BBHNGGPAEMD OGEFIEMPOKF) { }
+1318779: 	public float GetXRayMixedAlphaScale(Player JHHLKBAABON) { }
+1318782: 	public float GetLastXRayMixedAlphaScale(Player JHHLKBAABON) { }
+1318785: 	public void SetLastXRayMixedAlphaScale(Player JHHLKBAABON, float DIDMGBILJGO) { }
+1318794: 	private void FHCPAFAGDOH(Player JHHLKBAABON, bool APGCPBELPPK = False) { }
+1318824: 	private void ICCAOIAAAGC(Player EBJFCDMDKEM, Player.IMBMLBIIPOD DIKNIFGENPE, bool LGDGPCBGJLH = False) { }
+1319070: 	public bool <>iFixBaseProxy_CanAssitByWeapon(Player P0, LLKBKJNHFAO P1) { }
+1319079: 	public ITransformNode <>iFixBaseProxy_GetTransformNode(string P0) { }
+
+=======================================================
+CLASS: CameraControllerBase | LINE: 1327169
+=======================================================
+1327169: internal abstract class CameraControllerBase : MonoBehaviour // TypeDefIndex: 34282
+1327171: 	// Fields
+1327172: 	public CameraControllerManager m_Manager; // 0x20
+1327174: 	protected Camera CGHBDBMOKLA; // 0x30
+1327176: 	protected Transform KNJNLCHNCOO; // 0x40
+1327189: 	public Camera FNMBNNGEHOG { get; set; }
+1327191: 	public Transform PPOMCBPFMIN { get; }
+1327198: 	// Methods
+1327201: 	public Camera get_TargetCamera() { }
+1327204: 	public void set_TargetCamera(Camera JMBIHKHIHFF) { }
+1327207: 	public void set_TargetEntity(JOOIOMGCLOO JMBIHKHIHFF) { }
+1327210: 	public JOOIOMGCLOO get_TargetEntity() { }
+1327216: 	public Transform get_CachedCameraTransfrom() { }
+1327219: 	public void StartCameraShake(float HJBOJPKAGEA, float LLCNPEGGMLF, float JAEJMPGGBPN = 1) { }
+1327222: 	public void EndCameraShake() { }
+1327225: 	public void StartEnforcedCameraShake(float HJBOJPKAGEA, Vector2 BAFFLGAGPPD, bool ONMDINEIILF = False) { }
+1327228: 	public void EndEnforcedCameraShake() { }
+1327252: 	public virtual void OnCameraChanged() { }
+1327255: 	public virtual void OnCameraUnLoaded() { }
+1327288: 	public void SetCameraBlockType(ECCFEOCELHM NFGODEOKJDM) { }
+
+=======================================================
+CLASS: CameraControllerManager | LINE: 1327344
+=======================================================
+1327344: public sealed class CameraControllerManager.FDIBOOHGDNL : MulticastDelegate // TypeDefIndex: 34284
+1327346: 	// Methods
+
+=======================================================
+CLASS: CameraControllerManager | LINE: 1327362
+=======================================================
+1327362: public class CameraControllerManager.KKDFBKGKJCE // TypeDefIndex: 34285
+1327364: 	// Fields
+1327369: 	// Methods
+1327372: 	public CameraControllerManager.KKDFBKGKJCE PDHFAFJEDID() { }
+
+=======================================================
+CLASS: CameraControllerManager | LINE: 1327379
+=======================================================
+1327379: internal class CameraControllerManager : MonoBehaviour // TypeDefIndex: 34286
+1327381: 	// Fields
+1327382: 	private Camera HAOKEMHFCMJ; // 0x20
+1327383: 	private Camera KDKLNFCKKMI; // 0x28
+1327386: 	private CameraControllerBase[] HKBHJJJMPAO; // 0x40
+1327387: 	private CameraControllerManager.NOPKFODNAFE EKEINJIPPPO; // 0x48
+1327389: 	private CameraControllerManager.NOPKFODNAFE JJJJCNMLMIK; // 0x50
+1327391: 	private CameraControllerManager.FDIBOOHGDNL FBNNJGCIHIH; // 0x60
+1327395: 	public float CameraModeBackOffsetCoefficient; // 0x78
+1327396: 	public float CameraModeHeightOffset; // 0x7C
+1327400: 	private CameraControllerManager.KKDFBKGKJCE IPJBAHBFNIO; // 0x90
+1327403: 	public Camera HDHKFAEKIMK { get; }
+1327405: 	// Methods
+1327408: 	public Camera get_GameCamera() { }
+1327429: 	public static bool IsUGCCareType(CameraControllerManager.NOPKFODNAFE NFGODEOKJDM) { }
+1327432: 	public static bool ShouldDegradeUGCFirstPersonModelInVehicle(Player EBJFCDMDKEM) { }
+1327473: 	public void RegistCameraChangedCallBack(CameraControllerManager.FDIBOOHGDNL LPGMGICHIEP) { }
+1327476: 	public void UnRegistCameraChangedCallBack(CameraControllerManager.FDIBOOHGDNL LPGMGICHIEP) { }
+1327479: 	private CameraControllerManager.NOPKFODNAFE BDDLPDCPLPK(CameraControllerManager.NOPKFODNAFE FEDOHDBABEP, ref JOOIOMGCLOO PJEPCEEOPMK) { }
+1327482: 	public bool IsCurExclusiveCameraController() { }
+1327485: 	public void UnloadCurExclusiveCamera(CameraControllerManager.NOPKFODNAFE FEDOHDBABEP) { }
+1327488: 	public void ChangeCameraToPrevious() { }
+1327491: 	public void ChangeCameraToFollow(bool DMMNPEDMKHC = False, Player EBJFCDMDKEM, bool IAMENMONCDO = False, bool CDNFBMPMPGA = False) { }
+1327494: 	public void ChangeCamera(CameraControllerManager.NOPKFODNAFE FEDOHDBABEP, bool DMMNPEDMKHC = False, JOOIOMGCLOO MPEDMJNKNLN, bool IAMENMONCDO = False, bool MDFLEGEFNMC = False) { }
+1327497: 	public void ClearCurrentTargetEntity() { }
+1327500: 	public void ClearAllTargetEntity() { }
+1327503: 	public void ClearTargetEntity(JOOIOMGCLOO PJEPCEEOPMK) { }
+1327506: 	public void SetCurrentTargetEntity(JOOIOMGCLOO PJEPCEEOPMK) { }
+1327509: 	public T GetCameraController<T>(CameraControllerManager.NOPKFODNAFE PLGBHBPBINH) { }
+1327513: 	|-CameraControllerManager.GetCameraController<object>
+1327517: 	public CameraControllerBase CurrentCameraController() { }
+1327526: 	private void AAKJAAHGIAH<T>(CameraControllerManager.NOPKFODNAFE PLGBHBPBINH) { }
+1327530: 	|-CameraControllerManager.AAKJAAHGIAH<object>
+1327534: 	public CameraControllerManager.NOPKFODNAFE GetCurrentECameraControllerType() { }
+1327537: 	public CameraControllerManager.NOPKFODNAFE GetPreviousECameraControllerType() { }
+1327540: 	public void OnCameraUpdated() { }
+1327543: 	public void CopyPostEffectToCamera(Camera AIBFFBBDMFG) { }
+1327552: 	public void CacheServerCameraTransition(string GFHCKJJNHMI, int HBALHMPEFPG, float DOAJHOHLCFD) { }
+1327555: 	public CameraControllerManager.KKDFBKGKJCE GetCameraTransition() { }
+
+=======================================================
+CLASS: FollowCamera | LINE: 1328222
+=======================================================
+1328222: internal class FollowCamera : CameraControllerBase, JNDLHPJNKNL<UGCCameraConfigRepItem> // TypeDefIndex: 34305
+1328224: 	// Fields
+1328228: 	public static readonly float C_OFFSET_RIGHT_CAMERAMODE; // 0x8
+1328233: 	public static readonly float C_OFFSET_UP_CAMERAMODE; // 0x1C
+1328278: 	public float CameraCollisionOffsetRight; // 0xB4
+1328279: 	public float CameraCollisionOffsetBack; // 0xB8
+1328287: 	protected FollowCamera.EFLGHMFCFLI DMOCLNMLNFF; // 0xDC
+1328288: 	protected FollowCamera.EFLGHMFCFLI IPICEDBCJGN; // 0xE0
+1328289: 	private HelicopterCameraPassengerPara FBNOILHGKFI; // 0xE8
+1328290: 	private HelicopterCameraParameter PAGNJFKMFCK; // 0xF0
+1328323: 	protected Player FDGLHJHGFEC { get; }
+1328330: 	// Methods
+1328336: 	private bool DLEOCNEMLNL(Player EBJFCDMDKEM) { }
+1328354: 	protected Player PCAPGAHKCOE() { }
+1328363: 	private bool AEBCPEJDMDA(Player EBJFCDMDKEM) { }
+1328366: 	private bool FABAPHNBJMO(Player EBJFCDMDKEM) { }
+1328372: 	private bool FDNKLEKNJBO(Player EBJFCDMDKEM, bool LMGIBCMPMAP) { }
+1328375: 	protected virtual float LCJICMLCLHL(Player EBJFCDMDKEM) { }
+1328378: 	protected virtual float BGDNHMLEMFE(Player EBJFCDMDKEM, Vector3 FAPKNIHHJEK, Vector3 BBPIPPENHKJ) { }
+1328381: 	protected virtual float EGHHIJCDEFL(Player EBJFCDMDKEM) { }
+1328399: 	private JOOIOMGCLOO FOHICBGIPEF(Player EBJFCDMDKEM) { }
+1328408: 	protected Player PFCOICPPNPC() { }
+1328420: 	protected Vector3 OPOECEGJIGB(Player EBJFCDMDKEM, bool IHDEGEJPEOE = False) { }
+1328423: 	private void JNIHFNCPNDJ(Player EBJFCDMDKEM, Vector3 FJEJAPEOIEB, bool DJAKJKHAAJG) { }
+1328429: 	public Vector3 GetTransCameraFollowPos() { }
+1328438: 	public override void OnCameraChanged() { }
+1328444: 	public HelicopterCameraPassengerPara GetCurHelicopterPassengerParam() { }
+1328495: 	public void SnapToFollowTarget() { }
+1328510: 	public virtual void RefreshState(UGCCameraConfigRepItem OKAMKMBEJOI) { }
+1328513: 	public void RefreshUGCTransition(UGCCameraConfigRepItem OKAMKMBEJOI) { }
+1328528: 	public void StopZoomOutCameraAnimation(DHCHONNLGDL MKAGLAHMEAL, bool IACANODHMHE = False) { }
+1328546: 	public void <>iFixBaseProxy_OnCameraChanged() { }
+
+=======================================================
+CLASS: FreeCamera | LINE: 1328774
+=======================================================
+1328774: internal class FreeCamera : CameraControllerBase // TypeDefIndex: 34312
+1328776: 	// Methods
+1328782: 	public override void OnCameraChanged() { }
+1328785: 	public override void OnCameraUnLoaded() { }
+1328797: 	public void <>iFixBaseProxy_OnCameraChanged() { }
+1328800: 	public void <>iFixBaseProxy_OnCameraUnLoaded() { }
+
+=======================================================
+CLASS: FreeViewCamera | LINE: 1328813
+=======================================================
+1328813: internal class FreeViewCamera : CameraControllerBase // TypeDefIndex: 34314
+1328815: 	// Fields
+1328819: 	private PhotoFreeCameraSetting DCNDOMAMICA; // 0x88
+1328823: 	private bool m_EnablePlayerControl; // 0x90
+1328825: 	private bool m_EnableCameraMovement; // 0x91
+1328827: 	private bool m_EnableCameraHeight; // 0x92
+1328837: 	// Methods
+1328840: 	public bool get_EnablePlayerControl() { }
+1328843: 	public void set_EnablePlayerControl(bool JMBIHKHIHFF) { }
+1328846: 	public bool get_EnableCameraMovement() { }
+1328849: 	public void set_EnableCameraMovement(bool JMBIHKHIHFF) { }
+1328852: 	public bool get_EnableCameraHeight() { }
+1328855: 	public void set_EnableCameraHeight(bool JMBIHKHIHFF) { }
+1328891: 	public override void OnCameraChanged() { }
+1328894: 	public override void OnCameraUnLoaded() { }
+1328912: 	public void <>iFixBaseProxy_OnCameraChanged() { }
+1328915: 	public void <>iFixBaseProxy_OnCameraUnLoaded() { }

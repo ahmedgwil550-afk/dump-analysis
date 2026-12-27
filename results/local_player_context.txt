@@ -1,0 +1,271 @@
+Total occurrences: 10
+
+--- LINE 376620 ---
+376608: 
+376609: // Namespace: COW
+376610: public class AutoPickUpHelper // TypeDefIndex: 13778
+376611: {
+376612: 	// Fields
+376613: 	private Queue<BJIJPAFGAEG> m_AutoPickupQueue; // 0x10
+376614: 	private bool m_PickupQueueSorted; // 0x18
+376615: 	private List<BJIJPAFGAEG> m_PickupInContainer; // 0x20
+376616: 	private uint m_AutoPickupDelayCall; // 0x28
+376617: 	private uint[] PickupListNewModes; // 0x30
+376618: 	private static bool pauseAutoPickup; // 0x0
+376619: 	private static bool m_AutoPickupSwitch; // 0x1
+376620: 	private Player m_LocalPlayer; // 0x38
+376621: 	public BountyPickupStatus m_BountyStatus; // 0x40
+376622: 	private static List<AutoPickupConfigData> m_AutoPickConfigList; // 0x8
+376623: 	private static Dictionary<int, Dictionary<uint, AutoPickupConfigData>> m_ItemIDToDataDict; // 0x10
+376624: 	private static Dictionary<int, int> m_ChildTypeToParentTypeID; // 0x18
+376625: 	private static Dictionary<uint, int> m_GameModeToTypeDic; // 0x20
+376626: 	private static bool hasInit; // 0x28
+376627: 	private static Dictionary<uint, int> m_TemporaryCloseIDToTypeDict; // 0x30
+376628: 	private static Dictionary<int, bool> m_TemporaryCloseTypeOpenStateDict; // 0x38
+376629: 	private static Dictionary<int, uint> m_TemporaryCloseTypeDelayCallDict; // 0x40
+376630: 	private static HashSet<int> m_TemporaryCloseIDToAttachmentEquipment; // 0x48
+376631: 	private static readonly Dictionary<int, AutoPickupConfigData> m_AutoPickupDataDict; // 0x50
+376632: 	private static readonly Dictionary<int, int> m_AutoPickupIDToType; // 0x58
+
+--- LINE 426019 ---
+426007: 
+426008: 	// Methods
+426009: 
+426010: 	// RVA: 0x1641F74 Offset: 0x1641F74 VA: 0x1641F74
+426011: 	public void .ctor() { }
+426012: }
+426013: 
+426014: // Namespace: COW
+426015: [AddComponentMenu("")]
+426016: public class UIHudFootballGameMiniMapController : UIBaseController // TypeDefIndex: 14506
+426017: {
+426018: 	// Fields
+426019: 	private Player m_LocalPlayer; // 0xB0
+426020: 	private UIHudFootballGameMiniMapView m_View; // 0xB8
+426021: 	private Vector3 m_WorldCorner1; // 0xC0
+426022: 	private Vector3 m_WorldCorner2; // 0xCC
+426023: 	private Vector3 m_WorldCorner3; // 0xD8
+426024: 	private Vector3 m_WorldAnchorUp; // 0xE4
+426025: 	private Vector3 m_MapAnchorUp; // 0xF0
+426026: 	private float m_WorldWidth; // 0xFC
+426027: 	private float m_WorldHeight; // 0x100
+426028: 	private float m_MapWidth; // 0x104
+426029: 	private float m_MapHeight; // 0x108
+426030: 	private List<GameObject> m_FootballPool; // 0x110
+426031: 	private List<GameObject> m_TeammatePool; // 0x118
+
+--- LINE 785574 ---
+785562: 
+785563: 	// RVA: 0x351750C Offset: 0x351750C VA: 0x351750C
+785564: 	public void .ctor() { }
+785565: }
+785566: 
+785567: // Namespace: COW
+785568: [AddComponentMenu("")]
+785569: public class UIHudFloatingLandMiniMapController : UIBaseController // TypeDefIndex: 21384
+785570: {
+785571: 	// Fields
+785572: 	private UIHudFloatingLandMiniMapView m_View; // 0xB0
+785573: 	private LevelFloatingLand m_floatingLand; // 0xB8
+785574: 	private Player m_localPlayer; // 0xC0
+785575: 	private Vector3 m_landPos; // 0xC8
+785576: 	private Vector2 m_landScale; // 0xD4
+785577: 	private Dictionary<uint, GameObject> m_teammateObjs; // 0xE0
+785578: 	private Dictionary<uint, UIHudFloatingLandMiniMapController.EnemyCtrl> m_enemyObjs; // 0xE8
+785579: 	private List<UIHudFloatingLandMiniMapController.ColorDrumCtrl> m_colorDrums; // 0xF0
+785580: 
+785581: 	// Methods
+785582: 
+785583: 	// RVA: 0x3514780 Offset: 0x3514780 VA: 0x3514780
+785584: 	public static ResourceID GetResourceID() { }
+785585: 
+785586: 	// RVA: 0x351482C Offset: 0x351482C VA: 0x351482C Slot: 26
+
+--- LINE 785640 ---
+785628: 	// RVA: 0x3517344 Offset: 0x3517344 VA: 0x3517344
+785629: 	public void <>iFixBaseProxy_OnUIActiveGroupSwitch(UInt128 P0) { }
+785630: }
+785631: 
+785632: // Namespace: COW
+785633: [AddComponentMenu("")]
+785634: public class UIHudFloatingLandProgressBarController : UIBaseController // TypeDefIndex: 21385
+785635: {
+785636: 	// Fields
+785637: 	private UIHudFloatingLandProgressBarView m_View; // 0xB0
+785638: 	private LevelFloatingLand m_floatingLand; // 0xB8
+785639: 	private StringBuilder m_Timer; // 0xC0
+785640: 	private Player m_localPlayer; // 0xC8
+785641: 	private uint m_preProgressValue; // 0xD0
+785642: 	private int m_duration; // 0xD4
+785643: 	private int m_leftTime; // 0xD8
+785644: 	private int m_barEffectSpeed; // 0xDC
+785645: 	private uint m_addScoreDelay; // 0xE0
+785646: 	private float m_addScoreDelayTime; // 0xE4
+785647: 	private Queue<TweenPositionArc> m_FlyObjectPool; // 0xE8
+785648: 	private List<TweenPositionArc> m_AllFlyObj; // 0xF0
+785649: 
+785650: 	// Methods
+785651: 
+785652: 	// RVA: 0x3517514 Offset: 0x3517514 VA: 0x3517514
+
+--- LINE 785729 ---
+785717: 	public void <>iFixBaseProxy_OnUIDestory() { }
+785718: 
+785719: 	// RVA: 0x351A120 Offset: 0x351A120 VA: 0x351A120
+785720: 	public void <>iFixBaseProxy_OnUIActiveGroupSwitch(UInt128 P0) { }
+785721: }
+785722: 
+785723: // Namespace: COW
+785724: [AddComponentMenu("")]
+785725: public class UIHudFloatingLandWaitController : UIBaseController // TypeDefIndex: 21386
+785726: {
+785727: 	// Fields
+785728: 	private UIHudFloatingLandWaitView m_View; // 0xB0
+785729: 	private Player m_localPlayer; // 0xB8
+785730: 	private int m_endTime; // 0xC0
+785731: 	private int m_leftTime; // 0xC4
+785732: 
+785733: 	// Methods
+785734: 
+785735: 	// RVA: 0x351A128 Offset: 0x351A128 VA: 0x351A128
+785736: 	public static ResourceID GetResourceID() { }
+785737: 
+785738: 	// RVA: 0x351A1D4 Offset: 0x351A1D4 VA: 0x351A1D4 Slot: 26
+785739: 	protected override void OnUIInit() { }
+785740: 
+785741: 	// RVA: 0x351A548 Offset: 0x351A548 VA: 0x351A548 Slot: 32
+
+--- LINE 786405 ---
+786393: 
+786394: 	// Methods
+786395: 
+786396: 	// RVA: 0x3562130 Offset: 0x3562130 VA: 0x3562130
+786397: 	public void .ctor() { }
+786398: }
+786399: 
+786400: // Namespace: COW
+786401: [AddComponentMenu("")]
+786402: internal class UIHudFootballMatchMiniMapController : UIBaseController // TypeDefIndex: 21394
+786403: {
+786404: 	// Fields
+786405: 	private Player m_LocalPlayer; // 0xB0
+786406: 	private UIHudFootballMatchMiniMapView m_View; // 0xB8
+786407: 	private Vector3 m_WorldCorner1; // 0xC0
+786408: 	private Vector3 m_WorldCorner2; // 0xCC
+786409: 	private Vector3 m_WorldCorner3; // 0xD8
+786410: 	private Vector3 m_WorldAnchorUp; // 0xE4
+786411: 	private Vector3 m_MapAnchorUp; // 0xF0
+786412: 	private float m_WorldWidth; // 0xFC
+786413: 	private float m_WorldHeight; // 0x100
+786414: 	private float m_MapWidth; // 0x104
+786415: 	private float m_MapHeight; // 0x108
+786416: 	private List<GameObject> m_FootballPool; // 0x110
+786417: 	private List<GameObject> m_TeammatePool; // 0x118
+
+--- LINE 946572 ---
+946560: 	// RVA: 0x43CB564 Offset: 0x43CB564 VA: 0x43CB564
+946561: 	public bool IsRecycled() { }
+946562: 
+946563: 	// RVA: 0x43CB618 Offset: 0x43CB618 VA: 0x43CB618
+946564: 	public void .ctor() { }
+946565: }
+946566: 
+946567: // Namespace: COW
+946568: public class DetectorMapObjectModel : IEventContext // TypeDefIndex: 24464
+946569: {
+946570: 	// Fields
+946571: 	private PEALMNKIBOD m_Detector; // 0x10
+946572: 	private Player m_LocalPlayer; // 0x18
+946573: 	private float m_Range; // 0x20
+946574: 	private float m_Interval; // 0x24
+946575: 	private float m_ShowPointTime; // 0x28
+946576: 	public float FadeTime; // 0x2C
+946577: 	private Player.FMMPPDGAMIJ m_LastState; // 0x30
+946578: 	public bool ShowAirLine; // 0x34
+946579: 	public bool ShowCircle; // 0x35
+946580: 	public List<Vector3> DetectedPoints; // 0x38
+946581: 	public List<Vector3> DetectedCarPoints; // 0x40
+946582: 	public List<uint> DetectedCarPointsSubType; // 0x48
+946583: 	public int LastDetectFrame; // 0x50
+946584: 	public float LastDetectTime; // 0x54
+
+--- LINE 946888 ---
+946876: 
+946877: 	// RVA: 0x43D7804 Offset: 0x43D7804 VA: 0x43D7804 Slot: 14
+946878: 	public virtual IAsyncResult BeginInvoke(Vector3 pos, bool delete, AsyncCallback callback, object object) { }
+946879: 
+946880: 	// RVA: 0x43D78EC Offset: 0x43D78EC VA: 0x43D78EC Slot: 15
+946881: 	public virtual bool EndInvoke(IAsyncResult result) { }
+946882: }
+946883: 
+946884: // Namespace: COW
+946885: internal class SearchMapObject // TypeDefIndex: 24472
+946886: {
+946887: 	// Fields
+946888: 	private Player m_LocalPlayer; // 0x10
+946889: 	private uint m_SearchInterval; // 0x18
+946890: 	private uint m_MyLastVehicleID; // 0x1C
+946891: 	private MiniMapVehicleHorse m_MyLastVehicle; // 0x20
+946892: 	private Dictionary<uint, MiniMapVehicleHorse> m_VehicleMap; // 0x28
+946893: 	private Queue<MiniMapVehicleHorse> m_VehiclePool; // 0x30
+946894: 	private MiniMapVehicleHorse m_VehicleClone; // 0x38
+946895: 	private Queue<UITeamGatherPointMapIconController> m_TeamGatherPointPool; // 0x40
+946896: 	private Dictionary<uint, UITeamGatherPointMapIconController> m_TeamGatherPointMap; // 0x48
+946897: 	private Transform m_TeamGatherPointSpawnPos; // 0x50
+946898: 	private Dictionary<uint, UISprite> m_LuckyDrawBoxMap; // 0x58
+946899: 	private readonly List<uint> m_ExpiredLuckyDrawBoxIDs; // 0x60
+946900: 	private Dictionary<uint, UIHudGeneralConstructionMapItemController> m_generalMapItemTrackMap; // 0x68
+
+--- LINE 1229501 ---
+1229489: 
+1229490: 	[DebuggerHidden]
+1229491: 	// RVA: 0x55A765C Offset: 0x55A765C VA: 0x55A765C Slot: 7
+1229492: 	private object System.Collections.IEnumerator.get_Current() { }
+1229493: }
+1229494: 
+1229495: // Namespace: COW.HUD
+1229496: [AddComponentMenu("")]
+1229497: internal class UIHudVehicleDriverFireController : UIHudVehicleItemButtonController // TypeDefIndex: 32237
+1229498: {
+1229499: 	// Fields
+1229500: 	private UIHudVehicleDriverFireView m_View; // 0xF0
+1229501: 	private Player m_LocalPlayer; // 0xF8
+1229502: 	private JBEPLCLMGNM m_Weapon; // 0x100
+1229503: 	private bool m_Active; // 0x108
+1229504: 	private const int AxisKey = 1;
+1229505: 	private const float ENTER_AIMING_TIME = 0.15;
+1229506: 	private float m_ButtonDownTime; // 0x10C
+1229507: 	private int m_RightBoard; // 0x110
+1229508: 	private float m_BGRangeRadius; // 0x114
+1229509: 	private bool m_Aiming; // 0x118
+1229510: 	private UserControlHandler m_Handler; // 0x120
+1229511: 	private UserControlAxisData m_AxisData; // 0x128
+1229512: 	private Vector3 m_DefaultPos; // 0x130
+1229513: 	private bool m_PendingResetIgnore; // 0x13C
+
+--- LINE 1242223 ---
+1242211: 	private void LateUpdate() { }
+1242212: 
+1242213: 	// RVA: 0x5673F48 Offset: 0x5673F48 VA: 0x5673F48
+1242214: 	public void .ctor() { }
+1242215: }
+1242216: 
+1242217: // Namespace: COW.Graphics
+1242218: public class ParticleEffectInRoomController : MonoBehaviour // TypeDefIndex: 32600
+1242219: {
+1242220: 	// Fields
+1242221: 	private ParticleSystem[] m_ChildrenParticleSystem; // 0x20
+1242222: 	private bool m_ParticleEnable; // 0x28
+1242223: 	private Player m_LocalPlayer; // 0x30
+1242224: 
+1242225: 	// Methods
+1242226: 
+1242227: 	// RVA: 0x5673FDC Offset: 0x5673FDC VA: 0x5673FDC
+1242228: 	private void Start() { }
+1242229: 
+1242230: 	// RVA: 0x56740C0 Offset: 0x56740C0 VA: 0x56740C0
+1242231: 	private void Update() { }
+1242232: 
+1242233: 	// RVA: 0x567435C Offset: 0x567435C VA: 0x567435C
+1242234: 	public void .ctor() { }
+1242235: }

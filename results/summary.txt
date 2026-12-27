@@ -2,6 +2,7 @@ Total dump lines: 2173296
 Total class declarations: 38554
 Matched target classes: 179
 Camera matching lines: 16814
+m_LocalPlayer occurrences: 10
 
 GameFacade: line 360676
 GameFacade: line 360707
