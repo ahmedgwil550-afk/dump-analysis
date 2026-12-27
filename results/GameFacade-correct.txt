@@ -1,0 +1,12 @@
+GAMEFACADE ANALYSIS FROM dump.cs
+Total dump lines: 2173296
+
+GameFacade declaration: line 360676
+GameFacade class range: 360676-360704
+
+CLASS DECLARATION:
+360676: private sealed class GameFacade.<>c__DisplayClass412_0<TRes> // TypeDefIndex: 13529
+360677: {
+
+MATCHED METHODS AND FIELDS:
+No requested names found inside GameFacade.
