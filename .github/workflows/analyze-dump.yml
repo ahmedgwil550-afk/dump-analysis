@@ -35,9 +35,13 @@ jobs:
           import re
           from pathlib import Path
 
+          print("Reading dump.cs...")
+
           text = Path("dump.cs").read_text(
-              encoding="utf-8", errors="replace"
+              encoding="utf-8",
+              errors="replace"
           )
+
           lines = text.splitlines()
 
           targets = {
@@ -51,6 +55,7 @@ jobs:
               "GameFacade",
               "PlayerManager",
               "Room",
+              "AutoPickUpHelper",
           }
 
           class_pattern = re.compile(
@@ -60,9 +65,12 @@ jobs:
           declarations = []
 
           for i, line in enumerate(lines):
-              m = class_pattern.search(line)
-              if m:
-                  declarations.append((i, m.group(1)))
+              match = class_pattern.search(line)
+
+              if match:
+                  declarations.append(
+                      (i, match.group(1))
+                  )
 
           def extract_block(start):
               depth = 0
@@ -80,15 +88,18 @@ jobs:
 
               return lines[start:]
 
+          print("Extracting target classes...")
+
           classes = []
 
-          for index, (start, name) in enumerate(declarations):
-              if name not in targets:
-                  continue
+          for start, name in declarations:
+              if name in targets:
+                  block = extract_block(start)
+                  classes.append(
+                      (name, start + 1, block)
+                  )
 
-              block = extract_block(start)
-              classes.append((name, start + 1, block))
-
+          # 1. Full class definitions
           with open("results/classes.txt", "w") as f:
               for name, line_no, block in classes:
                   f.write(
@@ -96,29 +107,55 @@ jobs:
                       f"CLASS: {name} | LINE: {line_no}\n"
                       f"{'='*70}\n"
                   )
+
                   f.write("\n".join(block) + "\n")
 
+          # 2. Fields and offsets
           with open("results/fields.txt", "w") as f:
               for name, line_no, block in classes:
                   for line in block:
                       if "// Offset:" in line:
-                          f.write(f"[{name}] {line.strip()}\n")
+                          f.write(
+                              f"[{name}] {line.strip()}\n"
+                          )
 
+          # 3. Methods and RVA
           with open("results/methods.txt", "w") as f:
               for name, line_no, block in classes:
                   for k, line in enumerate(block):
                       if "// RVA:" in line:
                           f.write(f"\n[{name}]\n")
                           f.write(line.strip() + "\n")
-                          for next_line in block[k+1:k+4]:
+
+                          for next_line in block[k+1:k+5]:
                               if next_line.strip():
-                                  f.write(next_line.strip() + "\n")
+                                  f.write(
+                                      next_line.strip() + "\n"
+                                  )
                                   break
 
-          # Locate m_LocalPlayer fields and their containing classes
-          with open("results/m_LocalPlayer_classes.txt", "w") as out:
+          # 4. All m_LocalPlayer occurrences
+          with open("results/m_LocalPlayer.txt", "w") as out:
               for i, line in enumerate(lines):
-                  if re.search(r'\bm_LocalPlayer\b|\bm_localPlayer\b', line):
+                  if re.search(
+                      r'\bm_LocalPlayer\b|\bm_localPlayer\b',
+                      line
+                  ):
+                      out.write(
+                          f"LINE {i+1}: {line.strip()}\n"
+                      )
+
+          # 5. Find classes containing m_LocalPlayer
+          with open(
+              "results/m_LocalPlayer_classes.txt", "w"
+          ) as out:
+
+              for i, line in enumerate(lines):
+                  if re.search(
+                      r'\bm_LocalPlayer\b|\bm_localPlayer\b',
+                      line
+                  ):
+
                       owner = "UNKNOWN"
 
                       for start, name in reversed(declarations):
@@ -131,34 +168,120 @@ jobs:
                           f"FIELD: {line.strip()}\n\n"
                       )
 
-          # Search camera and matrix references
-          keywords = re.compile(
+          # 6. Player field references
+          with open(
+              "results/player_references.txt", "w"
+          ) as out:
+
+              for i, line in enumerate(lines):
+                  if re.search(
+                      r'\bPlayer\s+\w+\s*;',
+                      line
+                  ):
+                      out.write(
+                          f"LINE {i+1}: {line.strip()}\n"
+                      )
+
+          # 7. Camera-related references
+          camera_pattern = re.compile(
               r'ViewMatrix|viewMatrix|WorldToScreen|'
-              r'WorldToViewport|FollowCamera|CameraController|'
-              r'\bTransform\b|m_LocalPlayer',
+              r'WorldToViewport|FollowCamera|'
+              r'CameraController|\bTransform\b|'
+              r'TargetCamera|CachedCamera',
               re.IGNORECASE
           )
 
-          with open("results/camera_references.txt", "w") as out:
-              for i, line in enumerate(lines):
-                  if keywords.search(line):
-                      out.write(f"LINE {i+1}: {line.strip()}\n")
+          with open(
+              "results/camera_references.txt", "w"
+          ) as out:
 
-          # Search all Player fields
-          with open("results/player_references.txt", "w") as out:
               for i, line in enumerate(lines):
-                  if re.search(r'\bPlayer\s+\w+\s*;', line):
-                      out.write(f"LINE {i+1}: {line.strip()}\n")
+                  if camera_pattern.search(line):
+                      out.write(
+                          f"LINE {i+1}: {line.strip()}\n"
+                      )
 
+          # 8. Focused Player and AutoPickUpHelper analysis
+          focused_pattern = re.compile(
+              r'Camera|Transform|ViewMatrix|Follow|'
+              r'm_LocalPlayer|m_localPlayer|'
+              r'TargetEntity|TargetCamera|'
+              r'CachedCamera|WorldToScreen',
+              re.IGNORECASE
+          )
+
+          with open(
+              "results/Player_camera_analysis.txt", "w"
+          ) as out:
+
+              for start, name in declarations:
+
+                  if name not in {
+                      "Player",
+                      "AutoPickUpHelper"
+                  }:
+                      continue
+
+                  block = extract_block(start)
+
+                  out.write(
+                      f"\n{'='*60}\n"
+                      f"CLASS: {name} | LINE: {start+1}\n"
+                      f"{'='*60}\n"
+                  )
+
+                  found = False
+
+                  for k, line in enumerate(block):
+
+                      if focused_pattern.search(line):
+                          found = True
+
+                          out.write(
+                              f"\nLINE {start+k+1}: "
+                              f"{line.strip()}\n"
+                          )
+
+                          for n in range(
+                              max(0, k-2),
+                              min(len(block), k+3)
+                          ):
+                              if n != k:
+                                  out.write(
+                                      f"    {block[n].strip()}\n"
+                                  )
+
+                  if not found:
+                      out.write(
+                          "No camera-related members found.\n"
+                      )
+
+          # 9. Summary
           with open("results/summary.txt", "w") as f:
-              f.write(f"Total lines: {len(lines)}\n")
-              f.write(f"Matched classes: {len(classes)}\n\n")
-              for name, line_no, block in classes:
-                  f.write(f"{name}: line {line_no}\n")
 
-          print("Analysis completed.")
+              f.write(
+                  f"Total dump lines: {len(lines)}\n"
+              )
+
+              f.write(
+                  f"Total class declarations: "
+                  f"{len(declarations)}\n"
+              )
+
+              f.write(
+                  f"Matched target classes: "
+                  f"{len(classes)}\n\n"
+              )
+
+              for name, line_no, block in classes:
+                  f.write(
+                      f"{name}: line {line_no}\n"
+                  )
+
+          print("Analysis completed successfully.")
           print(f"Total lines: {len(lines)}")
           print(f"Matched classes: {len(classes)}")
+
           PY
 
           python analyze.py
@@ -169,5 +292,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add results/
-          git commit -m "Analyze IL2CPP dump and extract references" || echo "No changes"
+
+          git commit -m "Analyze IL2CPP dump and extract camera references" || echo "No changes"
+
           git push origin main
