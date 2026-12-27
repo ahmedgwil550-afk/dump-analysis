@@ -35,8 +35,9 @@ jobs:
           import re
           from pathlib import Path
 
-          dump = Path("dump.cs")
-          text = dump.read_text(encoding="utf-8", errors="replace")
+          text = Path("dump.cs").read_text(
+              encoding="utf-8", errors="replace"
+          )
           lines = text.splitlines()
 
           targets = {
@@ -52,42 +53,49 @@ jobs:
               "Room",
           }
 
-          classes = []
           class_pattern = re.compile(
               r'\b(?:class|struct)\s+([A-Za-z_]\w*)'
           )
 
-          i = 0
-          while i < len(lines):
-              match = class_pattern.search(lines[i])
-              if match and match.group(1) in targets:
-                  start = i
-                  brace_count = 0
-                  opened = False
-                  j = i
+          declarations = []
 
-                  while j < len(lines):
-                      brace_count += lines[j].count("{")
-                      brace_count -= lines[j].count("}")
+          for i, line in enumerate(lines):
+              m = class_pattern.search(line)
+              if m:
+                  declarations.append((i, m.group(1)))
 
-                      if "{" in lines[j]:
-                          opened = True
+          def extract_block(start):
+              depth = 0
+              opened = False
 
-                      if opened and brace_count == 0:
-                          break
-                      j += 1
+              for j in range(start, len(lines)):
+                  depth += lines[j].count("{")
+                  depth -= lines[j].count("}")
 
-                  block = lines[start:min(j + 1, len(lines))]
-                  classes.append((match.group(1), start + 1, block))
-                  i = j
+                  if "{" in lines[j]:
+                      opened = True
 
-              i += 1
+                  if opened and depth == 0:
+                      return lines[start:j+1]
+
+              return lines[start:]
+
+          classes = []
+
+          for index, (start, name) in enumerate(declarations):
+              if name not in targets:
+                  continue
+
+              block = extract_block(start)
+              classes.append((name, start + 1, block))
 
           with open("results/classes.txt", "w") as f:
               for name, line_no, block in classes:
-                  f.write(f"\n{'='*70}\n")
-                  f.write(f"CLASS: {name} | LINE: {line_no}\n")
-                  f.write("="*70 + "\n")
+                  f.write(
+                      f"\n{'='*70}\n"
+                      f"CLASS: {name} | LINE: {line_no}\n"
+                      f"{'='*70}\n"
+                  )
                   f.write("\n".join(block) + "\n")
 
           with open("results/fields.txt", "w") as f:
@@ -107,19 +115,50 @@ jobs:
                                   f.write(next_line.strip() + "\n")
                                   break
 
-          with open("results/m_LocalPlayer.txt", "w") as f:
-              for number, line in enumerate(lines, 1):
-                  if "m_LocalPlayer" in line or "m_localPlayer" in line:
-                      f.write(f"LINE {number}: {line.strip()}\n")
+          # Locate m_LocalPlayer fields and their containing classes
+          with open("results/m_LocalPlayer_classes.txt", "w") as out:
+              for i, line in enumerate(lines):
+                  if re.search(r'\bm_LocalPlayer\b|\bm_localPlayer\b', line):
+                      owner = "UNKNOWN"
+
+                      for start, name in reversed(declarations):
+                          if start < i:
+                              owner = name
+                              break
+
+                      out.write(
+                          f"LINE {i+1} | CLASS: {owner}\n"
+                          f"FIELD: {line.strip()}\n\n"
+                      )
+
+          # Search camera and matrix references
+          keywords = re.compile(
+              r'ViewMatrix|viewMatrix|WorldToScreen|'
+              r'WorldToViewport|FollowCamera|CameraController|'
+              r'\bTransform\b|m_LocalPlayer',
+              re.IGNORECASE
+          )
+
+          with open("results/camera_references.txt", "w") as out:
+              for i, line in enumerate(lines):
+                  if keywords.search(line):
+                      out.write(f"LINE {i+1}: {line.strip()}\n")
+
+          # Search all Player fields
+          with open("results/player_references.txt", "w") as out:
+              for i, line in enumerate(lines):
+                  if re.search(r'\bPlayer\s+\w+\s*;', line):
+                      out.write(f"LINE {i+1}: {line.strip()}\n")
 
           with open("results/summary.txt", "w") as f:
-              f.write(f"Total dump lines: {len(lines)}\n")
-              f.write(f"Matched class definitions: {len(classes)}\n\n")
+              f.write(f"Total lines: {len(lines)}\n")
+              f.write(f"Matched classes: {len(classes)}\n\n")
               for name, line_no, block in classes:
                   f.write(f"{name}: line {line_no}\n")
 
           print("Analysis completed.")
-          print(f"Found {len(classes)} matching class definitions.")
+          print(f"Total lines: {len(lines)}")
+          print(f"Matched classes: {len(classes)}")
           PY
 
           python analyze.py
@@ -130,5 +169,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add results/
-          git commit -m "Analyze IL2CPP dump and extract classes" || echo "No changes"
+          git commit -m "Analyze IL2CPP dump and extract references" || echo "No changes"
           git push origin main
