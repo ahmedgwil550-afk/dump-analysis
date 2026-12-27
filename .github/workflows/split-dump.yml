@@ -1,0 +1,48 @@
+
+name: Split dump.cs into parts
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  split:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Download dump.cs from Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download Chatgbt \
+            --repo "${{ github.repository }}" \
+            --pattern "dump.cs" \
+            --dir .
+
+      - name: Split dump.cs into 5MB parts
+        run: |
+          mkdir -p dump_parts
+          split -b 5M \
+            --numeric-suffixes=0 \
+            --suffix-length=3 \
+            dump.cs \
+            dump_parts/dump_part_
+
+          ls -lh dump_parts/
+
+      - name: Upload parts to repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add dump_parts/
+          git commit -m "Split dump.cs into smaller parts" || echo "No changes to commit"
+          git push origin main
