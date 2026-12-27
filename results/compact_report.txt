@@ -1,0 +1,316 @@
+COMPACT CAMERA REPORT
+Total matching lines: 16814
+Total dump lines: 2173296
+
+
+...
+963: public class CameraMove : MonoBehaviour // TypeDefIndex: 37
+964: {
+965: 	// Fields
+966: 	private Transform currentObject; // 0x20
+967: 	public float translateSpeed; // 0x28
+968: 	public float rotateSpeed; // 0x2C
+969: 	public float zoomSpeed; // 0x30
+
+...
+1063: {
+1064: 	// Fields
+1065: 	public FIDHDOHBNGM mColliderType; // 0x10
+1066: 	public Transform mRefMesh; // 0x18
+1067: 	public Transform mRefBone; // 0x20
+1068: 
+1069: 	// Methods
+1070: 
+
+...
+1379: {
+1380: 	// Fields
+1381: 	public List<InGameCutscene> m_CutsceneList; // 0x20
+1382: 	private Transform KeepInSceneRoot; // 0x28
+1383: 	public Action m_CurFinishCallBack; // 0x30
+1384: 	public int m_CurCutsceneIndex; // 0x38
+1385: 
+
+...
+1531: 	public string StationModelResIDName; // 0x28
+1532: 	public GeneralSpawnPoint BuffSpawnPoint; // 0x30
+1533: 	public GeneralSpawnPoint AirDropSpawnPoint; // 0x38
+1534: 	public Transform TrainPoint; // 0x40
+1535: 	public Transform FencePoint; // 0x48
+1536: 
+1537: 	// Methods
+1538: 
+
+...
+1558: 	public Animator TrainAnimator; // 0x20
+1559: 	public Animator EffectAnimator; // 0x28
+1560: 	public List<Renderer> TrainRenderList; // 0x30
+1561: 	public Transform PortalStart; // 0x38
+1562: 	public Transform PortalEnd; // 0x40
+1563: 	public Transform TrainMoveRoot; // 0x48
+1564: 	private List<Material> m_TrainMatList; // 0x50
+1565: 	private int m_Custom_PlaneNormalID; // 0x58
+1566: 	private int m_Custom_PlanePosID; // 0x5C
+
+...
+1666: 	[Header("RankScoreConifg-----------------------------")]
+1667: 	public List<RankScore> RankScoreConifg; // 0x30
+1668: 	[Header("LevelPlayerStartPoints-----------------------------")]
+1669: 	public List<Transform> LevelPlayerStartPoints; // 0x38
+1670: 	[Header("FinishTriggers-----------------------------")]
+1671: 	public List<Collider> FinishTriggers; // 0x40
+1672: 	[Header("KillZones-----------------------------")]
+
+...
+1740: public class BlueTearBox : MonoBehaviour // TypeDefIndex: 71
+1741: {
+1742: 	// Fields
+1743: 	public Transform OpenRoot; // 0x20
+1744: 	public Transform CloseRoot; // 0x28
+1745: 
+1746: 	// Methods
+1747: 
+
+...
+1867: 	private Vector3 m_targetPos; // 0x20
+1868: 	public float minYChange; // 0x2C
+1869: 	public GameObject CupRoot; // 0x30
+1870: 	public Transform RotationRoot; // 0x38
+1871: 	public Transform[] Flags_3_Array; // 0x40
+1872: 	public Transform[] Flags_2_Array; // 0x48
+1873: 	public Camera booyahCamera; // 0x50
+1874: 	public GameObject booyahAnimRoot; // 0x58
+1875: 	private List<uint> m_attachedRess; // 0x60
+
+...
+1900: 	private void ChangeFlags() { }
+1901: 
+1902: 	// RVA: 0x15474F8 Offset: 0x15474F8 VA: 0x15474F8
+1903: 	private void TryAttachLocalPlayerFlagEffect(uint flag, Transform flagRoot) { }
+1904: 
+1905: 	// RVA: 0x1547248 Offset: 0x1547248 VA: 0x1547248
+1906: 	private void ClearFlags() { }
+
+...
+1923: 	// Fields
+1924: 	[HideInInspector]
+1925: 	public int UID; // 0x20
+1926: 	public List<Transform> SpawnPointList; // 0x28
+1927: 	public List<Transform> IceWallPosition; // 0x30
+1928: 
+1929: 	// Methods
+1930: 
+
+...
+2005: public class ReviveCheckPointTrigger : MonoBehaviour // TypeDefIndex: 82
+2006: {
+2007: 	// Fields
+2008: 	public List<Transform> SpawnPointList; // 0x20
+2009: 	public int LevelID; // 0x28
+2010: 
+2011: 	// Methods
+
+...
+2156: {
+2157: 	// Fields
+2158: 	public float DefaultFollowTime; // 0x48
+2159: 	private Transform m_Target; // 0x50
+2160: 	private Vector3 m_StartPoint; // 0x58
+2161: 	private Vector3 m_TurnPoint; // 0x64
+2162: 	private float m_FollowTime; // 0x70
+
+...
+2165: 	// Methods
+2166: 
+2167: 	// RVA: 0x154A1E4 Offset: 0x154A1E4 VA: 0x154A1E4
+2168: 	public static void StartFollowing(Transform owner, Transform target, Vector3 startPoint, Vector3 turnPoint, bool isUseDefaultTime = True, float followTime = 0.5) { }
+2169: 
+2170: 	// RVA: 0x154A404 Offset: 0x154A404 VA: 0x154A404
+2171: 	public void StartFollow(Transform target, Vector3 startPoint, Vector3 turnPoint, float followTime) { }
+2172: 
+2173: 	// RVA: 0x154A48C Offset: 0x154A48C VA: 0x154A48C
+2174: 	private void Update() { }
+
+...
+2195: public class BloodmoonGPCircleData // TypeDefIndex: 93
+2196: {
+2197: 	// Fields
+2198: 	public Transform Center; // 0x10
+2199: 	public float TriggerRadius; // 0x18
+2200: 	public float FadeLerpDistance; // 0x1C
+2201: 	public int Weight; // 0x20
+2202: 	public List<Transform> TotemPositions; // 0x28
+2203: 
+2204: 	// Methods
+2205: 
+
+...
+2272: 	// Fields
+2273: 	private int <>1__state; // 0x10
+2274: 	private object <>2__current; // 0x18
+2275: 	public Transform door; // 0x20
+2276: 	public Vector3 startPos; // 0x28
+2277: 	public Vector3 endPos; // 0x34
+2278: 	public float totalTime; // 0x40
+
+...
+2314: public class CabinWaiting : MonoBehaviour // TypeDefIndex: 101
+2315: {
+2316: 	// Fields
+2317: 	public Transform leftDoor; // 0x20
+2318: 	public Transform rightDoor; // 0x28
+2319: 	public List<GameObject> lightList; // 0x30
+2320: 	public Transform cloudEffectParent; // 0x38
+2321: 	public Transform openDoorPos; // 0x40
+2322: 	public Transform effectParent; // 0x48
+2323: 	public GameObject doorLightGreen; // 0x50
+2324: 	public GameObject doorLightRed; // 0x58
+2325: 	public GameObject doorLightRedAlarm; // 0x60
+2326: 	public string StrTrainResID; // 0x68
+2327: 	public Vector3 CabinPostion; // 0x70
+2328: 	public Vector3 TargetFlyPostion; // 0x7C
+2329: 	public Transform SuperEmotePosition1; // 0x88
+2330: 	public Transform SuperEmotePosition2; // 0x90
+2331: 	public bool IsSpecialCabin; // 0x98
+2332: 	private bool hasOpenDoor; // 0x99
+2333: 	private bool[] lightOpenFlag; // 0xA0
+
+...
+2358: 
+2359: 	[IteratorStateMachine(typeof(CabinWaiting.<DoorOpen>d__28))]
+2360: 	// RVA: 0x154B758 Offset: 0x154B758 VA: 0x154B758
+2361: 	private IEnumerator DoorOpen(Transform door, Vector3 startPos, Vector3 endPos, float totalTime, bool needOpenDoorOverEffect) { }
+2362: 
+2363: 	// RVA: 0x154B2D8 Offset: 0x154B2D8 VA: 0x154B2D8
+2364: 	public void PlayLightAnim(int remainTimeIndex) { }
+
+...
+2388: 	public float HitFlySpeedXZ; // 0x2C
+2389: 	public float HitFlySpeedY; // 0x30
+2390: 	public float HitFlyTime; // 0x34
+2391: 	private Transform m_CachedTransform; // 0x38
+2392: 	private float m_lastHitFlyTime; // 0x40
+2393: 
+2394: 	// Methods
+
+...
+2417: 	public float HitFlySpeedXZ; // 0x20
+2418: 	public float HitFlySpeedY; // 0x24
+2419: 	public float HitFlyTime; // 0x28
+2420: 	private Transform m_CachedTransform; // 0x30
+2421: 	private Vector3 m_LastTickPos; // 0x38
+2422: 	private Vector3 m_CurTickMoveDir; // 0x44
+2423: 
+
+...
+2533: public class DarkCircleData // TypeDefIndex: 107
+2534: {
+2535: 	// Fields
+2536: 	public Transform Center; // 0x10
+2537: 	public int ZoneRadius; // 0x18
+2538: 	public int Weight; // 0x1C
+2539: 	public uint ZoneFadeDist; // 0x20
+
+...
+2566: 	// Fields
+2567: 	public uint AIType; // 0x20
+2568: 	public uint AIGroup; // 0x24
+2569: 	public Transform AISpawnPoint; // 0x28
+2570: 	public Transform PlayerSpawnPoint; // 0x30
+2571: 	public Transform SafeZoneCenter; // 0x38
+2572: 	public float SafeZoneRadius; // 0x40
+2573: 	[HideInInspector]
+2574: 	public float m_Theta; // 0x44
+
+...
+2601: {
+2602: 	// Fields
+2603: 	public int TeamIndex; // 0x20
+2604: 	public Transform[] EnergyStoneBoxList; // 0x28
+2605: 
+2606: 	// Methods
+2607: 
+
+...
+2627: 	private HMGPJFPFGNN m_FollowPlayerID; // 0x28
+2628: 	private ResourceID m_ResID; // 0x40
+2629: 	private bool m_IsDestroy; // 0x44
+2630: 	private Transform m_CachTransform; // 0x48
+2631: 	private ResourceID m_PickEffectResID; // 0x50
+2632: 	private ResourceID m_PickSoundResID; // 0x54
+2633: 
+
+...
+2971: 	// Fields
+2972: 	[HideInInspector]
+2973: 	public int UID; // 0x20
+2974: 	public List<Transform> SpawnPointList; // 0x28
+2975: 	public List<Transform> BlackHolePosition; // 0x30
+2976: 	public List<Transform> IceWallPosition; // 0x38
+2977: 
+2978: 	// Methods
+2979: 
+
+...
+3110: 	public LevelEnergyDeviceCrystalSpawnPoint[] CrystalSpawnPoints; // 0x28
+3111: 	public LevelEnergyDeviceBatterySpawnPoint[] BatterySpawnPoints; // 0x30
+3112: 	public LevelEnergyDeviceShelterSpawnPoint[] ShelterSpawnPoints; // 0x38
+3113: 	public Transform[] ReviveBoxSpawnPoints; // 0x40
+3114: 	public Transform BindTeamGatherTrans; // 0x48
+3115: 
+3116: 	// Methods
+3117: 
+
+...
+3196: 	public string EventLogClickType; // 0x40
+3197: 	public string SoundId; // 0x48
+3198: 	public string EffectId; // 0x50
+3199: 	public Transform EffectObject; // 0x58
+3200: 	public float EffectShowTime; // 0x60
+3201: 	public bool IsCoverDefaultSound; // 0x64
+3202: 	private Camera PhotoCamera; // 0x68
+
+...
+3360: 	public int UID; // 0x20
+3361: 	public int ZoneID; // 0x24
+3362: 	public int MaxTeamPlayerCount; // 0x28
+3363: 	public List<Transform> Team0SpawnPoints; // 0x30
+3364: 	public List<Transform> Team1SpawnPoints; // 0x38
+3365: 	public List<Transform> IceWallPositions; // 0x40
+3366: 	public List<Transform> SpawnFenceNames; // 0x48
+3367: 	public Transform BattleSceneTrigger; // 0x50
+3368: 	public Transform BattleSceneFence; // 0x58
+3369: 
+3370: 	// Methods
+3371: 
+
+...
+3378: {
+3379: 	// Fields
+3380: 	[SerializeField]
+3381: 	private Transform m_ItemIconRoot; // 0x20
+3382: 	private uint m_BubbleUID; // 0x28
+3383: 	private uint m_ItemIconVfxUID; // 0x2C
+3384: 	private uint m_PendingItemIDForIcon; // 0x30
+
+...
+3525: public class PrefabLocalRefPoint : MonoBehaviour // TypeDefIndex: 154
+3526: {
+3527: 	// Fields
+3528: 	public Transform m_RefPositionTrans; // 0x20
+3529: 	public Transform[] m_SubPointTrans; // 0x28
+3530: 	private float radius; // 0x30
+3531: 	public bool DrawCurrentPos; // 0x34
+3532: 
+
+...
+3565: {
+3566: 	// Fields
+3567: 	public int PathGroupId; // 0x20
+3568: 	public List<Transform> PathNaviSpots; // 0x28
+3569: 
+3570: 	// Methods
+3571: 
+
+...
+3588: 	// Methods
