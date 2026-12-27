@@ -2515,6 +2515,230 @@ public void .ctor() { }
 // RVA: 0x5DE0B48 Offset: 0x5DE0B48 VA: 0x5DE0B48
 private static void .cctor() { }
 
+[AutoPickUpHelper]
+// RVA: 0x6A1E9F0 Offset: 0x6A1E9F0 VA: 0x6A1E9F0
+private static void .cctor() { }
+
+[AutoPickUpHelper]
+// RVA: 0x6A1EA54 Offset: 0x6A1EA54 VA: 0x6A1EA54
+public void .ctor() { }
+
+[AutoPickUpHelper]
+// RVA: 0x6A1EA5C Offset: 0x6A1EA5C VA: 0x6A1EA5C
+internal uint <.ctor>b__23_0(string s) { }
+
+[AutoPickUpHelper]
+// RVA: 0x6A1EA68 Offset: 0x6A1EA68 VA: 0x6A1EA68
+public void .ctor() { }
+
+[AutoPickUpHelper]
+// RVA: 0x6A1EA70 Offset: 0x6A1EA70 VA: 0x6A1EA70
+internal void <FreezeAutoPickup>b__0() { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FB2F4 Offset: 0x68FB2F4 VA: 0x68FB2F4
+private AACOHFNEAJJ get_m_InventoryManager() { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FB460 Offset: 0x68FB460 VA: 0x68FB460
+public void .ctor() { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FB8B8 Offset: 0x68FB8B8 VA: 0x68FB8B8
+public void StartAutoPickup() { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FC2F0 Offset: 0x68FC2F0 VA: 0x68FC2F0
+private void DoPickupCache() { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FC8C8 Offset: 0x68FC8C8 VA: 0x68FC8C8
+public Dictionary<int, Dictionary<uint, AutoPickupConfigData>> get_ItemIDToDataDict() { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FC974 Offset: 0x68FC974 VA: 0x68FC974
+public static void SetAutoPickupSwitch(bool isOn) { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FCA20 Offset: 0x68FCA20 VA: 0x68FCA20
+public static void SetAutoPickupPaused(bool isPaused) { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FCB98 Offset: 0x68FCB98 VA: 0x68FCB98
+public void StopAutoPickup(bool changedBySetting = False) { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FD5DC Offset: 0x68FD5DC VA: 0x68FD5DC
+public static void ResetAutoPickUpTemporaryTypeOpenState() { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FDB04 Offset: 0x68FDB04 VA: 0x68FDB04
+private void DoAutoPickUp() { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FC6A8 Offset: 0x68FC6A8 VA: 0x68FC6A8
+private void SortAutoPickQueue() { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FDF74 Offset: 0x68FDF74 VA: 0x68FDF74
+private int SortAutoPickByCapcity(BJIJPAFGAEG pickUp) { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FE0C8 Offset: 0x68FE0C8 VA: 0x68FE0C8
+public void SetPickUpList(List<BJIJPAFGAEG> pickupList) { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FCD4C Offset: 0x68FCD4C VA: 0x68FCD4C
+public void RefreshAutoPickUpList() { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FE1A4 Offset: 0x68FE1A4 VA: 0x68FE1A4
+public bool GetAutoPickupState(BJIJPAFGAEG pickup) { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FE708 Offset: 0x68FE708 VA: 0x68FE708
+public static void LoadAutopickupTemporaryCloseData() { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FEAE8 Offset: 0x68FEAE8 VA: 0x68FEAE8
+private void TryAddAutopickupTemporaryCloseData(int type) { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FEC40 Offset: 0x68FEC40 VA: 0x68FEC40
+public void FreezeAutoPickup(uint itemID) { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FF018 Offset: 0x68FF018 VA: 0x68FF018
+public void FreezeAutoPickupAttachmentEquipment(uint itemID) { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FE5DC Offset: 0x68FE5DC VA: 0x68FE5DC
+private bool IsAttachmentEquipFreeze(uint itemID) { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FBB6C Offset: 0x68FBB6C VA: 0x68FBB6C
+public static bool EnableAutoPickupFunction() { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FF214 Offset: 0x68FF214 VA: 0x68FF214
+public static bool CSPhaseForbidAutoPickup() { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FE48C Offset: 0x68FE48C VA: 0x68FE48C
+public void SortPickupList(List<BJIJPAFGAEG> pickUps) { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FF480 Offset: 0x68FF480 VA: 0x68FF480
+public int AutoPickupSort(BJIJPAFGAEG x, BJIJPAFGAEG y) { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FF9C8 Offset: 0x68FF9C8 VA: 0x68FF9C8
+public int AutoPickupSortHippoCrisis(BJIJPAFGAEG x, BJIJPAFGAEG y) { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FFB0C Offset: 0x68FFB0C VA: 0x68FFB0C
+public void SortNotAutoPickupList(List<BJIJPAFGAEG> pickUps) { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FFC80 Offset: 0x68FFC80 VA: 0x68FFC80
+public int AutoNotAutoPickupSort(BJIJPAFGAEG x, BJIJPAFGAEG y) { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FFD94 Offset: 0x68FFD94 VA: 0x68FFD94
+public static List<AutoPickupConfigData> GetAutoPickUpConfigDataList() { }
+
+[AutoPickUpHelper]
+// RVA: 0x6900100 Offset: 0x6900100 VA: 0x6900100
+public static List<AutoPickupConfigData> GetSettingTypeAutoPickupItemList(int type, bool filter = False, bool available = True) { }
+
+[AutoPickUpHelper]
+// RVA: 0x69005D4 Offset: 0x69005D4 VA: 0x69005D4
+public static List<AutoPickupConfigData> GetAllAutoPickupItemListBySettingType(int type) { }
+
+[AutoPickUpHelper]
+// RVA: 0x69009F4 Offset: 0x69009F4 VA: 0x69009F4
+public static AutoPickupConfigData GetPickupSpeedConfig() { }
+
+[AutoPickUpHelper]
+// RVA: 0x6900BB8 Offset: 0x6900BB8 VA: 0x6900BB8
+public static List<AutoPickupConfigData> GetPrioritySortedItemListWithSettingType(int type) { }
+
+[AutoPickUpHelper]
+// RVA: 0x6900F84 Offset: 0x6900F84 VA: 0x6900F84
+public static AutoPickupConfigData GetAutoPickupItemWithID(int id) { }
+
+[AutoPickUpHelper]
+// RVA: 0x69010F0 Offset: 0x69010F0 VA: 0x69010F0
+public static void ResetAllAutoPickupItemPreferenceWithType(int type) { }
+
+[AutoPickUpHelper]
+// RVA: 0x69014DC Offset: 0x69014DC VA: 0x69014DC
+public static void CreateAutoPickupItemDictAndOrderList() { }
+
+[AutoPickUpHelper]
+// RVA: 0x6901EF0 Offset: 0x6901EF0 VA: 0x6901EF0
+public static void CreateAutoPickupTypeMapping() { }
+
+[AutoPickUpHelper]
+// RVA: 0x6902324 Offset: 0x6902324 VA: 0x6902324
+public static void SetAutoPickupItemActive(AutoPickupConfigData configData, bool active) { }
+
+[AutoPickUpHelper]
+// RVA: 0x6902694 Offset: 0x6902694 VA: 0x6902694
+private static void InsertParentAutoPickupItemPriority(AutoPickupConfigData sourceConfig, AutoPickupConfigData targetConfig, bool up) { }
+
+[AutoPickUpHelper]
+// RVA: 0x6902DE8 Offset: 0x6902DE8 VA: 0x6902DE8
+private static void InsertChildAutoPickupItemPriority(AutoPickupConfigData sourceConfig, AutoPickupConfigData targetConfig, bool up) { }
+
+[AutoPickUpHelper]
+// RVA: 0x690297C Offset: 0x690297C VA: 0x690297C
+private static int InsertPriorityUpOrDown(int targetOrder, int sourceOrder, List<AutoPickupConfigData> sortedList, bool up) { }
+
+[AutoPickUpHelper]
+// RVA: 0x69031BC Offset: 0x69031BC VA: 0x69031BC
+public static void InsertActiveAutoPickupItemPriority(int sourceId, int targetId, bool up) { }
+
+[AutoPickUpHelper]
+// RVA: 0x6903484 Offset: 0x6903484 VA: 0x6903484
+public static int GetAutoPickupSettingTypeWithGameMode(uint gameMode) { }
+
+[AutoPickUpHelper]
+// RVA: 0x68FBE74 Offset: 0x68FBE74 VA: 0x68FBE74
+public static AutoPickupConfigData GetAutoPickupSettingByType(int itemType, int itemSubType, uint itemID = 0) { }
+
+[AutoPickUpHelper]
+// RVA: 0x6903560 Offset: 0x6903560 VA: 0x6903560
+public static bool InitAutoPickUpKeyMap(bool forceRefresh = False) { }
+
+[AutoPickUpHelper]
+// RVA: 0x69037B8 Offset: 0x69037B8 VA: 0x69037B8
+public static void UploadUserSetting(SettingDetail request) { }
+
+[AutoPickUpHelper]
+// RVA: 0x6903A80 Offset: 0x6903A80 VA: 0x6903A80
+private static void DownloadUserSettingV0(SettingDetail result) { }
+
+[AutoPickUpHelper]
+// RVA: 0x6903D58 Offset: 0x6903D58 VA: 0x6903D58
+private static void DownloadUserSettingV1(SettingDetail result) { }
+
+[AutoPickUpHelper]
+// RVA: 0x6904264 Offset: 0x6904264 VA: 0x6904264
+public static void DownloadUserSetting(SettingDetail result) { }
+
+[AutoPickUpHelper]
+// RVA: 0x6904358 Offset: 0x6904358 VA: 0x6904358
+public static EAutoPickup GetTransferAutoPickupSystemStatus(int statusFromCloud) { }
+
+[AutoPickUpHelper]
+// RVA: 0x69044EC Offset: 0x69044EC VA: 0x69044EC
+private static void .cctor() { }
+
+[AutoPickUpHelper]
+// RVA: 0x6904840 Offset: 0x6904840 VA: 0x6904840
+private int <SortAutoPickQueue>b__34_0(BJIJPAFGAEG a, BJIJPAFGAEG b) { }
+
 [Player]
 // RVA: 0x5D04A14 Offset: 0x5D04A14 VA: 0x5D04A14
 public void .ctor() { }

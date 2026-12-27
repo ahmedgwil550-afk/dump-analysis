@@ -1,8 +1,12 @@
-Total lines: 2173296
-Matched classes: 176
+Total dump lines: 2173296
+Total class declarations: 38554
+Matched target classes: 179
 
 GameFacade: line 360676
 GameFacade: line 360707
+AutoPickUpHelper: line 376575
+AutoPickUpHelper: line 376595
+AutoPickUpHelper: line 376610
 Player: line 1297468
 Player: line 1297484
 Player: line 1297496

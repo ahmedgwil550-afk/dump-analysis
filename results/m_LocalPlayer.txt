@@ -1,64 +1,10 @@
-LINE 4075: private List<int> m_LocalPlayerInRescureTrapIDs; // 0x18
-LINE 367612: private Dictionary<HMGPJFPFGNN, UIHudLeaderBoardTitleController> m_LocalPlayerLeaderBoardTitleDict; // 0x3A0
-LINE 367835: private bool m_LocalPlayerAdded; // 0xA48
-LINE 368014: private uint m_LocalPlayerTeamGoalCurSelectId; // 0xF28
-LINE 368026: private UIHudCSEnemyMarkController m_LocalPlayerEnemyMarkCtrl; // 0xF60
-LINE 368028: private UIHudCSRoundMVPController m_LocalPlayerCSRoundMVPCtrl; // 0xF70
-LINE 368031: private UIHudSeafoodGlassBridgeBuffController m_LocalPlayerSeafoodGlassBridgeBuffCtrl; // 0xF98
-LINE 368075: private UIHudLocalPlayerMarkPointController m_localPlayerBeMarkPoint; // 0x10C0
-LINE 368076: private UIHudLocalPlayerMarkPointController m_localPlayerAdminAbuseWantedPoint; // 0x10C8
 LINE 376620: private Player m_LocalPlayer; // 0x38
-LINE 416475: private string m_LocalPlayerUserID; // 0x58
-LINE 423340: private static string m_LocalPlayerUserID; // 0xE8
 LINE 426019: private Player m_LocalPlayer; // 0xB0
-LINE 502704: private uint m_LocalPlayerID; // 0xA8
-LINE 503297: private uint m_LocalPlayerID; // 0x100
-LINE 504529: private uint m_LocalPlayerID; // 0xF0
-LINE 513255: private int m_LocalPlayerTeamId; // 0xC4
-LINE 515965: private bool m_LocalPlayerAdded; // 0xC8
-LINE 515966: private int m_LocalPlayerTeamId; // 0xCC
-LINE 516190: private int m_LocalPlayerTeamId; // 0xDC
-LINE 516377: private ulong m_LocalPlayerId; // 0x68
-LINE 518101: private bool m_LocalPlayerWin; // 0xCA
-LINE 587060: private bool m_LocalPlayerWin; // 0xC1
-LINE 599902: private ulong m_localPlayerID; // 0x478
-LINE 602594: protected int m_LocalPlayerItemIndex; // 0x4A8
-LINE 604005: protected int m_LocalPlayerItemIndex; // 0x4A8
-LINE 609916: private UIHudMapPlayerArrowScoutDrivingView m_LocalPlayerScoutDriving; // 0xA90
-LINE 632618: private int m_LocalPlayerItemIndex; // 0xE0
-LINE 655752: protected int m_LocalPlayerTeamId; // 0x0
-LINE 656916: protected int m_LocalPlayerTeamId; // 0x0
-LINE 699893: private uint m_LocalPlayerShowHCWeaponID; // 0xCC
-LINE 699894: private GameObject m_LocalPlayerShowHCWeaponObj; // 0xD0
-LINE 699895: private GameObject m_LocalPlayerShowHCBoxObj; // 0xD8
-LINE 775048: private UserControlHandler m_LocalPlayerUserControlHandler; // 0xE8
 LINE 785574: private Player m_localPlayer; // 0xC0
 LINE 785640: private Player m_localPlayer; // 0xC8
 LINE 785729: private Player m_localPlayer; // 0xB8
-LINE 786019: protected T m_LocalPlayerItemCtrl; // 0x0
-LINE 786020: protected T m_LocalPlayerItemCtrlInGrid; // 0x0
 LINE 786405: private Player m_LocalPlayer; // 0xB0
-LINE 822132: protected T m_LocalPlayerItemCtrl; // 0x0
-LINE 822133: protected T m_LocalPlayerItemCtrlInGrid; // 0x0
 LINE 946572: private Player m_LocalPlayer; // 0x18
 LINE 946888: private Player m_LocalPlayer; // 0x10
-LINE 982375: private AreaLeaderboardSettingDesc m_LocalPlayerSettingDesc; // 0x60
-LINE 1023875: private Dictionary<int, LeaderBoardInfo> m_LocalPlayerInfos; // 0x60
-LINE 1023876: private Dictionary<uint, LeaderBoardInfo> m_LocalPlayerInfos_V2; // 0x68
-LINE 1023913: private ClanLeaderboardSettingsDesc m_LocalPlayerSettingClanLeaderBoardDesc; // 0x158
-LINE 1034607: private EPPlayerInfo m_LocalPlayerElitePassInfo; // 0xD0
-LINE 1034764: private int m_LocalPlayerKillCount; // 0x33C
-LINE 1034765: private int m_LocalPlayerDeathCount; // 0x340
-LINE 1034777: private UIModelMatch.PlayerDeadInfo m_LocalPlayerDeadInfoData; // 0x378
-LINE 1034822: private int m_LocalPlayerArmsLevel; // 0x474
-LINE 1068446: private UGCLogicEntity m_LocalPlayerEntity; // 0x68
-LINE 1071846: private WeaponPowerLeaderboardSettingsDesc m_LocalPlayerSettingDesc; // 0x90
-LINE 1082922: private bool m_LocalPlayerAdded; // 0x4A2
-LINE 1087791: private bool m_LocalPlayerAdded; // 0xC8
-LINE 1087792: private int m_LocalPlayerTeamId; // 0xCC
-LINE 1226858: private UIHudMinimapController.PlayerSpriteCtrl m_localPlayerSpriteCtrl; // 0xC8
 LINE 1229501: private Player m_LocalPlayer; // 0xF8
 LINE 1242223: private Player m_LocalPlayer; // 0x30
-LINE 1247217: private GameObject m_LocalPlayerCircleEffect; // 0x4C0
-LINE 1276856: private bool m_LocalPlayerAimNeedHighlight; // 0x34
-LINE 1302395: public static Player.LJHFPAPOOIN m_LocalPlayerHitEvt; // 0x98

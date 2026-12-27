@@ -1,0 +1,3047 @@
+
+============================================================
+CLASS: AutoPickUpHelper | LINE: 376575
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: AutoPickUpHelper | LINE: 376595
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: AutoPickUpHelper | LINE: 376610
+============================================================
+
+LINE 376620: private Player m_LocalPlayer; // 0x38
+    private static bool pauseAutoPickup; // 0x0
+    private static bool m_AutoPickupSwitch; // 0x1
+    public BountyPickupStatus m_BountyStatus; // 0x40
+    private static List<AutoPickupConfigData> m_AutoPickConfigList; // 0x8
+
+============================================================
+CLASS: Player | LINE: 1297468
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297484
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297496
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297510
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297529
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297542
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297558
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297587
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297600
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297614
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297627
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297641
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297655
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297677
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297695
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297725
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297743
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297759
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297776
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297793
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297812
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297828
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297847
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297869
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297887
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297905
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297923
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297942
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297960
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297978
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1297996
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298011
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298026
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298042
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298073
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298089
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298105
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298137
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298153
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298168
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298184
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298201
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298217
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298235
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298256
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298323
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298353
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298423
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298457
+============================================================
+
+LINE 1298461: public Transform PFBJBHLFOBM; // 0x18
+    // Fields
+    public BoneNameRef NJHFJFLONEJ; // 0x10
+    public Vector3 NCFPCBBCKPC; // 0x20
+    public Quaternion FDOGEBEKMNC; // 0x2C
+
+============================================================
+CLASS: Player | LINE: 1298505
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298545
+============================================================
+
+LINE 1298550: public Camera BJFAMDMLLFO; // 0x20
+    public Material EBBPDONAHCG; // 0x10
+    public CommandBuffer FIDMEBPIMBF; // 0x18
+    public JDKPNDFPAPC GPNBPDDBPFE; // 0x28
+    public CameraEvent EPJFBPNFEHJ; // 0x2C
+
+LINE 1298552: public CameraEvent EPJFBPNFEHJ; // 0x2C
+    public Camera BJFAMDMLLFO; // 0x20
+    public JDKPNDFPAPC GPNBPDDBPFE; // 0x28
+    public float PABIAABPEIG; // 0x30
+    public float OJOBACEALGA; // 0x34
+
+============================================================
+CLASS: Player | LINE: 1298567
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298597
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298648
+============================================================
+
+LINE 1298648: public class Player.AvatarTransformer : MonoBehaviour // TypeDefIndex: 33960
+    {
+    // Fields
+
+LINE 1298655: public AvatarTransformData transformData; // 0x40
+    public AvatarEffect rawAvateaEffect; // 0x30
+    public PlayerAudioComponent rawAudioComponent; // 0x38
+    private Renderer[] FJACJKDAFAH; // 0x48
+    private Animator[] AMPJKMCNPPB; // 0x50
+
+LINE 1298689: |-Player.AvatarTransformer.NJCBMNPEDOF<object>
+    |
+    |-RVA: 0x7A02150 Offset: 0x7A02150 VA: 0x7A02150
+    |
+    |-RVA: 0x7A02254 Offset: 0x7A02254 VA: 0x7A02254
+
+LINE 1298692: |-Player.AvatarTransformer.NJCBMNPEDOF<__Il2CppFullySharedGenericType>
+    |
+    |-RVA: 0x7A02254 Offset: 0x7A02254 VA: 0x7A02254
+    */
+    
+
+LINE 1298738: public void MakeAllTransformEffectVisible(bool GCDNEOOIDCF) { }
+    
+    // RVA: 0x5D0AFE0 Offset: 0x5D0AFE0 VA: 0x5D0AFE0
+    
+    // RVA: 0x5D0B228 Offset: 0x5D0B228 VA: 0x5D0B228
+
+============================================================
+CLASS: Player | LINE: 1298751
+============================================================
+
+LINE 1298751: public class Player.ADMNGLOGIDL : ITransformNode // TypeDefIndex: 33961
+    {
+    // Fields
+
+LINE 1298755: private Transform <HPPOGHMAJMN>k__BackingField; // 0x10
+    // Fields
+    [CompilerGenerated]
+    private List<Transform> IMHLELEJFHA; // 0x18
+    
+
+LINE 1298756: private List<Transform> IMHLELEJFHA; // 0x18
+    [CompilerGenerated]
+    private Transform <HPPOGHMAJMN>k__BackingField; // 0x10
+    
+    // Properties
+
+LINE 1298759: public Transform CPJIBNMJADJ { get; set; }
+    
+    // Properties
+    
+    // Methods
+
+LINE 1298765: public Transform get_transform() { }
+    [CompilerGenerated]
+    // RVA: 0x5D0B8D8 Offset: 0x5D0B8D8 VA: 0x5D0B8D8 Slot: 4
+    
+    [CompilerGenerated]
+
+LINE 1298769: public void CEINMPPELOI(Transform JMBIHKHIHFF) { }
+    [CompilerGenerated]
+    // RVA: 0x5D0B8E0 Offset: 0x5D0B8E0 VA: 0x5D0B8E0
+    
+    // RVA: 0x5D0B8E8 Offset: 0x5D0B8E8 VA: 0x5D0B8E8
+
+LINE 1298778: public void EOBJIAJJLNL(Transform HDADBNFAALP) { }
+    
+    // RVA: 0x5D0BC28 Offset: 0x5D0BC28 VA: 0x5D0BC28
+    
+    // RVA: 0x5D0C07C Offset: 0x5D0C07C VA: 0x5D0C07C
+
+============================================================
+CLASS: Player | LINE: 1298785
+============================================================
+
+LINE 1298789: private static List<Transform> POKKJEGJBJM; // 0x8
+    // Fields
+    private static List<string> KJMJFMOBGHI; // 0x0
+    private Dictionary<string, Player.ADMNGLOGIDL> OBLMHDPLIMA; // 0x10
+    private Transform OCJJBCMJDIM; // 0x18
+
+LINE 1298791: private Transform OCJJBCMJDIM; // 0x18
+    private static List<Transform> POKKJEGJBJM; // 0x8
+    private Dictionary<string, Player.ADMNGLOGIDL> OBLMHDPLIMA; // 0x10
+    private Player.ADMNGLOGIDL DEHOFGMFAJG; // 0x20
+    private bool KIOGOMHMANL; // 0x28
+
+LINE 1298798: public void BNADPKBHBPA(Transform LPBMCDHLCGI) { }
+    
+    // RVA: 0x5D0C084 Offset: 0x5D0C084 VA: 0x5D0C084
+    
+    [IDTag(0)]
+
+LINE 1298813: public void HBBANGHAGCP(Transform DKJAJJCLMFL) { }
+    
+    // RVA: 0x5D0D2B0 Offset: 0x5D0D2B0 VA: 0x5D0D2B0
+    
+    // RVA: 0x5D0D580 Offset: 0x5D0D580 VA: 0x5D0D580
+
+============================================================
+CLASS: Player | LINE: 1298829
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298858
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298882
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298890
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298912
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298955
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298976
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298986
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1298996
+============================================================
+
+LINE 1299000: public Camera BJFAMDMLLFO; // 0x18
+    // Fields
+    public Ray EPJHDJPBMKI; // 0x0
+    public uint GGKNGJLKIOH; // 0x20
+    public float LFEPHKHPDGO; // 0x24
+
+============================================================
+CLASS: Player | LINE: 1299011
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1299025
+============================================================
+
+LINE 1299035: public Transform ILBFNGAAAGC; // 0x40
+    public string IINEOJHAEMH; // 0x30
+    public int DPDDKJAFBNK; // 0x38
+    public bool FECFGIHGLJH; // 0x48
+    public bool OANFKKIFGJM; // 0x49
+
+============================================================
+CLASS: Player | LINE: 1299047
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1299060
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1299081
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1299254
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1299407
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1299421
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1299536
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1299549
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1299579
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1299643
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1299736
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1299820
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1299844
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1299874
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1299904
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1299949
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1299976
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300012
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300054
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300114
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300126
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300150
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300174
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300198
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300237
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300267
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300318
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300360
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300384
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300411
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300426
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300441
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300459
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300477
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300506
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300536
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300552
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300609
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300634
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300678
+============================================================
+
+LINE 1300682: public ITransformNode HILILDJEPAL; // 0x18
+    // Fields
+    public Player GNOIJAKDDPN; // 0x10
+    
+    // Methods
+
+============================================================
+CLASS: Player | LINE: 1300749
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300767
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300788
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300806
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300823
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300840
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300857
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300875
+============================================================
+
+LINE 1300878: public TransformData BAEEFHFKOJL; // 0x10
+    {
+    // Fields
+    public Player GNOIJAKDDPN; // 0x18
+    public ResourceID MCDPKMKIMGO; // 0x20
+
+============================================================
+CLASS: Player | LINE: 1300896
+============================================================
+
+LINE 1300899: public TransformData BAEEFHFKOJL; // 0x10
+    {
+    // Fields
+    public Player GNOIJAKDDPN; // 0x18
+    public ResourceID MCDPKMKIMGO; // 0x20
+
+============================================================
+CLASS: Player | LINE: 1300917
+============================================================
+
+LINE 1300920: public TransformData BAEEFHFKOJL; // 0x10
+    {
+    // Fields
+    public Player GNOIJAKDDPN; // 0x18
+    public ResourceID MCDPKMKIMGO; // 0x20
+
+============================================================
+CLASS: Player | LINE: 1300938
+============================================================
+
+LINE 1300942: public AvatarTransformData HKIGNLKOEOB; // 0x18
+    // Fields
+    public Player GNOIJAKDDPN; // 0x10
+    
+    // Methods
+
+============================================================
+CLASS: Player | LINE: 1300955
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300972
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1300992
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301008
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301027
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301045
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301063
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301082
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301101
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301120
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301143
+============================================================
+
+LINE 1301147: public Camera PDELAEGKADJ; // 0x18
+    // Fields
+    public Player GNOIJAKDDPN; // 0x10
+    
+    // Methods
+
+============================================================
+CLASS: Player | LINE: 1301160
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301182
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301200
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301217
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301237
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301254
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301271
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301292
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301310
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301328
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301345
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301362
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301378
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301396
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301436
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301476
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301515
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301554
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301593
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301634
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301674
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301718
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301757
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301796
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301837
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301878
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301917
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301957
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1301997
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1302040
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1302080
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1302119
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1302158
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1302197
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1302239
+============================================================
+No camera-related members found.
+
+============================================================
+CLASS: Player | LINE: 1302278
+============================================================
+
+LINE 1302395: public static Player.LJHFPAPOOIN m_LocalPlayerHitEvt; // 0x98
+    public static Player.EMJGIBCJLOF HudPlayerSkillPassiveCDAnimEvt; // 0x88
+    public static Player.LDKKKGOJCMB HudPetSkillCDAnimEvt; // 0x90
+    public static Player.AHOBOJNHDEB m_LPickupAreaEvt; // 0xA0
+    public static Player.DHABMIBMENJ m_PickupAreaEvt; // 0xA8
+
+LINE 1302480: public Transform MainCameraTransform; // 0x460
+    private ResourceID CBBMHLKGDLC; // 0x454
+    private bool CODLPGOKPKO; // 0x458
+    private Player.PPEBAKCDIGC OJLJBBPAOEJ; // 0x468
+    private uint GELBAEMDGPG; // 0x46C
+
+LINE 1302598: public bool lockTransformMusicWhenUpdate; // 0x660
+    private uint KCCMEOMGLLC; // 0x658
+    private uint MLPBEBFFLPP; // 0x65C
+    private uint DOCLBBDAKID; // 0x664
+    [CompilerGenerated]
+
+LINE 1302630: protected FollowCamera NPIGAIENJIN; // 0x710
+    protected MGCLLPBFNCA LININGMHEPA; // 0x700
+    protected PNENKICOHND FHKBNICOEJK; // 0x708
+    protected ITransformNode JPACKCKBADE; // 0x718
+    protected ITransformNode HMLALBOMDAL; // 0x720
+
+LINE 1302631: protected ITransformNode JPACKCKBADE; // 0x718
+    protected PNENKICOHND FHKBNICOEJK; // 0x708
+    protected FollowCamera NPIGAIENJIN; // 0x710
+    protected ITransformNode HMLALBOMDAL; // 0x720
+    protected ITransformNode INEPNBALPHG; // 0x728
+
+LINE 1302632: protected ITransformNode HMLALBOMDAL; // 0x720
+    protected FollowCamera NPIGAIENJIN; // 0x710
+    protected ITransformNode JPACKCKBADE; // 0x718
+    protected ITransformNode INEPNBALPHG; // 0x728
+    protected ITransformNode KNJOKBDGPMN; // 0x730
+
+LINE 1302633: protected ITransformNode INEPNBALPHG; // 0x728
+    protected ITransformNode JPACKCKBADE; // 0x718
+    protected ITransformNode HMLALBOMDAL; // 0x720
+    protected ITransformNode KNJOKBDGPMN; // 0x730
+    protected ITransformNode KADGPAFBOAC; // 0x738
+
+LINE 1302634: protected ITransformNode KNJOKBDGPMN; // 0x730
+    protected ITransformNode HMLALBOMDAL; // 0x720
+    protected ITransformNode INEPNBALPHG; // 0x728
+    protected ITransformNode KADGPAFBOAC; // 0x738
+    protected ITransformNode EECJAPHIMMI; // 0x740
+
+LINE 1302635: protected ITransformNode KADGPAFBOAC; // 0x738
+    protected ITransformNode INEPNBALPHG; // 0x728
+    protected ITransformNode KNJOKBDGPMN; // 0x730
+    protected ITransformNode EECJAPHIMMI; // 0x740
+    protected ITransformNode AAPGFKBKNCI; // 0x748
+
+LINE 1302636: protected ITransformNode EECJAPHIMMI; // 0x740
+    protected ITransformNode KNJOKBDGPMN; // 0x730
+    protected ITransformNode KADGPAFBOAC; // 0x738
+    protected ITransformNode AAPGFKBKNCI; // 0x748
+    protected ITransformNode DPLNKFDAHPP; // 0x750
+
+LINE 1302637: protected ITransformNode AAPGFKBKNCI; // 0x748
+    protected ITransformNode KADGPAFBOAC; // 0x738
+    protected ITransformNode EECJAPHIMMI; // 0x740
+    protected ITransformNode DPLNKFDAHPP; // 0x750
+    protected ITransformNode APHIAECBMMD; // 0x758
+
+LINE 1302638: protected ITransformNode DPLNKFDAHPP; // 0x750
+    protected ITransformNode EECJAPHIMMI; // 0x740
+    protected ITransformNode AAPGFKBKNCI; // 0x748
+    protected ITransformNode APHIAECBMMD; // 0x758
+    protected ITransformNode EEFKPLNIDLN; // 0x760
+
+LINE 1302639: protected ITransformNode APHIAECBMMD; // 0x758
+    protected ITransformNode AAPGFKBKNCI; // 0x748
+    protected ITransformNode DPLNKFDAHPP; // 0x750
+    protected ITransformNode EEFKPLNIDLN; // 0x760
+    protected ITransformNode OFOPKIODGPG; // 0x768
+
+LINE 1302640: protected ITransformNode EEFKPLNIDLN; // 0x760
+    protected ITransformNode DPLNKFDAHPP; // 0x750
+    protected ITransformNode APHIAECBMMD; // 0x758
+    protected ITransformNode OFOPKIODGPG; // 0x768
+    protected ITransformNode EFHCJPCCEHA; // 0x770
+
+LINE 1302641: protected ITransformNode OFOPKIODGPG; // 0x768
+    protected ITransformNode APHIAECBMMD; // 0x758
+    protected ITransformNode EEFKPLNIDLN; // 0x760
+    protected ITransformNode EFHCJPCCEHA; // 0x770
+    protected ITransformNode MKDLGMJMGGK; // 0x778
+
+LINE 1302642: protected ITransformNode EFHCJPCCEHA; // 0x770
+    protected ITransformNode EEFKPLNIDLN; // 0x760
+    protected ITransformNode OFOPKIODGPG; // 0x768
+    protected ITransformNode MKDLGMJMGGK; // 0x778
+    protected Transform DHAEKPLOBKB; // 0x780
+
+LINE 1302643: protected ITransformNode MKDLGMJMGGK; // 0x778
+    protected ITransformNode OFOPKIODGPG; // 0x768
+    protected ITransformNode EFHCJPCCEHA; // 0x770
+    protected Transform DHAEKPLOBKB; // 0x780
+    protected ITransformNode MICENIOIEPG; // 0x788
+
+LINE 1302644: protected Transform DHAEKPLOBKB; // 0x780
+    protected ITransformNode EFHCJPCCEHA; // 0x770
+    protected ITransformNode MKDLGMJMGGK; // 0x778
+    protected ITransformNode MICENIOIEPG; // 0x788
+    protected ITransformNode DIDMKIFFHKD; // 0x790
+
+LINE 1302645: protected ITransformNode MICENIOIEPG; // 0x788
+    protected ITransformNode MKDLGMJMGGK; // 0x778
+    protected Transform DHAEKPLOBKB; // 0x780
+    protected ITransformNode DIDMKIFFHKD; // 0x790
+    protected ITransformNode FOGNMODFNDO; // 0x798
+
+LINE 1302646: protected ITransformNode DIDMKIFFHKD; // 0x790
+    protected Transform DHAEKPLOBKB; // 0x780
+    protected ITransformNode MICENIOIEPG; // 0x788
+    protected ITransformNode FOGNMODFNDO; // 0x798
+    protected ITransformNode CFHOCGBOEEH; // 0x7A0
+
+LINE 1302647: protected ITransformNode FOGNMODFNDO; // 0x798
+    protected ITransformNode MICENIOIEPG; // 0x788
+    protected ITransformNode DIDMKIFFHKD; // 0x790
+    protected ITransformNode CFHOCGBOEEH; // 0x7A0
+    protected ITransformNode JJHDJGHFMEL; // 0x7A8
+
+LINE 1302648: protected ITransformNode CFHOCGBOEEH; // 0x7A0
+    protected ITransformNode DIDMKIFFHKD; // 0x790
+    protected ITransformNode FOGNMODFNDO; // 0x798
+    protected ITransformNode JJHDJGHFMEL; // 0x7A8
+    protected ITransformNode AFPCCHJCJHB; // 0x7B0
+
+LINE 1302649: protected ITransformNode JJHDJGHFMEL; // 0x7A8
+    protected ITransformNode FOGNMODFNDO; // 0x798
+    protected ITransformNode CFHOCGBOEEH; // 0x7A0
+    protected ITransformNode AFPCCHJCJHB; // 0x7B0
+    protected Collider ECGMGLKPHAG; // 0x7B8
+
+LINE 1302650: protected ITransformNode AFPCCHJCJHB; // 0x7B0
+    protected ITransformNode CFHOCGBOEEH; // 0x7A0
+    protected ITransformNode JJHDJGHFMEL; // 0x7A8
+    protected Collider ECGMGLKPHAG; // 0x7B8
+    protected AACOHFNEAJJ OBLDMCJDNGE; // 0x7C0
+
+LINE 1302758: protected ITransformNode LJIGGAOOHDF; // 0xA80
+    protected Quaternion AALNKOEKEPP; // 0xA68
+    protected LevelFerrisWheel LJKKMFANJJI; // 0xA78
+    protected ITransformNode CNLGKDEADPG; // 0xA88
+    protected ITransformNode CMHCMICFMKN; // 0xA90
+
+LINE 1302759: protected ITransformNode CNLGKDEADPG; // 0xA88
+    protected LevelFerrisWheel LJKKMFANJJI; // 0xA78
+    protected ITransformNode LJIGGAOOHDF; // 0xA80
+    protected ITransformNode CMHCMICFMKN; // 0xA90
+    protected ITransformNode AEBHJNEMBIC; // 0xA98
+
+LINE 1302760: protected ITransformNode CMHCMICFMKN; // 0xA90
+    protected ITransformNode LJIGGAOOHDF; // 0xA80
+    protected ITransformNode CNLGKDEADPG; // 0xA88
+    protected ITransformNode AEBHJNEMBIC; // 0xA98
+    protected ITransformNode DNHGJONNPIJ; // 0xAA0
+
+LINE 1302761: protected ITransformNode AEBHJNEMBIC; // 0xA98
+    protected ITransformNode CNLGKDEADPG; // 0xA88
+    protected ITransformNode CMHCMICFMKN; // 0xA90
+    protected ITransformNode DNHGJONNPIJ; // 0xAA0
+    protected ITransformNode PNJPOBFEBGP; // 0xAA8
+
+LINE 1302762: protected ITransformNode DNHGJONNPIJ; // 0xAA0
+    protected ITransformNode CMHCMICFMKN; // 0xA90
+    protected ITransformNode AEBHJNEMBIC; // 0xA98
+    protected ITransformNode PNJPOBFEBGP; // 0xAA8
+    protected ITransformNode AFGDBLGPDBF; // 0xAB0
+
+LINE 1302763: protected ITransformNode PNJPOBFEBGP; // 0xAA8
+    protected ITransformNode AEBHJNEMBIC; // 0xA98
+    protected ITransformNode DNHGJONNPIJ; // 0xAA0
+    protected ITransformNode AFGDBLGPDBF; // 0xAB0
+    private float FJCBDMIGABC; // 0xAB8
+
+LINE 1302764: protected ITransformNode AFGDBLGPDBF; // 0xAB0
+    protected ITransformNode DNHGJONNPIJ; // 0xAA0
+    protected ITransformNode PNJPOBFEBGP; // 0xAA8
+    private float FJCBDMIGABC; // 0xAB8
+    private float PLEHFCNNCFK; // 0xABC
+
+LINE 1302833: public const uint ISVISIBLE_CAMERA = 1;
+    protected const uint LDOCHKJKDFO = 131072;
+    protected BitArrayBoolean BCPEOONICPE; // 0xB68
+    public const uint ISVISIBLE_VEHICLE = 2;
+    public const uint ISVISIBLE_STREAMER = 4;
+
+LINE 1302841: public const uint ISVISIBLE_Transform = 256;
+    public const uint ISVISIBLE_INCUTSCENE = 64;
+    public const uint ISVISIBLE_PRI = 128;
+    public const uint ISVISIBLE_ZoneChange = 512;
+    public const uint ISVISIBLE_Animation = 1024;
+
+LINE 1302854: public const uint ISVISIBLE_CAMERA_MODE = 2097152;
+    public const uint ISVISIBLE_Fligh_Async_Load = 524288;
+    public const uint ISVISIBLE_DynamicPVS = 1048576;
+    public const uint ISVISIBLE_HIPPOCRISIS_RETREAT = 4194304;
+    public const uint ISVISIBLE_FLIGHTHIDEMODEL = 8388608;
+
+LINE 1302858: public const uint ISVISIBLE_CAMERA_MODE_FREEZE_TEMPLATE = 33554432;
+    public const uint ISVISIBLE_FLIGHTHIDEMODEL = 8388608;
+    public const uint ISVISIBLE_STEALTH_BLIND = 16777216;
+    public const uint ISVISIBLE_FLIGHT_OPENING_ANIM = 67108864;
+    public const uint ISVISIBLE_LOBBYSOCIAL = 134217728;
+
+LINE 1302869: protected Transform DNOMEDPKBOC; // 0xB88
+    protected BitArrayBoolean PIFFEEMFDCA; // 0xB78
+    protected bool KDNMDFNHLGF; // 0xB80
+    protected List<GJGHHDOCGBM> MCGAEKFCNAG; // 0xB90
+    public bool IsSkillActive; // 0xB98
+
+LINE 1303176: private Dictionary<GameObject, Transform> MLOKAMNJNEK; // 0x1198
+    private LazyDictionary<uint, Vector3> EMPMBKNHPMI; // 0x1180
+    private Vector3 PGAFCIAIJKJ; // 0x1188
+    private const uint EHPCEKJIEGM = 2;
+    private uint KCIPPPELAFB; // 0x11A0
+
+LINE 1303191: public const uint ISOUTLINEVISIBLE_SKILL_TRANSFORM = 2;
+    private bool <GHBBENNOFOP>k__BackingField; // 0x11E0
+    public const uint ISOUTLINEVISIBLE_LOCALPLAYER_ALIVE = 1;
+    public const uint ISOUTLINEVISIBLE_SKILL_AuroraBoy3P = 4;
+    public const uint ISOUTLINEVISIBLE_3P_ALIVE = 8;
+
+LINE 1303307: public GameObject m_TransformObject; // 0x13F8
+    private Player.CKNKKGAGBII BLFPBPGJAIG; // 0x13EC
+    private bool NPNAHBDFADF; // 0x13F0
+    private MeshRenderer[] DBKONOJGDHG; // 0x1400
+    private string KMNHIAAMBMD; // 0x1408
+
+LINE 1303313: public NBSkillTransformAnimCtrl m_NBTransformAnimator; // 0x1428
+    private Nullable<int> CBKMEKEBMNO; // 0x1418
+    private Dictionary<int, int> HMGHJGOGFHA; // 0x1420
+    public GBGPFootballAnimatorController m_GBGPTransformAnimator; // 0x1430
+    protected List<OOADMBAGAPO> FGBPBONPEBJ; // 0x1438
+
+LINE 1303314: public GBGPFootballAnimatorController m_GBGPTransformAnimator; // 0x1430
+    private Dictionary<int, int> HMGHJGOGFHA; // 0x1420
+    public NBSkillTransformAnimCtrl m_NBTransformAnimator; // 0x1428
+    protected List<OOADMBAGAPO> FGBPBONPEBJ; // 0x1438
+    [CompilerGenerated]
+
+LINE 1303327: private Transform KPOBCPJBJJI; // 0x1478
+    private uint ABPHMPCMDLP; // 0x1470
+    public ResourceID PlayerSkillBlowUpIceWallExplorEffect; // 0x1474
+    private CameraAnimationManager GCJLIFLGHGP; // 0x1480
+    public int ReleaseActiveSkillHudToFireIndex; // 0x1488
+
+LINE 1303328: private CameraAnimationManager GCJLIFLGHGP; // 0x1480
+    public ResourceID PlayerSkillBlowUpIceWallExplorEffect; // 0x1474
+    private Transform KPOBCPJBJJI; // 0x1478
+    public int ReleaseActiveSkillHudToFireIndex; // 0x1488
+    private LazyDictionary<int, Player.OLGANGPPNLA> EEAPLGCMBBB; // 0x1490
+
+LINE 1303406: private Player.AvatarTransformer FPHBGKMMBFP; // 0x1610
+    private bool OOLJCAIFAMD; // 0x1608
+    private uint AFFKBOJFDCK; // 0x160C
+    private bool PIBKFHDBIIC; // 0x1618
+    private uint AEHJPIMKNII; // 0x161C
+
+LINE 1303534: private CameraAnimationManager IGBOKDLMBPC; // 0x1940
+    private uint NFDMOKGKACI; // 0x1934
+    private GameObject EECBPEHHALK; // 0x1938
+    private ResourceID CCHCMEJBOBJ; // 0x1948
+    private bool FPGBBANFFAP; // 0x194C
+
+LINE 1303564: public bool IsPlayExecutorCamera; // 0x19E9
+    private uint LEOIOCFJMCA; // 0x19E4
+    private bool IOLBOPJIBOE; // 0x19E8
+    public float LastFireBtnDownTime; // 0x19EC
+    public const uint FISTWEAPONID = 1;
+
+LINE 1303569: private Transform FPOOLCGJCEO; // 0x1A00
+    private JNHPMNJDKEN EJLABDPOCDP; // 0x19F0
+    protected Player JIGDMOHIMJC; // 0x19F8
+    private CameraAnimationManager KHIEMCHHBNH; // 0x1A08
+    private uint FNCBGEHNOIF; // 0x1A10
+
+LINE 1303570: private CameraAnimationManager KHIEMCHHBNH; // 0x1A08
+    protected Player JIGDMOHIMJC; // 0x19F8
+    private Transform FPOOLCGJCEO; // 0x1A00
+    private uint FNCBGEHNOIF; // 0x1A10
+    [CompilerGenerated]
+
+LINE 1303618: private FollowMoveEmoteTrigger HEAJCAOLNMI; // 0x1B38
+    private int JEOFONKBBHP; // 0x1B2C
+    private uint BJJOJEJMBAM; // 0x1B30
+    private bool LIHHOJEBPKA; // 0x1B40
+    private bool DLJOHHNBCOK; // 0x1B41
+
+LINE 1303671: private TransformNode FNLAIGFGBPB; // 0x1C10
+    public GameObject m_FPPLastRecoverSound; // 0x1C00
+    public GameObject m_FPPLastLowHpSound; // 0x1C08
+    private float NDKCJKMKINE; // 0x1C18
+    private float EJOIBMNKPCG; // 0x1C1C
+
+LINE 1303677: private TransformNode IPGEBBKKAEJ; // 0x1C38
+    private GameObject LCFOJDLHOBG; // 0x1C28
+    private bool FOCLMKENOMG; // 0x1C30
+    private Vector3 DJOCKIJGFLK; // 0x1C40
+    private Vector3 MKOHMGLKDDL; // 0x1C4C
+
+LINE 1303794: private Transform[] MJLAKGGGLPH; // 0x1F08
+    private HMGPJFPFGNN OCBPNKGIOLK; // 0x1EE8
+    private readonly List<uint> PLIHPJOCADN; // 0x1F00
+    private bool IAHPODOKPEI; // 0x1F10
+    private bool HLPELNHNPGL; // 0x1F11
+
+LINE 1304010: public Player.HMLDBIELBHL lockCameraRotationUpdate; // 0x22F8
+    public Player.HMLDBIELBHL BlockUserMoveControlByReason; // 0x22E8
+    public Player.HMLDBIELBHL lockUpdateRotation; // 0x22F0
+    public Player.HMLDBIELBHL lockForward; // 0x2300
+    public Player.KLDIAMABPHM lockFire; // 0x2308
+
+LINE 1304074: private VehicleDriverCameraTarget CCMOCDAADCN; // 0x2480
+    protected ENBGBNHOOPG DFGPPGNEHLE; // 0x2470
+    private float ONLBEMIHEKN; // 0x2478
+    [CompilerGenerated]
+    private NAALCLJBNEO <HGHDDBEGEKO>k__BackingField; // 0x2488
+
+LINE 1304138: protected ITransformNode NAOBLNFAEJC; // 0x2580
+    private bool NELPLJKGCJA; // 0x2570
+    private Vector3 BEPDCICAEKH; // 0x2574
+    protected ITransformNode JKAENFKDPIL; // 0x2588
+    protected ITransformNode LCBMKMLMIFC; // 0x2590
+
+LINE 1304139: protected ITransformNode JKAENFKDPIL; // 0x2588
+    private Vector3 BEPDCICAEKH; // 0x2574
+    protected ITransformNode NAOBLNFAEJC; // 0x2580
+    protected ITransformNode LCBMKMLMIFC; // 0x2590
+    protected ITransformNode KFIKFKHBELE; // 0x2598
+
+LINE 1304140: protected ITransformNode LCBMKMLMIFC; // 0x2590
+    protected ITransformNode NAOBLNFAEJC; // 0x2580
+    protected ITransformNode JKAENFKDPIL; // 0x2588
+    protected ITransformNode KFIKFKHBELE; // 0x2598
+    protected ITransformNode OPNDKABIKOH; // 0x25A0
+
+LINE 1304141: protected ITransformNode KFIKFKHBELE; // 0x2598
+    protected ITransformNode JKAENFKDPIL; // 0x2588
+    protected ITransformNode LCBMKMLMIFC; // 0x2590
+    protected ITransformNode OPNDKABIKOH; // 0x25A0
+    protected ITransformNode ODFBCCDNCBE; // 0x25A8
+
+LINE 1304142: protected ITransformNode OPNDKABIKOH; // 0x25A0
+    protected ITransformNode LCBMKMLMIFC; // 0x2590
+    protected ITransformNode KFIKFKHBELE; // 0x2598
+    protected ITransformNode ODFBCCDNCBE; // 0x25A8
+    protected ITransformNode JLCNILKIBNE; // 0x25B0
+
+LINE 1304143: protected ITransformNode ODFBCCDNCBE; // 0x25A8
+    protected ITransformNode KFIKFKHBELE; // 0x2598
+    protected ITransformNode OPNDKABIKOH; // 0x25A0
+    protected ITransformNode JLCNILKIBNE; // 0x25B0
+    protected ITransformNode NAAFENAFNFD; // 0x25B8
+
+LINE 1304144: protected ITransformNode JLCNILKIBNE; // 0x25B0
+    protected ITransformNode OPNDKABIKOH; // 0x25A0
+    protected ITransformNode ODFBCCDNCBE; // 0x25A8
+    protected ITransformNode NAAFENAFNFD; // 0x25B8
+    protected ITransformNode KLKFBKEJOCK; // 0x25C0
+
+LINE 1304145: protected ITransformNode NAAFENAFNFD; // 0x25B8
+    protected ITransformNode ODFBCCDNCBE; // 0x25A8
+    protected ITransformNode JLCNILKIBNE; // 0x25B0
+    protected ITransformNode KLKFBKEJOCK; // 0x25C0
+    private Transform DEMCFCGEGFM; // 0x25C8
+
+LINE 1304146: protected ITransformNode KLKFBKEJOCK; // 0x25C0
+    protected ITransformNode JLCNILKIBNE; // 0x25B0
+    protected ITransformNode NAAFENAFNFD; // 0x25B8
+    private Transform DEMCFCGEGFM; // 0x25C8
+    private Quaternion JDBBOCDNPNM; // 0x25D0
+
+LINE 1304147: private Transform DEMCFCGEGFM; // 0x25C8
+    protected ITransformNode NAAFENAFNFD; // 0x25B8
+    protected ITransformNode KLKFBKEJOCK; // 0x25C0
+    private Quaternion JDBBOCDNPNM; // 0x25D0
+    private float CHAOMCGAPAG; // 0x25E0
+
+LINE 1304185: private SuperEmoteCameraAnimationManager COPGMIIBEJI; // 0x2658
+    private bool KBHPEBHCODJ; // 0x264D
+    private List<StealthRendererHandler> HHBFLEBJIEG; // 0x2650
+    private GameObject NHNMLEJINBM; // 0x2660
+    private SuperEmoteCollider KLEFCCHDNNP; // 0x2668
+
+LINE 1304413: public FollowCamera FOPKHOOLGGD { get; set; }
+    public bool BKFALNLEMKL { get; }
+    public bool FPDMGEGGLNA { get; }
+    public virtual Collider IKKFOPILKEA { get; }
+    public FKGMCMAFMLK FKGMCMAFMLK { get; }
+
+LINE 1304422: public Transform LNGNKJGNCPN { get; }
+    public bool ODCMOAHJKJN { get; set; }
+    public bool FDCINHHACJO { get; set; }
+    public Transform FMEHLJBOBOI { get; }
+    public Transform MIDFDBBCFAP { get; }
+
+LINE 1304423: public Transform FMEHLJBOBOI { get; }
+    public bool FDCINHHACJO { get; set; }
+    public Transform LNGNKJGNCPN { get; }
+    public Transform MIDFDBBCFAP { get; }
+    public Transform GEFKJOLBMIC { get; }
+
+LINE 1304424: public Transform MIDFDBBCFAP { get; }
+    public Transform LNGNKJGNCPN { get; }
+    public Transform FMEHLJBOBOI { get; }
+    public Transform GEFKJOLBMIC { get; }
+    public Transform NACHLIKEGKJ { get; }
+
+LINE 1304425: public Transform GEFKJOLBMIC { get; }
+    public Transform FMEHLJBOBOI { get; }
+    public Transform MIDFDBBCFAP { get; }
+    public Transform NACHLIKEGKJ { get; }
+    public Transform OFMAAHKBENM { get; }
+
+LINE 1304426: public Transform NACHLIKEGKJ { get; }
+    public Transform MIDFDBBCFAP { get; }
+    public Transform GEFKJOLBMIC { get; }
+    public Transform OFMAAHKBENM { get; }
+    public Transform KPECFICCIMO { get; }
+
+LINE 1304427: public Transform OFMAAHKBENM { get; }
+    public Transform GEFKJOLBMIC { get; }
+    public Transform NACHLIKEGKJ { get; }
+    public Transform KPECFICCIMO { get; }
+    public Transform NCEAKPFOECO { get; }
+
+LINE 1304428: public Transform KPECFICCIMO { get; }
+    public Transform NACHLIKEGKJ { get; }
+    public Transform OFMAAHKBENM { get; }
+    public Transform NCEAKPFOECO { get; }
+    public NavMeshAgent GJDLJHDCBLK { get; }
+
+LINE 1304429: public Transform NCEAKPFOECO { get; }
+    public Transform OFMAAHKBENM { get; }
+    public Transform KPECFICCIMO { get; }
+    public NavMeshAgent GJDLJHDCBLK { get; }
+    public NetworkPet BFCGOOIACAG { get; set; }
+
+LINE 1304497: public Transform CCJNPBAGMDC { get; }
+    public AnimationID LBFENJCBNGD { get; }
+    public bool NJLOHCFGFKI { get; }
+    public Transform PENMGADLBDH { get; }
+    public Transform PGGHMGELOAF { get; }
+
+LINE 1304498: public Transform PENMGADLBDH { get; }
+    public bool NJLOHCFGFKI { get; }
+    public Transform CCJNPBAGMDC { get; }
+    public Transform PGGHMGELOAF { get; }
+    public Transform NNDBEOFAINM { get; }
+
+LINE 1304499: public Transform PGGHMGELOAF { get; }
+    public Transform CCJNPBAGMDC { get; }
+    public Transform PENMGADLBDH { get; }
+    public Transform NNDBEOFAINM { get; }
+    public Transform JFODHDNIBMO { get; }
+
+LINE 1304500: public Transform NNDBEOFAINM { get; }
+    public Transform PENMGADLBDH { get; }
+    public Transform PGGHMGELOAF { get; }
+    public Transform JFODHDNIBMO { get; }
+    public Transform OFGDOGNNJOM { get; }
+
+LINE 1304501: public Transform JFODHDNIBMO { get; }
+    public Transform PGGHMGELOAF { get; }
+    public Transform NNDBEOFAINM { get; }
+    public Transform OFGDOGNNJOM { get; }
+    public Transform MHLMPDJNKCJ { get; }
+
+LINE 1304502: public Transform OFGDOGNNJOM { get; }
+    public Transform NNDBEOFAINM { get; }
+    public Transform JFODHDNIBMO { get; }
+    public Transform MHLMPDJNKCJ { get; }
+    public Transform LBCJMMLBMFF { get; }
+
+LINE 1304503: public Transform MHLMPDJNKCJ { get; }
+    public Transform JFODHDNIBMO { get; }
+    public Transform OFGDOGNNJOM { get; }
+    public Transform LBCJMMLBMFF { get; }
+    public Transform AOCBNFDHCLK { get; }
+
+LINE 1304504: public Transform LBCJMMLBMFF { get; }
+    public Transform OFGDOGNNJOM { get; }
+    public Transform MHLMPDJNKCJ { get; }
+    public Transform AOCBNFDHCLK { get; }
+    public Transform AOKAMBCBHMC { get; }
+
+LINE 1304505: public Transform AOCBNFDHCLK { get; }
+    public Transform MHLMPDJNKCJ { get; }
+    public Transform LBCJMMLBMFF { get; }
+    public Transform AOKAMBCBHMC { get; }
+    public bool NICBFFDEKGC { get; }
+
+LINE 1304506: public Transform AOKAMBCBHMC { get; }
+    public Transform LBCJMMLBMFF { get; }
+    public Transform AOCBNFDHCLK { get; }
+    public bool NICBFFDEKGC { get; }
+    public bool MNBIKPOBLBH { get; }
+
+LINE 1304610: private Dictionary<GameObject, Transform> LBBDKLKBJGP { get; }
+    public bool LEHLBDOIHGL { get; set; }
+    public virtual BaseProfileInfo OLICPHADKIK { get; }
+    public bool JPMGMEJMMAH { get; set; }
+    public float JLBPOMCEKKH { get; set; }
+
+LINE 1304667: public AvatarTransformData NMAPOEOPDKK { get; }
+    public EAvatarModelIngameType AILLGDMLGOH { get; set; }
+    public EAvatarModelIngameType BMBOLGPALOM { get; }
+    public bool CODNIMNFJKH { get; }
+    public uint FBHPLNOHDNJ { get; set; }
+
+LINE 1304980: public VehicleDriverCameraTarget EHPOPLNEICA { get; }
+    public bool ACGBHMACAGL { get; }
+    public bool DAIBFGHCGDN { get; }
+    protected NAALCLJBNEO NAALCLJBNEO { get; set; }
+    public bool MNNJECCNOBC { get; }
+
+LINE 1304994: public Transform FFBHIFIADPJ { get; }
+    public float OADONCDLAPD { get; set; }
+    public bool DIFDABFGHEO { get; set; }
+    public Transform KEBOBGGMIHD { get; }
+    public Transform ABNEIJLLACG { get; }
+
+LINE 1304995: public Transform KEBOBGGMIHD { get; }
+    public bool DIFDABFGHEO { get; set; }
+    public Transform FFBHIFIADPJ { get; }
+    public Transform ABNEIJLLACG { get; }
+    public Transform GEMENLHJJIA { get; }
+
+LINE 1304996: public Transform ABNEIJLLACG { get; }
+    public Transform FFBHIFIADPJ { get; }
+    public Transform KEBOBGGMIHD { get; }
+    public Transform GEMENLHJJIA { get; }
+    public Transform BDKEINIFNFI { get; }
+
+LINE 1304997: public Transform GEMENLHJJIA { get; }
+    public Transform KEBOBGGMIHD { get; }
+    public Transform ABNEIJLLACG { get; }
+    public Transform BDKEINIFNFI { get; }
+    public Transform HGNHAHKDJLP { get; }
+
+LINE 1304998: public Transform BDKEINIFNFI { get; }
+    public Transform ABNEIJLLACG { get; }
+    public Transform GEMENLHJJIA { get; }
+    public Transform HGNHAHKDJLP { get; }
+    public Transform DHKPGNOFOGA { get; }
+
+LINE 1304999: public Transform HGNHAHKDJLP { get; }
+    public Transform GEMENLHJJIA { get; }
+    public Transform BDKEINIFNFI { get; }
+    public Transform DHKPGNOFOGA { get; }
+    public Transform NDEIBPKAAEK { get; }
+
+LINE 1305000: public Transform DHKPGNOFOGA { get; }
+    public Transform BDKEINIFNFI { get; }
+    public Transform HGNHAHKDJLP { get; }
+    public Transform NDEIBPKAAEK { get; }
+    public Transform FBJODDNBLNN { get; }
+
+LINE 1305001: public Transform NDEIBPKAAEK { get; }
+    public Transform HGNHAHKDJLP { get; }
+    public Transform DHKPGNOFOGA { get; }
+    public Transform FBJODDNBLNN { get; }
+    public uint CPDNLPAJAOG { get; }
+
+LINE 1305002: public Transform FBJODDNBLNN { get; }
+    public Transform DHKPGNOFOGA { get; }
+    public Transform NDEIBPKAAEK { get; }
+    public uint CPDNLPAJAOG { get; }
+    public bool GAHINBHCLAH { get; }
+
+LINE 1305022: public Transform JLDFALMPODA { get; }
+    public OAMOOFPNMCH CDHGFHMHELO { get; }
+    public bool CNKGNDFKCIG { get; }
+    public bool BEKBBMPJLMB { get; }
+    public MPMNEEGFDPD KGLHJONJOAD { get; }
+
+LINE 1305034: public virtual UGCCameraConfigRepItem PIJIHGIINCK { get; set; }
+    public bool PDGGIDJFFHH { get; set; }
+    public bool FHMAMOOIGEG { get; set; }
+    public virtual UGCBasicCameraEntity JHIDFOJCDMN { get; set; }
+    public virtual int NMBFGPDBGJJ { get; }
+
+LINE 1305035: public virtual UGCBasicCameraEntity JHIDFOJCDMN { get; set; }
+    public bool FHMAMOOIGEG { get; set; }
+    public virtual UGCCameraConfigRepItem PIJIHGIINCK { get; set; }
+    public virtual int NMBFGPDBGJJ { get; }
+    public virtual UGCFactionRepItem ACDAEHGNAOG { get; set; }
+
+LINE 1305996: public Transform GetRuntimeMainCameraTransform() { }
+    
+    // RVA: 0x5B14B68 Offset: 0x5B14B68 VA: 0x5B14B68
+    
+    // RVA: 0x5B14CCC Offset: 0x5B14CCC VA: 0x5B14CCC Slot: 62
+
+LINE 1306346: public void RequireFollowCameraRotationUpdateTracing() { }
+    
+    // RVA: 0x5B1780C Offset: 0x5B1780C VA: 0x5B1780C
+    
+    // RVA: 0x5B17874 Offset: 0x5B17874 VA: 0x5B17874
+
+LINE 1306349: public bool IsTracingFollowCameraRotationUpdate() { }
+    
+    // RVA: 0x5B17874 Offset: 0x5B17874 VA: 0x5B17874
+    
+    // RVA: 0x5B178CC Offset: 0x5B178CC VA: 0x5B178CC
+
+LINE 1306352: public bool IsFollowCameraRotationUpdateTracingFinished() { }
+    
+    // RVA: 0x5B178CC Offset: 0x5B178CC VA: 0x5B178CC
+    
+    // RVA: 0x5B1792C Offset: 0x5B1792C VA: 0x5B1792C
+
+LINE 1306355: public void UpdateFollowCameraRotationUpdateTracing(bool NGHJECKCJIF, bool KCOHNKDOMCG) { }
+    
+    // RVA: 0x5B1792C Offset: 0x5B1792C VA: 0x5B1792C
+    
+    [CompilerGenerated]
+
+LINE 1306439: public GBLBPEIBBFE GetSightCameraRot() { }
+    
+    // RVA: 0x5B197D4 Offset: 0x5B197D4 VA: 0x5B197D4
+    
+    // RVA: 0x5B03378 Offset: 0x5B03378 VA: 0x5B03378
+
+LINE 1306472: public FollowCamera get_MyFollowCamera() { }
+    
+    // RVA: 0x5B19DDC Offset: 0x5B19DDC VA: 0x5B19DDC
+    
+    // RVA: 0x5B19F10 Offset: 0x5B19F10 VA: 0x5B19F10
+
+LINE 1306475: public void set_MyFollowCamera(FollowCamera JMBIHKHIHFF) { }
+    
+    // RVA: 0x5B19F10 Offset: 0x5B19F10 VA: 0x5B19F10
+    
+    // RVA: 0x5AF85D4 Offset: 0x5AF85D4 VA: 0x5AF85D4
+
+LINE 1306481: public virtual Transform RootTF() { }
+    
+    // RVA: 0x5B1A104 Offset: 0x5B1A104 VA: 0x5B1A104 Slot: 139
+    
+    // RVA: 0x5B1A21C Offset: 0x5B1A21C VA: 0x5B1A21C
+
+LINE 1306524: public Transform get_WeaponMountTF() { }
+    
+    // RVA: 0x5B1AA64 Offset: 0x5B1AA64 VA: 0x5B1AA64
+    
+    // RVA: 0x5B1AB68 Offset: 0x5B1AB68 VA: 0x5B1AB68
+
+LINE 1306527: public Transform get_WeaponSecondaryMountTF() { }
+    
+    // RVA: 0x5B1AB68 Offset: 0x5B1AB68 VA: 0x5B1AB68
+    
+    // RVA: 0x5B1AC74 Offset: 0x5B1AC74 VA: 0x5B1AC74
+
+LINE 1306530: public Transform get_LeftDummyWeaponMountTF() { }
+    
+    // RVA: 0x5B1AC74 Offset: 0x5B1AC74 VA: 0x5B1AC74
+    
+    // RVA: 0x5B1B47C Offset: 0x5B1B47C VA: 0x5B1B47C
+
+LINE 1306533: public Transform get_RightHandTF() { }
+    
+    // RVA: 0x5B1B47C Offset: 0x5B1B47C VA: 0x5B1B47C
+    
+    // RVA: 0x5B1B378 Offset: 0x5B1B378 VA: 0x5B1B378
+
+LINE 1306536: public Transform get_LeftHandTF() { }
+    
+    // RVA: 0x5B1B378 Offset: 0x5B1B378 VA: 0x5B1B378
+    
+    // RVA: 0x5B1B580 Offset: 0x5B1B580 VA: 0x5B1B580
+
+LINE 1306539: public Transform get_LeftForeArmTF() { }
+    
+    // RVA: 0x5B1B580 Offset: 0x5B1B580 VA: 0x5B1B580
+    
+    // RVA: 0x5B1B684 Offset: 0x5B1B684 VA: 0x5B1B684
+
+LINE 1306542: public Transform get_RightForeArmTF() { }
+    
+    // RVA: 0x5B1B684 Offset: 0x5B1B684 VA: 0x5B1B684
+    
+    // RVA: 0x5B1B788 Offset: 0x5B1B788 VA: 0x5B1B788
+
+LINE 1306545: public Transform get_LeftWeaponTF() { }
+    
+    // RVA: 0x5B1B788 Offset: 0x5B1B788 VA: 0x5B1B788
+    
+    // RVA: 0x5B1B88C Offset: 0x5B1B88C VA: 0x5B1B88C
+
+LINE 1306964: public Transform get_SpineBoneTransform() { }
+    
+    // RVA: 0x5B13C70 Offset: 0x5B13C70 VA: 0x5B13C70
+    
+    // RVA: 0x5AFD628 Offset: 0x5AFD628 VA: 0x5AFD628
+
+LINE 1306967: public Transform get_RootTransform() { }
+    
+    // RVA: 0x5AFD628 Offset: 0x5AFD628 VA: 0x5AFD628
+    
+    // RVA: 0x5B1FA30 Offset: 0x5B1FA30 VA: 0x5B1FA30
+
+LINE 1306970: public Transform get_BipTransform() { }
+    
+    // RVA: 0x5B1FA30 Offset: 0x5B1FA30 VA: 0x5B1FA30
+    
+    // RVA: 0x5B1FB84 Offset: 0x5B1FB84 VA: 0x5B1FB84 Slot: 143
+
+LINE 1306973: public Transform get_BoneRootTransform() { }
+    
+    // RVA: 0x5B1FB84 Offset: 0x5B1FB84 VA: 0x5B1FB84 Slot: 143
+    
+    // RVA: 0x5AFEFF4 Offset: 0x5AFEFF4 VA: 0x5AFEFF4
+
+LINE 1306976: public Transform get_ShoulderBoneTransform() { }
+    
+    // RVA: 0x5AFEFF4 Offset: 0x5AFEFF4 VA: 0x5AFEFF4
+    
+    // RVA: 0x5B1FCD8 Offset: 0x5B1FCD8 VA: 0x5B1FCD8
+
+LINE 1306979: public Transform get_RightLegBoneTransform() { }
+    
+    // RVA: 0x5B1FCD8 Offset: 0x5B1FCD8 VA: 0x5B1FCD8
+    
+    // RVA: 0x5B1FE2C Offset: 0x5B1FE2C VA: 0x5B1FE2C
+
+LINE 1306982: public Transform get_HipsBoneTransform() { }
+    
+    // RVA: 0x5B1FE2C Offset: 0x5B1FE2C VA: 0x5B1FE2C
+    
+    // RVA: 0x5B1FF80 Offset: 0x5B1FF80 VA: 0x5B1FF80
+
+LINE 1306985: public Transform get_BipBoneTransform() { }
+    
+    // RVA: 0x5B1FF80 Offset: 0x5B1FF80 VA: 0x5B1FF80
+    
+    // RVA: 0x5B200D4 Offset: 0x5B200D4 VA: 0x5B200D4
+
+LINE 1306988: public Transform get_HeadBoneTransform() { }
+    
+    // RVA: 0x5B200D4 Offset: 0x5B200D4 VA: 0x5B200D4
+    
+    // RVA: 0x5B20228 Offset: 0x5B20228 VA: 0x5B20228
+
+LINE 1306991: public Transform get_BoneLeftWeapon() { }
+    
+    // RVA: 0x5B20228 Offset: 0x5B20228 VA: 0x5B20228
+    
+    // RVA: 0x5B03444 Offset: 0x5B03444 VA: 0x5B03444
+
+LINE 1307253: public static Player CreatePlayer<T>(Transform DNJDEBJMCGP, ulong DAIHBNJBKAA, ulong PEHKEMDHFLE, HMGPJFPFGNN FOJGBPIKPAM, bool PGEGJPOPKGE = False, object MHOINGDMEHF, bool IAAALLMOHII = False) { }
+    
+    // RVA: -1 Offset: -1
+    /* GenericInstMethod :
+    |
+
+LINE 1307434: private void GINHLFJMJLH(Transform KJLGILHEHIB, Transform CCPIDIPIAJB, bool ALGJICOIMLH) { }
+    
+    // RVA: 0x5B36950 Offset: 0x5B36950 VA: 0x5B36950
+    
+    // RVA: 0x5B36EF8 Offset: 0x5B36EF8 VA: 0x5B36EF8
+
+LINE 1307515: protected Transform BGHMOOBGDFH() { }
+    
+    // RVA: 0x5B38094 Offset: 0x5B38094 VA: 0x5B38094
+    
+    // RVA: 0x5B3841C Offset: 0x5B3841C VA: 0x5B3841C
+
+LINE 1308074: protected bool DBLMNPGCHOF(Transform BJPBPGKHIDC, bool LLGBOKOLAAL = False, float HOIJMHKMKND = 0, float DOLIEOGCGPE = 0, bool HMJLJIAKCPB = False) { }
+    
+    // RVA: 0x5B842CC Offset: 0x5B842CC VA: 0x5B842CC
+    
+    // RVA: 0x5B847F0 Offset: 0x5B847F0 VA: 0x5B847F0
+
+LINE 1308077: protected void OJINJNDIFAC(Transform BJPBPGKHIDC, float HOIJMHKMKND = 0, float DOLIEOGCGPE = 0, bool OJOPCGPCKOA = False) { }
+    
+    // RVA: 0x5B847F0 Offset: 0x5B847F0 VA: 0x5B847F0
+    
+    // RVA: 0x5B84C14 Offset: 0x5B84C14 VA: 0x5B84C14 Slot: 172
+
+LINE 1308095: public void UpdateKnockdownIsInCamera() { }
+    
+    // RVA: 0x5B89374 Offset: 0x5B89374 VA: 0x5B89374
+    
+    // RVA: 0x5B895C8 Offset: 0x5B895C8 VA: 0x5B895C8
+
+LINE 1308439: public bool IsOutOfControlIgnoringFollow() { }
+    
+    // RVA: 0x5B9EE8C Offset: 0x5B9EE8C VA: 0x5B9EE8C
+    
+    // RVA: 0x5B9EAEC Offset: 0x5B9EAEC VA: 0x5B9EAEC
+
+LINE 1308846: public float GetAdminAbuseShapeCameraBackScale() { }
+    
+    // RVA: 0x5BB5094 Offset: 0x5BB5094 VA: 0x5BB5094
+    
+    // RVA: 0x5BB5168 Offset: 0x5BB5168 VA: 0x5BB5168
+
+LINE 1308849: public float GetAdminAbuseShapeCameraArmRightOffset() { }
+    
+    // RVA: 0x5BB5168 Offset: 0x5BB5168 VA: 0x5BB5168
+    
+    // RVA: 0x5BB5264 Offset: 0x5BB5264 VA: 0x5BB5264
+
+LINE 1308873: public virtual Transform GetHeadTF() { }
+    
+    // RVA: 0x5BB5D34 Offset: 0x5BB5D34 VA: 0x5BB5D34 Slot: 231
+    
+    // RVA: 0x5BB5EE4 Offset: 0x5BB5EE4 VA: 0x5BB5EE4 Slot: 232
+
+LINE 1308876: public virtual Transform GetHipTF() { }
+    
+    // RVA: 0x5BB5EE4 Offset: 0x5BB5EE4 VA: 0x5BB5EE4 Slot: 232
+    
+    // RVA: 0x5BB6094 Offset: 0x5BB6094 VA: 0x5BB6094 Slot: 233
+
+LINE 1308882: public virtual Transform GetLeftAnkleTF() { }
+    
+    // RVA: 0x5BB632C Offset: 0x5BB632C VA: 0x5BB632C Slot: 234
+    
+    // RVA: 0x5BB6438 Offset: 0x5BB6438 VA: 0x5BB6438 Slot: 235
+
+LINE 1308885: public virtual Transform GetRightAnkleTF() { }
+    
+    // RVA: 0x5BB6438 Offset: 0x5BB6438 VA: 0x5BB6438 Slot: 235
+    
+    // RVA: 0x5BB6544 Offset: 0x5BB6544 VA: 0x5BB6544 Slot: 236
+
+LINE 1308888: public virtual Transform GetLeftToeTF() { }
+    
+    // RVA: 0x5BB6544 Offset: 0x5BB6544 VA: 0x5BB6544 Slot: 236
+    
+    // RVA: 0x5BB665C Offset: 0x5BB665C VA: 0x5BB665C Slot: 237
+
+LINE 1308891: public virtual Transform GetRightToeTF() { }
+    
+    // RVA: 0x5BB665C Offset: 0x5BB665C VA: 0x5BB665C Slot: 237
+    
+    // RVA: 0x5BB6774 Offset: 0x5BB6774 VA: 0x5BB6774 Slot: 238
+
+LINE 1309117: public void SetQTEWeaponToTransform(LLKBKJNHFAO HPAKKCNDGNG, string IABOLBGKOJD) { }
+    
+    // RVA: 0x5BBF6A4 Offset: 0x5BBF6A4 VA: 0x5BBF6A4
+    
+    // RVA: 0x5B8C564 Offset: 0x5B8C564 VA: 0x5B8C564
+
+LINE 1309234: public void SceneEditUpdateTransform() { }
+    
+    // RVA: 0x5BC95C4 Offset: 0x5BC95C4 VA: 0x5BC95C4
+    
+    // RVA: 0x5BC9C78 Offset: 0x5BC9C78 VA: 0x5BC9C78
+
+LINE 1309443: public Vector3 GetCameraTrackableEntityPosition() { }
+    
+    // RVA: 0x5BD035C Offset: 0x5BD035C VA: 0x5BD035C Slot: 93
+    
+    // RVA: 0x5BD05D4 Offset: 0x5BD05D4 VA: 0x5BD05D4 Slot: 95
+
+LINE 1309446: public Quaternion GetCameraTrackableEntityAimRotation() { }
+    
+    // RVA: 0x5BD05D4 Offset: 0x5BD05D4 VA: 0x5BD05D4 Slot: 95
+    
+    // RVA: 0x5BD0664 Offset: 0x5BD0664 VA: 0x5BD0664 Slot: 275
+
+LINE 1309449: public virtual Vector3 GetCameraTrackableEntityTopPosition() { }
+    
+    // RVA: 0x5BD0664 Offset: 0x5BD0664 VA: 0x5BD0664 Slot: 275
+    
+    // RVA: 0x5BD0B14 Offset: 0x5BD0B14 VA: 0x5BD0B14 Slot: 96
+
+LINE 1309452: public Transform GetCameraTrackableEntityTransfrom() { }
+    
+    // RVA: 0x5BD0B14 Offset: 0x5BD0B14 VA: 0x5BD0B14 Slot: 96
+    
+    // RVA: 0x5BD0C3C Offset: 0x5BD0C3C VA: 0x5BD0C3C Slot: 97
+
+LINE 1309455: public bool IsCameraTrackableEntityAlive() { }
+    
+    // RVA: 0x5BD0C3C Offset: 0x5BD0C3C VA: 0x5BD0C3C Slot: 97
+    
+    // RVA: 0x5BD0D80 Offset: 0x5BD0D80 VA: 0x5BD0D80 Slot: 276
+
+LINE 1309582: public void PlayTransformSound(ResourceID HJLKOPNDBLO) { }
+    
+    // RVA: 0x5BD49E8 Offset: 0x5BD49E8 VA: 0x5BD49E8
+    
+    // RVA: 0x5B9A39C Offset: 0x5B9A39C VA: 0x5B9A39C
+
+LINE 1309679: public void FollowEmote(HMGPJFPFGNN GIEHEJHPHIE, bool FBBEMIAJANH = False, bool GCAHCMEAIGB = False) { }
+    
+    // RVA: 0x5BBAA28 Offset: 0x5BBAA28 VA: 0x5BBAA28
+    
+    // RVA: 0x5BDE098 Offset: 0x5BDE098 VA: 0x5BDE098
+
+LINE 1309971: public GameObject PlayEffect(ResourceID FDFPKMCDEIL, Transform CGBFKGHCDGL) { }
+    [IDTag(0)]
+    // RVA: 0x5BEAC98 Offset: 0x5BEAC98 VA: 0x5BEAC98
+    
+    // RVA: 0x5B93BC4 Offset: 0x5B93BC4 VA: 0x5B93BC4
+
+LINE 1309974: public void PlayEffectAsync(ResourceID FDFPKMCDEIL, Transform CGBFKGHCDGL, float GMMIPLCDLJE = 3) { }
+    
+    // RVA: 0x5B93BC4 Offset: 0x5B93BC4 VA: 0x5B93BC4
+    
+    // RVA: 0x5BEB060 Offset: 0x5BEB060 VA: 0x5BEB060
+
+LINE 1310229: private Dictionary<GameObject, Transform> GCHOALBMFBF() { }
+    
+    // RVA: 0x5BF14DC Offset: 0x5BF14DC VA: 0x5BF14DC
+    
+    // RVA: 0x5BF15BC Offset: 0x5BF15BC VA: 0x5BF15BC
+
+LINE 1310235: public void SyncVehicleHornAccordingToDistance(bool KKJBAFFKOCF, Transform ABJEPPNPNDP, Transform JPLPCKEMLMA, ref GameObject FKPCCLAGMEO, ResourceID HCKFFONPIKD) { }
+    
+    // RVA: 0x5BF3D08 Offset: 0x5BF3D08 VA: 0x5BF3D08
+    
+    // RVA: 0x5B510FC Offset: 0x5B510FC VA: 0x5B510FC
+
+LINE 1310390: private void EBENHLOOGHF(ResourceID BPKHAGEHPGH, Transform DMNLKHIKMBH, ref GameObject OJKJFJCGJPP) { }
+    
+    // RVA: 0x5BFA420 Offset: 0x5BFA420 VA: 0x5BFA420
+    
+    // RVA: 0x5BFA5BC Offset: 0x5BFA5BC VA: 0x5BFA5BC
+
+LINE 1310438: public virtual bool IsCameraUseTargetBackOffset() { }
+    
+    // RVA: 0x5BFB6C0 Offset: 0x5BFB6C0 VA: 0x5BFB6C0 Slot: 310
+    
+    // RVA: 0x5BFB718 Offset: 0x5BFB718 VA: 0x5BFB718 Slot: 311
+
+LINE 1310441: public virtual void OnEnterFlightChangeCamera() { }
+    
+    // RVA: 0x5BFB718 Offset: 0x5BFB718 VA: 0x5BFB718 Slot: 311
+    
+    // RVA: 0x5BFB81C Offset: 0x5BFB81C VA: 0x5BFB81C Slot: 312
+
+LINE 1310444: public virtual void OnExitFlightChangeCamera() { }
+    
+    // RVA: 0x5BFB81C Offset: 0x5BFB81C VA: 0x5BFB81C Slot: 312
+    
+    // RVA: 0x5BFB8E4 Offset: 0x5BFB8E4 VA: 0x5BFB8E4 Slot: 313
+
+LINE 1310593: private uint LMOPGLJOIPM(ResourceID BPKHAGEHPGH, Transform DMNLKHIKMBH) { }
+    
+    // RVA: 0x5BFF67C Offset: 0x5BFF67C VA: 0x5BFF67C
+    
+    // RVA: 0x5BFFAAC Offset: 0x5BFFAAC VA: 0x5BFFAAC
+
+LINE 1311028: public bool get_IsLockCameraRotationUpdate() { }
+    
+    // RVA: 0x5B89A44 Offset: 0x5B89A44 VA: 0x5B89A44
+    
+    [CompilerGenerated]
+
+LINE 1311032: public bool get_IsActSkillForwardFollowAimRot() { }
+    [CompilerGenerated]
+    // RVA: 0x5C0848C Offset: 0x5C0848C VA: 0x5C0848C
+    
+    [CompilerGenerated]
+
+LINE 1311036: public void set_IsActSkillForwardFollowAimRot(bool JMBIHKHIHFF) { }
+    [CompilerGenerated]
+    // RVA: 0x5C08498 Offset: 0x5C08498 VA: 0x5C08498
+    
+    [CompilerGenerated]
+
+LINE 1311040: public bool get_IsActSkillFowardFollowMoveDirection() { }
+    [CompilerGenerated]
+    // RVA: 0x5C084A4 Offset: 0x5C084A4 VA: 0x5C084A4
+    
+    [CompilerGenerated]
+
+LINE 1311044: public void set_IsActSkillFowardFollowMoveDirection(bool JMBIHKHIHFF) { }
+    [CompilerGenerated]
+    // RVA: 0x5C084B0 Offset: 0x5C084B0 VA: 0x5C084B0
+    
+    [CompilerGenerated]
+
+LINE 1311143: public bool IsTransformSkillTakingEffect() { }
+    
+    // RVA: 0x5B34370 Offset: 0x5B34370 VA: 0x5B34370
+    
+    // RVA: 0x5C006C4 Offset: 0x5C006C4 VA: 0x5C006C4
+
+LINE 1311185: public ResourceID MonkeyKingTransformResID() { }
+    
+    // RVA: 0x5C0B62C Offset: 0x5C0B62C VA: 0x5C0B62C
+    
+    // RVA: 0x5C0B7E0 Offset: 0x5C0B7E0 VA: 0x5C0B7E0
+
+LINE 1311188: public void BloodPoolTransformAnimExit() { }
+    
+    // RVA: 0x5C0B7E0 Offset: 0x5C0B7E0 VA: 0x5C0B7E0
+    
+    // RVA: 0x5C0B944 Offset: 0x5C0B944 VA: 0x5C0B944
+
+LINE 1311191: public Transform GetSkillTransformerParent(Player.CKNKKGAGBII NFGODEOKJDM) { }
+    
+    // RVA: 0x5C0B944 Offset: 0x5C0B944 VA: 0x5C0B944
+    
+    // RVA: 0x5AF5CBC Offset: 0x5AF5CBC VA: 0x5AF5CBC
+
+LINE 1311194: public void PutOnTransformer(Player.CKNKKGAGBII MECJNEJBGND) { }
+    
+    // RVA: 0x5AF5CBC Offset: 0x5AF5CBC VA: 0x5AF5CBC
+    
+    // RVA: 0x5B1A058 Offset: 0x5B1A058 VA: 0x5B1A058
+
+LINE 1311197: public Vector3 GetSkillTransformerCenter() { }
+    
+    // RVA: 0x5B1A058 Offset: 0x5B1A058 VA: 0x5B1A058
+    
+    // RVA: 0x5AF67BC Offset: 0x5AF67BC VA: 0x5AF67BC
+
+LINE 1311200: public void TakeOffTransformer() { }
+    
+    // RVA: 0x5AF67BC Offset: 0x5AF67BC VA: 0x5AF67BC
+    
+    // RVA: 0x5BEAA18 Offset: 0x5BEAA18 VA: 0x5BEAA18
+
+LINE 1311203: public bool IsInInvincibleTransform() { }
+    
+    // RVA: 0x5BEAA18 Offset: 0x5BEAA18 VA: 0x5BEAA18
+    
+    // RVA: 0x5AF5C5C Offset: 0x5AF5C5C VA: 0x5AF5C5C
+
+LINE 1311206: public bool IsInSkillTransform() { }
+    
+    // RVA: 0x5AF5C5C Offset: 0x5AF5C5C VA: 0x5AF5C5C
+    
+    // RVA: 0x5B082F8 Offset: 0x5B082F8 VA: 0x5B082F8
+
+LINE 1311209: public bool IsInGBFootBallTransform() { }
+    
+    // RVA: 0x5B082F8 Offset: 0x5B082F8 VA: 0x5B082F8
+    
+    // RVA: 0x5B341A8 Offset: 0x5B341A8 VA: 0x5B341A8
+
+LINE 1311212: public void ChangeSkillTransformVisibiliy() { }
+    
+    // RVA: 0x5B341A8 Offset: 0x5B341A8 VA: 0x5B341A8
+    
+    // RVA: 0x5C0BE24 Offset: 0x5C0BE24 VA: 0x5C0BE24
+
+LINE 1311230: public void SetVisibiliyByTransformer(bool POOILEMNPDH) { }
+    
+    // RVA: 0x5C0BC2C Offset: 0x5C0BC2C VA: 0x5C0BC2C
+    
+    // RVA: 0x5C0BFF4 Offset: 0x5C0BFF4 VA: 0x5C0BFF4
+
+LINE 1311242: public void PlayActiveSkillCameraAnim(ResourceID DHOAGPPIFPJ, float DKONFKCJICJ) { }
+    
+    // RVA: 0x5C0C884 Offset: 0x5C0C884 VA: 0x5C0C884
+    
+    // RVA: 0x5C0CDF4 Offset: 0x5C0CDF4 VA: 0x5C0CDF4
+
+LINE 1311245: public void ChangeCameraTypeFromActiveSkillToFollow() { }
+    
+    // RVA: 0x5C0CDF4 Offset: 0x5C0CDF4 VA: 0x5C0CDF4
+    
+    // RVA: 0x5C0CF44 Offset: 0x5C0CF44 VA: 0x5C0CF44
+
+LINE 1311248: public Transform GetActiveSkillCameraReferenceTransform() { }
+    
+    // RVA: 0x5C0CF44 Offset: 0x5C0CF44 VA: 0x5C0CF44
+    
+    // RVA: 0x5C0D020 Offset: 0x5C0D020 VA: 0x5C0D020
+
+LINE 1311254: public int SetAdditiveEffect(Material OJFIGLEONID, Camera AIBFFBBDMFG, JDKPNDFPAPC IFDAMALPENG = 5, float OBGKCOPBFAK = -1, Action<int> BILBMMECGCE, CameraEvent CIGCLFODFNA = 17, Action<int> IOMOHCKGHBA, bool EFGNICKABOP = False) { }
+    
+    // RVA: 0x5C0D200 Offset: 0x5C0D200 VA: 0x5C0D200
+    
+    // RVA: 0x5C0E6E8 Offset: 0x5C0E6E8 VA: 0x5C0E6E8
+
+LINE 1311536: private void MDCALMKMHLI(ResourceID BPKHAGEHPGH, Transform HJILECBGOBH) { }
+    
+    // RVA: 0x5C16B58 Offset: 0x5C16B58 VA: 0x5C16B58
+    
+    // RVA: 0x5C16D24 Offset: 0x5C16D24 VA: 0x5C16D24
+
+LINE 1311707: public bool IsSceneEditFreeCameraHiddenPlayer() { }
+    
+    // RVA: 0x5C1AACC Offset: 0x5C1AACC VA: 0x5C1AACC
+    
+    // RVA: 0x5C1A510 Offset: 0x5C1A510 VA: 0x5C1A510
+
+LINE 1311873: public EAvatarModelIngameType get_AvatarTransformSourceModelType() { }
+    [CompilerGenerated]
+    // RVA: 0x5C1E058 Offset: 0x5C1E058 VA: 0x5C1E058
+    
+    [CompilerGenerated]
+
+LINE 1311881: public EAvatarModelIngameType get_AvatarTransformTargetModelType() { }
+    [CompilerGenerated]
+    // RVA: 0x5C1E068 Offset: 0x5C1E068 VA: 0x5C1E068
+    
+    [CompilerGenerated]
+
+LINE 1311888: public void MarkTransformTransition(EAvatarModelIngameType ABOIEBPGOPA, EAvatarModelIngameType CCPIDIPIAJB) { }
+    
+    // RVA: 0x5C1E078 Offset: 0x5C1E078 VA: 0x5C1E078
+    
+    // RVA: 0x5C1E0F0 Offset: 0x5C1E0F0 VA: 0x5C1E0F0
+
+LINE 1311894: public AvatarTransformData get_AvaterTransformingData() { }
+    
+    // RVA: 0x5C1E148 Offset: 0x5C1E148 VA: 0x5C1E148
+    
+    // RVA: 0x5C1E200 Offset: 0x5C1E200 VA: 0x5C1E200
+
+LINE 1311897: public bool get_AvatarTransformerRowIsFemale() { }
+    
+    // RVA: 0x5C1E200 Offset: 0x5C1E200 VA: 0x5C1E200
+    
+    // RVA: 0x5C1E2DC Offset: 0x5C1E2DC VA: 0x5C1E2DC
+
+LINE 1311900: public SkinnedMeshRenderer[] GetAvatarTransformRenderers() { }
+    
+    // RVA: 0x5C1E2DC Offset: 0x5C1E2DC VA: 0x5C1E2DC
+    
+    // RVA: 0x5C1E3B8 Offset: 0x5C1E3B8 VA: 0x5C1E3B8
+
+LINE 1311903: public void MakeTransformEffectVisible(bool GCDNEOOIDCF) { }
+    
+    // RVA: 0x5C1E3B8 Offset: 0x5C1E3B8 VA: 0x5C1E3B8
+    
+    [CompilerGenerated]
+
+LINE 1311907: public uint get_TransformerID() { }
+    [CompilerGenerated]
+    // RVA: 0x5C1E4AC Offset: 0x5C1E4AC VA: 0x5C1E4AC
+    
+    [CompilerGenerated]
+
+LINE 1311914: public bool IsPlayingTransformAnim() { }
+    
+    // RVA: 0x5B71618 Offset: 0x5B71618 VA: 0x5B71618
+    
+    // RVA: 0x5C1E4BC Offset: 0x5C1E4BC VA: 0x5C1E4BC
+
+LINE 1311917: public void MarkTransformAnimPlaying(ResourceID EGAHPBKFIEN) { }
+    
+    // RVA: 0x5C1E4BC Offset: 0x5C1E4BC VA: 0x5C1E4BC
+    
+    // RVA: 0x5C1E524 Offset: 0x5C1E524 VA: 0x5C1E524
+
+LINE 1311920: public void PlayTransformer(uint EHPFPGALJPM, Action<bool> PKDILIFGKIM, EAvatarModelIngameType EDPCPMOEDOO = 0) { }
+    
+    // RVA: 0x5C1E524 Offset: 0x5C1E524 VA: 0x5C1E524
+    
+    // RVA: 0x5C1E840 Offset: 0x5C1E840 VA: 0x5C1E840
+
+LINE 1311935: private void ACEDEHNOKFK(TransformData JPDPCHLPLKM, bool FBAPNBIODFJ) { }
+    
+    // RVA: 0x5C1FAD4 Offset: 0x5C1FAD4 VA: 0x5C1FAD4
+    
+    // RVA: 0x5C00954 Offset: 0x5C00954 VA: 0x5C00954
+
+LINE 1311938: public void TryCacheTransformCollection() { }
+    
+    // RVA: 0x5C00954 Offset: 0x5C00954 VA: 0x5C00954
+    
+    // RVA: 0x5C00D78 Offset: 0x5C00D78 VA: 0x5C00D78
+
+LINE 1311941: public void TryCacheTransformCollection3P() { }
+    
+    // RVA: 0x5C00D78 Offset: 0x5C00D78 VA: 0x5C00D78
+    
+    // RVA: 0x5C20B68 Offset: 0x5C20B68 VA: 0x5C20B68 Slot: 329
+
+LINE 1311944: public virtual bool CanAvatarTransform() { }
+    
+    // RVA: 0x5C20B68 Offset: 0x5C20B68 VA: 0x5C20B68 Slot: 329
+    
+    // RVA: 0x5C20BC0 Offset: 0x5C20BC0 VA: 0x5C20BC0
+
+LINE 1311947: public void TrySwitchToAvatarTransformer(uint DACLCHIKPMD, uint OFHPBINJCKI) { }
+    
+    // RVA: 0x5C20BC0 Offset: 0x5C20BC0 VA: 0x5C20BC0
+    
+    // RVA: 0x5C21894 Offset: 0x5C21894 VA: 0x5C21894
+
+LINE 1311953: private void HPIPDPCAIJL(AvatarTransformData BAEEFHFKOJL, ResourceID OCFCMKPKFDJ, GameObject BIDKJNLKBJB) { }
+    
+    // RVA: 0x5C213CC Offset: 0x5C213CC VA: 0x5C213CC
+    
+    // RVA: 0x5B236F0 Offset: 0x5B236F0 VA: 0x5B236F0
+
+LINE 1311956: public void QuitAvatarTransformer(bool LHGPOBFDHDN = False) { }
+    
+    // RVA: 0x5B236F0 Offset: 0x5B236F0 VA: 0x5B236F0
+    
+    // RVA: 0x5C22B10 Offset: 0x5C22B10 VA: 0x5C22B10
+
+LINE 1311962: private void LAGLBBGIGBM(AvatarTransformData BAEEFHFKOJL, GameObject BIDKJNLKBJB) { }
+    
+    // RVA: 0x5C215EC Offset: 0x5C215EC VA: 0x5C215EC
+    
+    // RVA: 0x5C22800 Offset: 0x5C22800 VA: 0x5C22800
+
+LINE 1311971: public bool canShowAvatarTransform(AvatarTransformData BHALEMFNGJN) { }
+    
+    // RVA: 0x5C21084 Offset: 0x5C21084 VA: 0x5C21084
+    
+    // RVA: 0x5BEEB0C Offset: 0x5BEEB0C VA: 0x5BEEB0C
+
+LINE 1311977: public virtual void OnTransformerChanged(Transform GKLCKGBNGHN) { }
+    
+    // RVA: 0x5C22D68 Offset: 0x5C22D68 VA: 0x5C22D68 Slot: 330
+    
+    // RVA: 0x5C22F0C Offset: 0x5C22F0C VA: 0x5C22F0C
+
+LINE 1312112: public override ITransformNode GetTransformNode(string AJMECPJJKMB) { }
+    [IDTag(2)]
+    // RVA: 0x5C260B4 Offset: 0x5C260B4 VA: 0x5C260B4 Slot: 29
+    
+    // RVA: 0x5C26128 Offset: 0x5C26128 VA: 0x5C26128
+
+LINE 1312119: public void GetTransformNode(Dictionary<string, Action<Player.ADMNGLOGIDL>> EFJAFCHJHCE) { }
+    [IDTag(1)]
+    // RVA: 0x5B3C1B8 Offset: 0x5B3C1B8 VA: 0x5B3C1B8
+    
+    [IDTag(0)]
+
+LINE 1312123: public void GetTransformNode(List<string> CCBFLALBFCO, Dictionary<string, Player.ADMNGLOGIDL> FMIGLIIMPCH) { }
+    [IDTag(0)]
+    // RVA: 0x5B3C12C Offset: 0x5B3C12C VA: 0x5B3C12C
+    
+    [CompilerGenerated]
+
+LINE 1312398: public void UpdateClimbCamera(float JGPEBEGNBGC, float JFNNEFJACOK) { }
+    
+    // RVA: 0x5B89CC8 Offset: 0x5B89CC8 VA: 0x5B89CC8
+    
+    // RVA: 0x5C2CE80 Offset: 0x5C2CE80 VA: 0x5C2CE80
+
+LINE 1312663: public bool get_IsPlayingEmoteWithCameraAnim() { }
+    
+    // RVA: 0x5C36264 Offset: 0x5C36264 VA: 0x5C36264
+    
+    // RVA: 0x5C362C8 Offset: 0x5C362C8 VA: 0x5C362C8
+
+LINE 1312765: public void PlayEmoteCameraAnimation(ResourceID BLGFFDBDDEN) { }
+    
+    // RVA: 0x5C3B10C Offset: 0x5C3B10C VA: 0x5C3B10C
+    
+    // RVA: 0x5BD32E0 Offset: 0x5BD32E0 VA: 0x5BD32E0
+
+LINE 1312768: public void StopEmoteCameraAnimation() { }
+    
+    // RVA: 0x5BD32E0 Offset: 0x5BD32E0 VA: 0x5BD32E0
+    
+    // RVA: 0x5C3B618 Offset: 0x5C3B618 VA: 0x5C3B618
+
+LINE 1312771: public Transform GetEmoteCameraReferenceTransform() { }
+    
+    // RVA: 0x5C3B618 Offset: 0x5C3B618 VA: 0x5C3B618
+    
+    // RVA: 0x5C3B6F4 Offset: 0x5C3B6F4 VA: 0x5C3B6F4
+
+LINE 1312774: public Animator GetEmoteCameraAnimator() { }
+    
+    // RVA: 0x5C3B6F4 Offset: 0x5C3B6F4 VA: 0x5C3B6F4
+    
+    // RVA: 0x5BDD1A4 Offset: 0x5BDD1A4 VA: 0x5BDD1A4
+
+LINE 1312837: public float GetExecutionCameraFinishLerpTime() { }
+    
+    // RVA: 0x5C3E588 Offset: 0x5C3E588 VA: 0x5C3E588
+    
+    // RVA: 0x5C3E5F8 Offset: 0x5C3E5F8 VA: 0x5C3E5F8
+
+LINE 1312912: public void ChangeExecutionCameToFollow(bool FPOFNNGNDAO = False) { }
+    
+    // RVA: 0x5C41F18 Offset: 0x5C41F18 VA: 0x5C41F18
+    
+    // RVA: 0x5C3F814 Offset: 0x5C3F814 VA: 0x5C3F814
+
+LINE 1312915: public static void ChangeCameTypeFromExecutionSkillToFollow(Player CCPIDIPIAJB, bool FPOFNNGNDAO = False) { }
+    
+    // RVA: 0x5C3F814 Offset: 0x5C3F814 VA: 0x5C3F814
+    
+    // RVA: 0x5C3E064 Offset: 0x5C3E064 VA: 0x5C3E064
+
+LINE 1312924: private void PPMHBKFCJAO(LJFBECKELBP JLJAOFOHGJB, ref Transform FPBLPOKPEFD, Transform LEHNEMMIFLA, bool BAFLCJGOBCA, bool BCMHGKBMKJI) { }
+    
+    // RVA: 0x5C40CFC Offset: 0x5C40CFC VA: 0x5C40CFC
+    
+    // RVA: 0x5B2A644 Offset: 0x5B2A644 VA: 0x5B2A644
+
+LINE 1312930: public Transform GetCameraReferenceTransform() { }
+    
+    // RVA: 0x5C42180 Offset: 0x5C42180 VA: 0x5C42180
+    
+    // RVA: 0x5B06DC4 Offset: 0x5B06DC4 VA: 0x5B06DC4
+
+LINE 1313113: public static uint get_DefaultFollowMoveEmoteID() { }
+    
+    // RVA: 0x5C48C5C Offset: 0x5C48C5C VA: 0x5C48C5C
+    
+    // RVA: 0x5C48D4C Offset: 0x5C48D4C VA: 0x5C48D4C
+
+LINE 1313116: public static bool IsPaidFollowMoveEmote(uint HBPOJMNDCDH) { }
+    
+    // RVA: 0x5C48D4C Offset: 0x5C48D4C VA: 0x5C48D4C
+    
+    // RVA: 0x5C48E44 Offset: 0x5C48E44 VA: 0x5C48E44
+
+LINE 1313134: public HMGPJFPFGNN get_FollowEmoteTeamID() { }
+    
+    // RVA: 0x5C49730 Offset: 0x5C49730 VA: 0x5C49730
+    
+    // RVA: 0x5C4979C Offset: 0x5C4979C VA: 0x5C4979C
+
+LINE 1313137: public HMGPJFPFGNN get_FollowEmoteLeaderID() { }
+    
+    // RVA: 0x5C4979C Offset: 0x5C4979C VA: 0x5C4979C
+    
+    // RVA: 0x5C4980C Offset: 0x5C4980C VA: 0x5C4980C
+
+LINE 1313143: public static bool IsFollowMoveEmoteSkinBypassScene() { }
+    
+    // RVA: 0x5C498DC Offset: 0x5C498DC VA: 0x5C498DC
+    
+    // RVA: 0x5C499F4 Offset: 0x5C499F4 VA: 0x5C499F4
+
+LINE 1313149: public EBLOHCPPINK get_FollowMode() { }
+    
+    // RVA: 0x5C49AE0 Offset: 0x5C49AE0 VA: 0x5C49AE0
+    
+    // RVA: 0x5C49B38 Offset: 0x5C49B38 VA: 0x5C49B38
+
+LINE 1313161: public bool get_IsFollowing() { }
+    
+    // RVA: 0x5B9FCB8 Offset: 0x5B9FCB8 VA: 0x5B9FCB8
+    
+    // RVA: 0x5C4A4C8 Offset: 0x5C4A4C8 VA: 0x5C4A4C8
+
+LINE 1313164: public bool get_IsFollowEmoteActiveLeader() { }
+    
+    // RVA: 0x5C4A4C8 Offset: 0x5C4A4C8 VA: 0x5C4A4C8
+    
+    // RVA: 0x5C4A550 Offset: 0x5C4A550 VA: 0x5C4A550
+
+LINE 1313167: public bool get_ShouldShowFollowEmoteDriverEntryAfterBreak() { }
+    
+    // RVA: 0x5C4A550 Offset: 0x5C4A550 VA: 0x5C4A550
+    
+    // RVA: 0x5C4A5B4 Offset: 0x5C4A5B4 VA: 0x5C4A5B4
+
+LINE 1313170: public bool get_ShouldSuppressFollowEmoteFirstFollowBubble() { }
+    
+    // RVA: 0x5C4A5B4 Offset: 0x5C4A5B4 VA: 0x5C4A5B4
+    
+    // RVA: 0x5C4A618 Offset: 0x5C4A618 VA: 0x5C4A618
+
+LINE 1313173: public bool CanBeFollowEmoteTarget() { }
+    
+    // RVA: 0x5C4A618 Offset: 0x5C4A618 VA: 0x5C4A618
+    
+    // RVA: 0x5C4A7E0 Offset: 0x5C4A7E0 VA: 0x5C4A7E0
+
+LINE 1313197: public bool TryRequestJoinFollowMoveEmote(HMGPJFPFGNN CFIBGDPNLHI) { }
+    
+    // RVA: 0x5C4B06C Offset: 0x5C4B06C VA: 0x5C4B06C
+    
+    // RVA: 0x5C4B964 Offset: 0x5C4B964 VA: 0x5C4B964
+
+LINE 1313203: public bool IsFollowMoveBecomeLeaderBlockedState() { }
+    
+    // RVA: 0x5C4B9BC Offset: 0x5C4B9BC VA: 0x5C4B9BC
+    
+    // RVA: 0x5C4BB40 Offset: 0x5C4BB40 VA: 0x5C4BB40
+
+LINE 1313212: public bool IsInFollowEmoteState() { }
+    
+    // RVA: 0x5B71E24 Offset: 0x5B71E24 VA: 0x5B71E24
+    
+    // RVA: 0x5BD3A98 Offset: 0x5BD3A98 VA: 0x5BD3A98
+
+LINE 1313215: public bool IsFollowEmotePassenger() { }
+    
+    // RVA: 0x5BD3A98 Offset: 0x5BD3A98 VA: 0x5BD3A98
+    
+    // RVA: 0x5C4BE00 Offset: 0x5C4BE00 VA: 0x5C4BE00
+
+LINE 1313221: public bool HasPredictedExitFollowLocally() { }
+    
+    // RVA: 0x5B9ED9C Offset: 0x5B9ED9C VA: 0x5B9ED9C
+    
+    // RVA: 0x5C4BEC0 Offset: 0x5C4BEC0 VA: 0x5C4BEC0
+
+LINE 1313224: public bool ShouldPreservePredictedFollowExitPose() { }
+    
+    // RVA: 0x5C4BEC0 Offset: 0x5C4BEC0 VA: 0x5C4BEC0
+    
+    // RVA: 0x5B59630 Offset: 0x5B59630 VA: 0x5B59630
+
+LINE 1313233: public bool CanShowFollowMoveEmoteJoinHudAction() { }
+    
+    // RVA: 0x5B58FC4 Offset: 0x5B58FC4 VA: 0x5B58FC4
+    
+    // RVA: 0x5C4C1B0 Offset: 0x5C4C1B0 VA: 0x5C4C1B0
+
+LINE 1313236: public bool CanShowFollowMoveEmoteJoinHudActionForTarget(uint ALHLOGHNGIC) { }
+    
+    // RVA: 0x5C4C1B0 Offset: 0x5C4C1B0 VA: 0x5C4C1B0
+    
+    // RVA: 0x5C4C2F0 Offset: 0x5C4C2F0 VA: 0x5C4C2F0
+
+LINE 1313242: public bool IsFollowEmoteLeaderPlayingPaidMoveEmote() { }
+    
+    // RVA: 0x5C4C608 Offset: 0x5C4C608 VA: 0x5C4C608
+    
+    // RVA: 0x5C4C8B0 Offset: 0x5C4C8B0 VA: 0x5C4C8B0
+
+LINE 1313245: public bool IsFollowEmoteButtonBlocked(bool EEPFKAAMOCF = False) { }
+    
+    // RVA: 0x5C4C8B0 Offset: 0x5C4C8B0 VA: 0x5C4C8B0
+    
+    // RVA: 0x5C4CA88 Offset: 0x5C4CA88 VA: 0x5C4CA88
+
+LINE 1313248: public bool CanRequestFollowEmoteDriver(bool EEPFKAAMOCF = True) { }
+    
+    // RVA: 0x5C4CA88 Offset: 0x5C4CA88 VA: 0x5C4CA88
+    
+    // RVA: 0x5C4CB68 Offset: 0x5C4CB68 VA: 0x5C4CB68
+
+LINE 1313251: public bool TryRequestFollowEmoteDriver() { }
+    
+    // RVA: 0x5C4CB68 Offset: 0x5C4CB68 VA: 0x5C4CB68
+    
+    // RVA: 0x5C4D088 Offset: 0x5C4D088 VA: 0x5C4D088
+
+LINE 1313254: public bool TryRequestFollowEmoteDriverByFollowMoveButton() { }
+    
+    // RVA: 0x5C4D088 Offset: 0x5C4D088 VA: 0x5C4D088
+    
+    // RVA: 0x5C4D224 Offset: 0x5C4D224 VA: 0x5C4D224
+
+LINE 1313257: public bool TryRequestFollowEmoteDriverByEmotionItem(uint HBPOJMNDCDH) { }
+    
+    // RVA: 0x5C4D224 Offset: 0x5C4D224 VA: 0x5C4D224
+    
+    // RVA: 0x5C4CD14 Offset: 0x5C4CD14 VA: 0x5C4CD14
+
+LINE 1313264: public void SetFollowTarget(HMGPJFPFGNN CCPIDIPIAJB) { }
+    [IDTag(1)]
+    // RVA: 0x5C4D5B8 Offset: 0x5C4D5B8 VA: 0x5C4D5B8
+    
+    [IDTag(0)]
+
+LINE 1313268: public void SetFollowTarget(HMGPJFPFGNN CCPIDIPIAJB, HMGPJFPFGNN MEKEKFPNCEF) { }
+    [IDTag(0)]
+    // RVA: 0x5C4D6B0 Offset: 0x5C4D6B0 VA: 0x5C4D6B0
+    
+    // RVA: 0x5C4D8B8 Offset: 0x5C4D8B8 VA: 0x5C4D8B8
+
+LINE 1313271: public void SetFollowEmoteActiveLeaderFlag(bool JCJICEOADFH) { }
+    
+    // RVA: 0x5C4D8B8 Offset: 0x5C4D8B8 VA: 0x5C4D8B8
+    
+    // RVA: 0x5C4D95C Offset: 0x5C4D95C VA: 0x5C4D95C
+
+LINE 1313274: public void SetFollowMode(EBLOHCPPINK MCKPAINKNPJ, bool KFICMEEBAKJ = False) { }
+    
+    // RVA: 0x5C4D95C Offset: 0x5C4D95C VA: 0x5C4D95C
+    
+    // RVA: 0x5C3878C Offset: 0x5C3878C VA: 0x5C3878C
+
+LINE 1313277: public void RequestCancelFollow(bool PBPMODFFPHD = False) { }
+    
+    // RVA: 0x5C3878C Offset: 0x5C3878C VA: 0x5C3878C
+    
+    // RVA: 0x5C4E1D4 Offset: 0x5C4E1D4 VA: 0x5C4E1D4
+
+LINE 1313289: public void TryReportLeaderFollowEmoteActionInterrupt(CIHPKKHNGCH JNHAGFAKJPF = 15) { }
+    
+    // RVA: 0x5B9FD1C Offset: 0x5B9FD1C VA: 0x5B9FD1C
+    
+    // RVA: 0x5C4E544 Offset: 0x5C4E544 VA: 0x5C4E544
+
+LINE 1313292: public void CancelFollowEmoteByOperationInput(bool LAJLMBHAOAK = True) { }
+    
+    // RVA: 0x5C4E544 Offset: 0x5C4E544 VA: 0x5C4E544
+    
+    // RVA: 0x5C4E72C Offset: 0x5C4E72C VA: 0x5C4E72C
+
+LINE 1313295: public void PredictExitFollowLocally() { }
+    
+    // RVA: 0x5C4E72C Offset: 0x5C4E72C VA: 0x5C4E72C
+    
+    // RVA: 0x5C4EA34 Offset: 0x5C4EA34 VA: 0x5C4EA34
+
+LINE 1313298: public bool TryPredictExitFollowToPose(JKLBHBEFFAI AECDEACBOPA) { }
+    
+    // RVA: 0x5C4EA34 Offset: 0x5C4EA34 VA: 0x5C4EA34
+    
+    // RVA: 0x5C4EBDC Offset: 0x5C4EBDC VA: 0x5C4EBDC
+
+LINE 1313301: public bool get_IsFollowJumpPoseLocked() { }
+    
+    // RVA: 0x5C4EBDC Offset: 0x5C4EBDC VA: 0x5C4EBDC
+    
+    // RVA: 0x5C4ECA8 Offset: 0x5C4ECA8 VA: 0x5C4ECA8
+
+LINE 1313304: public bool TryConsumeFollowPoseInput(JKLBHBEFFAI AECDEACBOPA) { }
+    
+    // RVA: 0x5C4ECA8 Offset: 0x5C4ECA8 VA: 0x5C4ECA8
+    
+    // RVA: 0x5C4EDC8 Offset: 0x5C4EDC8 VA: 0x5C4EDC8
+
+LINE 1313307: public void RequestFollowJump() { }
+    
+    // RVA: 0x5C4EDC8 Offset: 0x5C4EDC8 VA: 0x5C4EDC8
+    
+    // RVA: 0x5C4BF7C Offset: 0x5C4BF7C VA: 0x5C4BF7C
+
+LINE 1313313: public void InterruptFollowMoveEmoteOnTeleport() { }
+    
+    // RVA: 0x5C4EF4C Offset: 0x5C4EF4C VA: 0x5C4EF4C
+    
+    // RVA: 0x5B71ED8 Offset: 0x5B71ED8 VA: 0x5B71ED8
+
+LINE 1313316: public void CancelFollow(bool PBPMODFFPHD = False) { }
+    
+    // RVA: 0x5B71ED8 Offset: 0x5B71ED8 VA: 0x5B71ED8
+    
+    // RVA: 0x5C4EFF8 Offset: 0x5C4EFF8 VA: 0x5C4EFF8
+
+LINE 1313331: public void TryCancelFollowEmoteForOperationInput() { }
+    
+    // RVA: 0x5B9E884 Offset: 0x5B9E884 VA: 0x5B9E884
+    
+    // RVA: 0x5C4FBA8 Offset: 0x5C4FBA8 VA: 0x5C4FBA8
+
+LINE 1313334: public void InterruptFollowEmoteOnIceWallRelease() { }
+    
+    // RVA: 0x5C4FBA8 Offset: 0x5C4FBA8 VA: 0x5C4FBA8
+    
+    // RVA: 0x5C4FCC8 Offset: 0x5C4FCC8 VA: 0x5C4FCC8
+
+LINE 1313337: public void LeaveFollowAndStopEmoteOnStealthEnter() { }
+    
+    // RVA: 0x5C4FCC8 Offset: 0x5C4FCC8 VA: 0x5C4FCC8
+    
+    // RVA: 0x5B96330 Offset: 0x5B96330 VA: 0x5B96330
+
+LINE 1313340: public void InterruptFollowEmoteOnLeaderFire(LLKBKJNHFAO KLICAHOKIPO) { }
+    
+    // RVA: 0x5B96330 Offset: 0x5B96330 VA: 0x5B96330
+    
+    // RVA: 0x5C4FDF0 Offset: 0x5C4FDF0 VA: 0x5C4FDF0
+
+LINE 1313346: public bool TryLeaveFollowMoveEmoteForSightToggle(LGDPEFPFOBK GEJJCKLJBDB, JDGEPLPBDMC GFGIDOPGHDG) { }
+    
+    // RVA: 0x5C4FEA8 Offset: 0x5C4FEA8 VA: 0x5C4FEA8
+    
+    // RVA: 0x5C5004C Offset: 0x5C5004C VA: 0x5C5004C
+
+LINE 1313349: public bool TryLeaveFollowMoveEmoteForFire(JDGEPLPBDMC GFGIDOPGHDG) { }
+    
+    // RVA: 0x5C5004C Offset: 0x5C5004C VA: 0x5C5004C
+    
+    // RVA: 0x5C4D474 Offset: 0x5C4D474 VA: 0x5C4D474
+
+LINE 1313352: public bool RequestDisbandFollowTeamAsLeader() { }
+    
+    // RVA: 0x5C4D474 Offset: 0x5C4D474 VA: 0x5C4D474
+    
+    // RVA: 0x5C4E664 Offset: 0x5C4E664 VA: 0x5C4E664
+
+LINE 1313355: public bool RequestStopFollowLeaderEmoteKeepQueue() { }
+    
+    // RVA: 0x5C4E664 Offset: 0x5C4E664 VA: 0x5C4E664
+    
+    // RVA: 0x5C501E4 Offset: 0x5C501E4 VA: 0x5C501E4
+
+LINE 1313358: public void ApplyServerFollowMoveEmoteStop() { }
+    
+    // RVA: 0x5C501E4 Offset: 0x5C501E4 VA: 0x5C501E4
+    
+    // RVA: 0x5C4CD74 Offset: 0x5C4CD74 VA: 0x5C4CD74
+
+LINE 1313361: public void RequestPlayFollowDriverEmote(uint HBPOJMNDCDH = 0, bool LKFOJNAHPFI = False) { }
+    
+    // RVA: 0x5C4CD74 Offset: 0x5C4CD74 VA: 0x5C4CD74
+    
+    // RVA: 0x5C504E0 Offset: 0x5C504E0 VA: 0x5C504E0
+
+LINE 1313409: public bool CanRequestJoinOtherFollowEmote(HMGPJFPFGNN CFIBGDPNLHI, bool CAEGAAADOBD = False) { }
+    
+    // RVA: 0x5C51554 Offset: 0x5C51554 VA: 0x5C51554
+    
+    // RVA: 0x5C4B3F0 Offset: 0x5C4B3F0 VA: 0x5C4B3F0
+
+LINE 1313412: public void RequestJoinOtherFollowEmote(uint DCHNCGFFOFM) { }
+    
+    // RVA: 0x5C4B3F0 Offset: 0x5C4B3F0 VA: 0x5C4B3F0
+    
+    // RVA: 0x5C516F4 Offset: 0x5C516F4 VA: 0x5C516F4
+
+LINE 1313418: public void EnsureCabinVisibleForFollowEmote() { }
+    
+    // RVA: 0x5C517E4 Offset: 0x5C517E4 VA: 0x5C517E4
+    
+    // RVA: 0x5C518F8 Offset: 0x5C518F8 VA: 0x5C518F8
+
+LINE 1313466: public void PlayFollowMoveEmote(uint KEKDMJBGJNA = 0, int HHCIIONKMIC = -1, bool AHPCFBBMODN = True, Player KHJBOLAOENH) { }
+    
+    // RVA: 0x5C492B8 Offset: 0x5C492B8 VA: 0x5C492B8
+    
+    // RVA: 0x5C52EC4 Offset: 0x5C52EC4 VA: 0x5C52EC4
+
+LINE 1313472: public void PlayFollowEmoteSound() { }
+    
+    // RVA: 0x5C53070 Offset: 0x5C53070 VA: 0x5C53070
+    
+    // RVA: 0x5C53214 Offset: 0x5C53214 VA: 0x5C53214
+
+LINE 1313475: public void UpdateFollowEmoteSound() { }
+    
+    // RVA: 0x5C53214 Offset: 0x5C53214 VA: 0x5C53214
+    
+    // RVA: 0x5B71FEC Offset: 0x5B71FEC VA: 0x5B71FEC
+
+LINE 1313478: public void StopFollowEmoteSound() { }
+    
+    // RVA: 0x5B71FEC Offset: 0x5B71FEC VA: 0x5B71FEC
+    
+    // RVA: 0x5C3802C Offset: 0x5C3802C VA: 0x5C3802C
+
+LINE 1313481: public void ChangeFollowEmoteCamera(bool FEAKNICFIJP) { }
+    
+    // RVA: 0x5C3802C Offset: 0x5C3802C VA: 0x5C3802C
+    
+    // RVA: 0x5C4E820 Offset: 0x5C4E820 VA: 0x5C4E820
+
+LINE 1313490: public bool CheckFollowEmoteInterrupt() { }
+    
+    // RVA: 0x5B7121C Offset: 0x5B7121C VA: 0x5B7121C
+    
+    // RVA: 0x5C53AFC Offset: 0x5C53AFC VA: 0x5C53AFC
+
+LINE 1313493: public void InterruptFollowEmoteOnMovePlatformTouch() { }
+    
+    // RVA: 0x5C53AFC Offset: 0x5C53AFC VA: 0x5C53AFC
+    
+    // RVA: 0x5C53820 Offset: 0x5C53820 VA: 0x5C53820
+
+LINE 1313503: public void InterruptFollowEmoteOnSpecialLocomotionEntry() { }
+    [IDTag(1)]
+    // RVA: 0x5BE643C Offset: 0x5BE643C VA: 0x5BE643C
+    
+    [IDTag(0)]
+
+LINE 1313507: public void InterruptFollowEmoteOnSpecialLocomotionEntry(CIHPKKHNGCH JNHAGFAKJPF) { }
+    [IDTag(0)]
+    // RVA: 0x5BC2758 Offset: 0x5BC2758 VA: 0x5BC2758
+    
+    // RVA: 0x5B491E4 Offset: 0x5B491E4 VA: 0x5B491E4
+
+LINE 1313694: private Transform KOOHBCFFNND(Transform DMNLKHIKMBH) { }
+    
+    // RVA: 0x5C5B864 Offset: 0x5C5B864 VA: 0x5C5B864
+    
+    // RVA: 0x5C5B9C4 Offset: 0x5C5B9C4 VA: 0x5C5B9C4
+
+LINE 1313866: public Quaternion UpdateFollowEmoteCameraRotationWithInput(Quaternion KIGHAHKLIFD) { }
+    
+    // RVA: 0x5C629D8 Offset: 0x5C629D8 VA: 0x5C629D8
+    
+    // RVA: 0x5C622D8 Offset: 0x5C622D8 VA: 0x5C622D8
+
+LINE 1313884: public void UpdateClimbCameraHighFrame(float JGPEBEGNBGC, float JFNNEFJACOK) { }
+    
+    // RVA: 0x5C60BF8 Offset: 0x5C60BF8 VA: 0x5C60BF8
+    
+    // RVA: 0x5C60C8C Offset: 0x5C60C8C VA: 0x5C60C8C
+
+LINE 1314183: private static bool DHJNJCBNIKD(Camera EJEOIJHHHGE, Vector3 CABHIFKGMCO) { }
+    
+    // RVA: 0x5C6A690 Offset: 0x5C6A690 VA: 0x5C6A690
+    
+    // RVA: 0x5C6D2E4 Offset: 0x5C6D2E4 VA: 0x5C6D2E4
+
+LINE 1314219: private static Vector3 IKMOPKGNBCI(Camera EJEOIJHHHGE, Vector2 ADNCIMDFAEL, Vector3 PEPEEBKDHDJ, Vector3 JBIJFIGOFMH, out float HIIBDFLFKIG) { }
+    
+    // RVA: 0x5C6E9FC Offset: 0x5C6E9FC VA: 0x5C6E9FC
+    
+    // RVA: 0x5C6ED48 Offset: 0x5C6ED48 VA: 0x5C6ED48
+
+LINE 1314222: private static Vector3 EIIMAAPIHJK(Player KNGJNFIOGDP, Camera EJEOIJHHHGE, Vector3 JJOEDJDGBGH) { }
+    
+    // RVA: 0x5C6ED48 Offset: 0x5C6ED48 VA: 0x5C6ED48
+    
+    // RVA: 0x5C6EF60 Offset: 0x5C6EF60 VA: 0x5C6EF60
+
+LINE 1314384: public virtual void SendJSGhostFollowClick() { }
+    
+    // RVA: 0x5C75C9C Offset: 0x5C75C9C VA: 0x5C75C9C Slot: 359
+    
+    // RVA: 0x5C74B68 Offset: 0x5C74B68 VA: 0x5C74B68
+
+LINE 1314459: public bool IsDeadJSGhostFollowing() { }
+    
+    // RVA: 0x5C760C4 Offset: 0x5C760C4 VA: 0x5C760C4
+    
+    // RVA: 0x5C7832C Offset: 0x5C7832C VA: 0x5C7832C
+
+LINE 1314462: public HMGPJFPFGNN get_DeadJSGhostFollowTargetID() { }
+    
+    // RVA: 0x5C7832C Offset: 0x5C7832C VA: 0x5C7832C
+    
+    // RVA: 0x5C74F6C Offset: 0x5C74F6C VA: 0x5C74F6C
+
+LINE 1314465: public bool TryFollowDeadJSGhostTarget(HMGPJFPFGNN CCPIDIPIAJB) { }
+    
+    // RVA: 0x5C74F6C Offset: 0x5C74F6C VA: 0x5C74F6C
+    
+    // RVA: 0x5C78528 Offset: 0x5C78528 VA: 0x5C78528
+
+LINE 1314468: public void ToggleOrSwitchDeadJSGhostFollow() { }
+    
+    // RVA: 0x5C78528 Offset: 0x5C78528 VA: 0x5C78528
+    
+    // RVA: 0x5C78788 Offset: 0x5C78788 VA: 0x5C78788
+
+LINE 1314471: public bool CanSwitchFollowDeadJSGhostTeammate() { }
+    
+    // RVA: 0x5C78788 Offset: 0x5C78788 VA: 0x5C78788
+    
+    // RVA: 0x5C78654 Offset: 0x5C78654 VA: 0x5C78654
+
+LINE 1314474: public void StartFollowDeadJSGhostTeammate() { }
+    
+    // RVA: 0x5C78654 Offset: 0x5C78654 VA: 0x5C78654
+    
+    // RVA: 0x5C764A8 Offset: 0x5C764A8 VA: 0x5C764A8
+
+LINE 1314477: public void SwitchNextFollowDeadJSGhostTeammate() { }
+    
+    // RVA: 0x5C764A8 Offset: 0x5C764A8 VA: 0x5C764A8
+    
+    // RVA: 0x5C755D4 Offset: 0x5C755D4 VA: 0x5C755D4
+
+LINE 1314480: public void StopFollowDeadJSGhostTeammate() { }
+    
+    // RVA: 0x5C755D4 Offset: 0x5C755D4 VA: 0x5C755D4
+    
+    // RVA: 0x5C7839C Offset: 0x5C7839C VA: 0x5C7839C
+
+LINE 1314495: public Transform AcquireDeadJSGhostFollowSlot(uint AOONPDHBFHA) { }
+    
+    // RVA: 0x5C794B8 Offset: 0x5C794B8 VA: 0x5C794B8
+    
+    // RVA: 0x5C79910 Offset: 0x5C79910 VA: 0x5C79910
+
+LINE 1314498: public int GetDeadJSGhostFollowSlot(uint AOONPDHBFHA) { }
+    
+    // RVA: 0x5C79910 Offset: 0x5C79910 VA: 0x5C79910
+    
+    // RVA: 0x5C79A28 Offset: 0x5C79A28 VA: 0x5C79A28
+
+LINE 1314501: public void ReleaseDeadJSGhostFollowSlot(uint AOONPDHBFHA) { }
+    
+    // RVA: 0x5C79A28 Offset: 0x5C79A28 VA: 0x5C79A28
+    
+    // RVA: 0x5C79AC8 Offset: 0x5C79AC8 VA: 0x5C79AC8
+
+LINE 1314504: public bool IsDeadJSGhostFollowMateModelHidden() { }
+    
+    // RVA: 0x5C79AC8 Offset: 0x5C79AC8 VA: 0x5C79AC8
+    
+    // RVA: 0x5C79B24 Offset: 0x5C79B24 VA: 0x5C79B24
+
+LINE 1314507: public void HideDeadJSGhostFollowMateModel() { }
+    
+    // RVA: 0x5C79B24 Offset: 0x5C79B24 VA: 0x5C79B24
+    
+    // RVA: 0x5C7A038 Offset: 0x5C7A038 VA: 0x5C7A038
+
+LINE 1314510: public void HideDeadJSGhostFollowMateModelWhileFiring() { }
+    
+    // RVA: 0x5C7A038 Offset: 0x5C7A038 VA: 0x5C7A038
+    
+    // RVA: 0x5C7A0E8 Offset: 0x5C7A0E8 VA: 0x5C7A0E8
+
+LINE 1314513: public void StopHideDeadJSGhostFollowMateModelWhileFiring() { }
+    
+    // RVA: 0x5C7A0E8 Offset: 0x5C7A0E8 VA: 0x5C7A0E8
+    
+    // RVA: 0x5C79EAC Offset: 0x5C79EAC VA: 0x5C79EAC
+
+LINE 1314528: public void ResetDeadJSGhostFollowState() { }
+    
+    // RVA: 0x5B2D158 Offset: 0x5B2D158 VA: 0x5B2D158
+    
+    // RVA: 0x5C79648 Offset: 0x5C79648 VA: 0x5C79648
+
+LINE 1315533: public void PostParachutingTransformChange(Transform AGKEFFCFDLL, float JFNNEFJACOK) { }
+    
+    // RVA: 0x5C96E24 Offset: 0x5C96E24 VA: 0x5C96E24
+    
+    // RVA: 0x5C96BEC Offset: 0x5C96BEC VA: 0x5C96BEC
+
+LINE 1316989: public Transform GetChangeRoleVFXTrans() { }
+    
+    // RVA: 0x5CC9ADC Offset: 0x5CC9ADC VA: 0x5CC9ADC
+    
+    // RVA: 0x5CCA1E8 Offset: 0x5CCA1E8 VA: 0x5CCA1E8
+
+LINE 1317109: public VehicleDriverCameraTarget get_SkateBoardCameraTarget() { }
+    
+    // RVA: 0x5CCC724 Offset: 0x5CCC724 VA: 0x5CCC724
+    
+    // RVA: 0x5CCC77C Offset: 0x5CCC77C VA: 0x5CCC77C
+
+LINE 1317211: public void SetupSkateboardCamera() { }
+    
+    // RVA: 0x5CCF028 Offset: 0x5CCF028 VA: 0x5CCF028
+    
+    // RVA: 0x5CD1530 Offset: 0x5CD1530 VA: 0x5CD1530
+
+LINE 1317490: public void SnowSlideOnTransformSkillTakeEffect() { }
+    
+    // RVA: 0x5C0BF5C Offset: 0x5C0BF5C VA: 0x5C0BF5C
+    
+    // RVA: 0x5CD7570 Offset: 0x5CD7570 VA: 0x5CD7570
+
+LINE 1317559: public Transform get_LegBoneLeft() { }
+    
+    // RVA: 0x5CD90BC Offset: 0x5CD90BC VA: 0x5CD90BC
+    
+    // RVA: 0x5CD9228 Offset: 0x5CD9228 VA: 0x5CD9228
+
+LINE 1317562: public Transform get_LegBoneRight() { }
+    
+    // RVA: 0x5CD9228 Offset: 0x5CD9228 VA: 0x5CD9228
+    
+    // RVA: 0x5CD9394 Offset: 0x5CD9394 VA: 0x5CD9394
+
+LINE 1317565: public Transform get_ArmBoneLeft() { }
+    
+    // RVA: 0x5CD9394 Offset: 0x5CD9394 VA: 0x5CD9394
+    
+    // RVA: 0x5CD9500 Offset: 0x5CD9500 VA: 0x5CD9500
+
+LINE 1317568: public Transform get_ArmBoneRight() { }
+    
+    // RVA: 0x5CD9500 Offset: 0x5CD9500 VA: 0x5CD9500
+    
+    // RVA: 0x5CD966C Offset: 0x5CD966C VA: 0x5CD966C
+
+LINE 1317571: public Transform get_FootBoneLeft() { }
+    
+    // RVA: 0x5CD966C Offset: 0x5CD966C VA: 0x5CD966C
+    
+    // RVA: 0x5CD97D8 Offset: 0x5CD97D8 VA: 0x5CD97D8
+
+LINE 1317574: public Transform get_FootBoneRight() { }
+    
+    // RVA: 0x5CD97D8 Offset: 0x5CD97D8 VA: 0x5CD97D8
+    
+    // RVA: 0x5CD9944 Offset: 0x5CD9944 VA: 0x5CD9944
+
+LINE 1317577: public Transform get_HandBoneLeft() { }
+    
+    // RVA: 0x5CD9944 Offset: 0x5CD9944 VA: 0x5CD9944
+    
+    // RVA: 0x5CD9AB0 Offset: 0x5CD9AB0 VA: 0x5CD9AB0
+
+LINE 1317580: public Transform get_HandBoneRight() { }
+    
+    // RVA: 0x5CD9AB0 Offset: 0x5CD9AB0 VA: 0x5CD9AB0
+    
+    // RVA: 0x5CD9C1C Offset: 0x5CD9C1C VA: 0x5CD9C1C
+
+LINE 1317583: public Transform get_NeckBone() { }
+    
+    // RVA: 0x5CD9C1C Offset: 0x5CD9C1C VA: 0x5CD9C1C
+    
+    // RVA: 0x5CD9D88 Offset: 0x5CD9D88 VA: 0x5CD9D88
+
+LINE 1317790: private void AJOEGIOACFJ(Transform HBCLCIILEIP, bool FPAHCIECCPN = False) { }
+    
+    // RVA: 0x5B1AF90 Offset: 0x5B1AF90 VA: 0x5B1AF90
+    
+    // RVA: 0x5CE12EC Offset: 0x5CE12EC VA: 0x5CE12EC
+
+LINE 1317889: public void GetCameraViewPitchLimitsForFreeCamera(out float CLELPLDOFFI, out float CKLBMKNBBBJ) { }
+    
+    // RVA: 0x5CE779C Offset: 0x5CE779C VA: 0x5CE779C
+    
+    // RVA: 0x5CE7960 Offset: 0x5CE7960 VA: 0x5CE7960
+
+LINE 1317904: public Transform GetSuperEmoteCameraReferenceTransform() { }
+    
+    // RVA: 0x5CE7B18 Offset: 0x5CE7B18 VA: 0x5CE7B18
+    
+    // RVA: 0x5CE7BF4 Offset: 0x5CE7BF4 VA: 0x5CE7BF4
+
+LINE 1317907: public Animator GetSuperEmoteCameraAnimator() { }
+    
+    // RVA: 0x5CE7BF4 Offset: 0x5CE7BF4 VA: 0x5CE7BF4
+    
+    // RVA: 0x5CE7CD0 Offset: 0x5CE7CD0 VA: 0x5CE7CD0
+
+LINE 1317993: public HMGPJFPFGNN get_ParachuteFollowTargetID() { }
+    
+    // RVA: 0x5C68868 Offset: 0x5C68868 VA: 0x5C68868
+    
+    // RVA: 0x5CE8CB4 Offset: 0x5CE8CB4 VA: 0x5CE8CB4
+
+LINE 1318002: public bool get_IsNotFollowParachuteMode() { }
+    
+    // RVA: 0x5C07FB0 Offset: 0x5C07FB0 VA: 0x5C07FB0
+    
+    // RVA: 0x5CE8D10 Offset: 0x5CE8D10 VA: 0x5CE8D10
+
+LINE 1318005: public Transform get_ParachutingRootTF() { }
+    
+    // RVA: 0x5CE8D10 Offset: 0x5CE8D10 VA: 0x5CE8D10
+    
+    [IDTag(0)]
+
+LINE 1318058: public void ResetTeamParachuteFollowSimState(string MKAGLAHMEAL) { }
+    
+    // RVA: 0x5CECE94 Offset: 0x5CECE94 VA: 0x5CECE94
+    
+    // RVA: 0x5CEBE60 Offset: 0x5CEBE60 VA: 0x5CEBE60
+
+LINE 1318165: public void OnBecomeFollower() { }
+    
+    // RVA: 0x5CF12B4 Offset: 0x5CF12B4 VA: 0x5CF12B4
+    
+    // RVA: 0x5C96818 Offset: 0x5C96818 VA: 0x5C96818
+
+LINE 1318198: public void NotifyServerFollowLeader() { }
+    
+    // RVA: 0x5CF1F84 Offset: 0x5CF1F84 VA: 0x5CF1F84
+    
+    // RVA: 0x5CF212C Offset: 0x5CF212C VA: 0x5CF212C
+
+LINE 1318204: public void OnServerFollowLeaderFail() { }
+    
+    // RVA: 0x5CF21F8 Offset: 0x5CF21F8 VA: 0x5CF21F8
+    
+    // RVA: 0x5BACE68 Offset: 0x5BACE68 VA: 0x5BACE68
+
+LINE 1318210: public bool IsFollowTeamFlight() { }
+    
+    // RVA: 0x5BA65B0 Offset: 0x5BA65B0 VA: 0x5BA65B0
+    
+    // RVA: 0x5CF2394 Offset: 0x5CF2394 VA: 0x5CF2394
+
+LINE 1318327: public void SetParent(Transform DMNLKHIKMBH) { }
+    
+    // RVA: 0x5BA88E8 Offset: 0x5BA88E8 VA: 0x5BA88E8
+    
+    // RVA: 0x5BAE394 Offset: 0x5BAE394 VA: 0x5BAE394
+
+LINE 1318333: public void ExitTeamflightUnfollowPlayer(bool AOBIPGKFBAC) { }
+    
+    // RVA: 0x5CF4B68 Offset: 0x5CF4B68 VA: 0x5CF4B68
+    
+    // RVA: 0x5CB1F80 Offset: 0x5CB1F80 VA: 0x5CB1F80
+
+LINE 1318348: public MPMNEEGFDPD get_TransformPawn() { }
+    
+    // RVA: 0x5BEF708 Offset: 0x5BEF708 VA: 0x5BEF708
+    
+    // RVA: 0x5CF50B4 Offset: 0x5CF50B4 VA: 0x5CF50B4 Slot: 412
+
+LINE 1318351: public virtual void RequestTransform(ResourceID DIINECFGLLP, GameObject APDNDLCPIGF) { }
+    
+    // RVA: 0x5CF50B4 Offset: 0x5CF50B4 VA: 0x5CF50B4 Slot: 412
+    
+    [IDTag(1)]
+
+LINE 1318355: public void EnterTransform(ResourceID DIINECFGLLP, GameObject APDNDLCPIGF) { }
+    [IDTag(1)]
+    // RVA: 0x5CF5138 Offset: 0x5CF5138 VA: 0x5CF5138
+    
+    [IDTag(0)]
+
+LINE 1318359: public void EnterTransform(GameObject LJKOKKODPDG) { }
+    [IDTag(0)]
+    // RVA: 0x5CF52C0 Offset: 0x5CF52C0 VA: 0x5CF52C0
+    
+    // RVA: 0x5CF5654 Offset: 0x5CF5654 VA: 0x5CF5654 Slot: 413
+
+LINE 1318368: public virtual void RequestExitTransform() { }
+    
+    // RVA: 0x5CF585C Offset: 0x5CF585C VA: 0x5CF585C Slot: 415
+    
+    // RVA: 0x5CF58BC Offset: 0x5CF58BC VA: 0x5CF58BC
+
+LINE 1318371: public void ExitTransform() { }
+    
+    // RVA: 0x5CF58BC Offset: 0x5CF58BC VA: 0x5CF58BC
+    
+    // RVA: 0x5CF5A1C Offset: 0x5CF5A1C VA: 0x5CF5A1C Slot: 416
+
+LINE 1318495: public void SetUGCFPSCameraSpecialState(bool EPHJNFKDJEA) { }
+    
+    // RVA: 0x5CF890C Offset: 0x5CF890C VA: 0x5CF890C
+    
+    [CompilerGenerated]
+
+LINE 1318544: public virtual UGCCameraConfigRepItem get_CurrentCameraConfig() { }
+    
+    // RVA: 0x5CF8C34 Offset: 0x5CF8C34 VA: 0x5CF8C34 Slot: 418
+    
+    // RVA: 0x5CF8C8C Offset: 0x5CF8C8C VA: 0x5CF8C8C Slot: 419
+
+LINE 1318547: protected virtual void JPOLDDCOOOG(UGCCameraConfigRepItem JMBIHKHIHFF) { }
+    
+    // RVA: 0x5CF8C8C Offset: 0x5CF8C8C VA: 0x5CF8C8C Slot: 419
+    
+    // RVA: 0x5CF8CF0 Offset: 0x5CF8CF0 VA: 0x5CF8CF0 Slot: 420
+
+LINE 1318550: public virtual UGCBasicCameraEntity get_CurrentUGCCamera() { }
+    
+    // RVA: 0x5CF8CF0 Offset: 0x5CF8CF0 VA: 0x5CF8CF0 Slot: 420
+    
+    // RVA: 0x5CF8D48 Offset: 0x5CF8D48 VA: 0x5CF8D48 Slot: 421
+
+LINE 1318553: protected virtual void GKFENCGOAEH(UGCBasicCameraEntity JMBIHKHIHFF) { }
+    
+    // RVA: 0x5CF8D48 Offset: 0x5CF8D48 VA: 0x5CF8D48 Slot: 421
+    
+    // RVA: 0x5CF8DAC Offset: 0x5CF8DAC VA: 0x5CF8DAC Slot: 422
+
+LINE 1318699: public float GetUGCCameraSensitivity() { }
+    
+    // RVA: 0x5BB6BE8 Offset: 0x5BB6BE8 VA: 0x5BB6BE8
+    
+    // RVA: 0x5B3B73C Offset: 0x5B3B73C VA: 0x5B3B73C
+
+LINE 1318726: public void ResetTransformerForUGCWardrobe() { }
+    
+    // RVA: 0x5CFB638 Offset: 0x5CFB638 VA: 0x5CFB638
+    
+    // RVA: 0x5AF8A1C Offset: 0x5AF8A1C VA: 0x5AF8A1C
+
+LINE 1319079: public ITransformNode <>iFixBaseProxy_GetTransformNode(string P0) { }
+    
+    // RVA: 0x5D049A0 Offset: 0x5D049A0 VA: 0x5D049A0
+    
+    // RVA: 0x5D049A8 Offset: 0x5D049A8 VA: 0x5D049A8

@@ -63,7 +63,6 @@ LINE 3952: public List<Transform> pointList; // 0x20
 LINE 3977: public Transform ShowRoot; // 0x20
 LINE 4011: private Transform m_CachTransform; // 0x20
 LINE 4028: public Transform GetCameraTrackableEntityTransfrom() { }
-LINE 4075: private List<int> m_LocalPlayerInRescureTrapIDs; // 0x18
 LINE 4158: public Transform SpawnPoint; // 0x28
 LINE 4182: public List<Transform> BoxSpawnPos; // 0x18
 LINE 4198: public Transform Center; // 0x18
@@ -390,6 +389,7 @@ LINE 49707: public override void OnTargetObjectWarped(Transform target, Vector3 
 LINE 49826: public override void OnTargetObjectWarped(Transform target, Vector3 positionDelta) { }
 LINE 50019: private Transform m_previousTarget; // 0xB8
 LINE 50055: public override void OnTargetObjectWarped(Transform target, Vector3 positionDelta) { }
+LINE 50070: public virtual Vector3 GetTargetCameraPosition(Vector3 worldUp) { }
 LINE 50575: private Transform <LookAt>k__BackingField; // 0x20
 LINE 50577: private Transform <Follow>k__BackingField; // 0x28
 LINE 50585: public Transform LookAt { get; set; }
@@ -507,16 +507,8 @@ LINE 363531: public virtual Player CreatePlayer(Transform container, ulong userI
 LINE 364653: public uint PlayWeaponSwitchEffect(ResourceID weaponSwitchResID, Transform attachBone, int syncAnimationLayer = 0, float speedFactor = 1) { }
 LINE 366056: public Transform[] m_Positions; // 0x30
 LINE 366944: public Transform parent; // 0x30
-LINE 367612: private Dictionary<HMGPJFPFGNN, UIHudLeaderBoardTitleController> m_LocalPlayerLeaderBoardTitleDict; // 0x3A0
 LINE 367788: protected Transform m_UiHudPanelDynamic; // 0x8D8
 LINE 367790: protected Transform m_UiHudPanelStatic; // 0x8E8
-LINE 367835: private bool m_LocalPlayerAdded; // 0xA48
-LINE 368014: private uint m_LocalPlayerTeamGoalCurSelectId; // 0xF28
-LINE 368026: private UIHudCSEnemyMarkController m_LocalPlayerEnemyMarkCtrl; // 0xF60
-LINE 368028: private UIHudCSRoundMVPController m_LocalPlayerCSRoundMVPCtrl; // 0xF70
-LINE 368031: private UIHudSeafoodGlassBridgeBuffController m_LocalPlayerSeafoodGlassBridgeBuffCtrl; // 0xF98
-LINE 368075: private UIHudLocalPlayerMarkPointController m_localPlayerBeMarkPoint; // 0x10C0
-LINE 368076: private UIHudLocalPlayerMarkPointController m_localPlayerAdminAbuseWantedPoint; // 0x10C8
 LINE 368143: public Transform UiHudPanelDynamic { get; }
 LINE 368145: public Transform UiHudPanelStatic { get; }
 LINE 368363: public void ShowAdminAbuseAvatarNamePlate(Transform target, string nickName) { }
@@ -569,7 +561,6 @@ LINE 374308: public Transform OpenHideGo; // 0x30
 LINE 374325: private List<Transform> m_TrArrows; // 0x38
 LINE 375971: public void SetChildLayerToSpecial(Transform t) { }
 LINE 375980: public void RestoreChildLayerToUI(Transform t) { }
-LINE 376620: private Player m_LocalPlayer; // 0x38
 LINE 377689: public Transform CgAnimTrans; // 0x40
 LINE 377690: public Transform CGShowUITrans; // 0x48
 LINE 378201: public Transform Target; // 0x60
@@ -590,12 +581,9 @@ LINE 380518: private void RefreshPopupItemParent(Transform transform) { }
 LINE 381199: private Transform m_TipTrs; // 0x140
 LINE 381232: public void OnItemSelect(BlockTemplateData blockTemplateData, Transform tipTrs) { }
 LINE 381250: public UIEasyListItemController OpenItemController(Transform parent) { }
-LINE 416475: private string m_LocalPlayerUserID; // 0x58
 LINE 421156: public static Transform FindNodesRecursive(Transform parent, string[] pathSegments, int index, Vector3 targetPos) { }
-LINE 423340: private static string m_LocalPlayerUserID; // 0xE8
 LINE 425450: private Transform m_CachedTransform; // 0x28
 LINE 425481: private void PlayTransformAvatarAnimEffect(GameObject prefab, AvatarEffect.EEffectGroup group, int iID = 0, AvatarEffect.EEffectType type = 0, bool keepWorldPosition = False, Transform tr, bool skipIfPlaying = False) { }
-LINE 426019: private Player m_LocalPlayer; // 0xB0
 LINE 429651: public virtual IFixTimeCarouselItem Invoke(Transform carouselContainer) { }
 LINE 429654: public virtual IAsyncResult BeginInvoke(Transform carouselContainer, AsyncCallback callback, object object) { }
 LINE 429780: private Transform m_CarouselContainer; // 0x58
@@ -973,7 +961,6 @@ LINE 501944: public UIEasyListItemController OpenItemController(Transform parent
 LINE 502684: private Transform m_MapPanel; // 0x10
 LINE 502685: private Transform m_Container; // 0x18
 LINE 502688: private List<Transform> m_DotRootPool; // 0x30
-LINE 502704: private uint m_LocalPlayerID; // 0xA8
 LINE 502744: public void Init(Transform mapPanel, UIMapUtil.MapOffsetContext mapOffsetContext, GameObject dotPrefab) { }
 LINE 502887: private Transform GetDotRootTransform(int slotIdx) { }
 LINE 502911: private static void SetKillFXNodeActive(Transform root, bool active) { }
@@ -981,11 +968,13 @@ LINE 502914: private static Transform FindChildRecursive(Transform root, string 
 LINE 503026: private Transform m_MapPanel; // 0x10
 LINE 503027: private Transform m_Container; // 0x18
 LINE 503040: public void Init(Transform mapPanel, UIMapUtil.MapOffsetContext mapOffsetContext, GameObject iconPrefab) { }
-LINE 503297: private uint m_LocalPlayerID; // 0x100
-LINE 504529: private uint m_LocalPlayerID; // 0xF0
 LINE 505301: private CameraControllerManager m_CameraManager; // 0xC8
 LINE 505637: private int SortEmoteItemGrid(Transform trA, Transform trB) { }
 LINE 505786: private void MarkFollowEmoteCameraResetOnFreeViewExit(CameraControllerManager cameraManager) { }
+LINE 506486: private Camera TargetCamera; // 0x108
+LINE 506521: public void SetTargetCamera(Camera camera) { }
+LINE 506593: private void ResetTargetCameraPos() { }
+LINE 506602: private void ResetTargetCamera() { }
 LINE 506881: protected virtual UIHudCameraTemplateItemController GetItemCtrl(Transform transform) { }
 LINE 506884: private int SortTemplateItemGrid(Transform trA, Transform trB) { }
 LINE 507009: public Transform leftItem; // 0x20
@@ -1018,7 +1007,6 @@ LINE 509358: protected Bounds CalcPriceContainerBounds(Transform priceContainer)
 LINE 510634: public virtual UIEasyListItemController OpenItemController(Transform parent) { }
 LINE 510711: public UIEasyListItemController OpenItemController(Transform parent) { }
 LINE 512775: protected virtual UIHudCSEquipItemController CreateItem(Transform container) { }
-LINE 513255: private int m_LocalPlayerTeamId; // 0xC4
 LINE 513457: protected override int SortPlayerData(Transform item2, Transform item1) { }
 LINE 513550: public int <>iFixBaseProxy_SortPlayerData(Transform P0, Transform P1) { }
 LINE 514124: private Transform m_HeadSignContainer; // 0x150
@@ -1027,12 +1015,7 @@ LINE 514688: protected virtual UIHudCSEquipCategoryController CreateCategory(Tra
 LINE 515840: public override UIHudCSLeaderboardItemController InitOneItem(Transform parent) { }
 LINE 515943: public static Comparison<Transform> <>9__13_0; // 0x8
 LINE 515954: internal int <Sort>b__13_0(Transform item2, Transform item1) { }
-LINE 515965: private bool m_LocalPlayerAdded; // 0xC8
-LINE 515966: private int m_LocalPlayerTeamId; // 0xCC
-LINE 516190: private int m_LocalPlayerTeamId; // 0xDC
-LINE 516377: private ulong m_LocalPlayerId; // 0x68
 LINE 517484: public UIEasyListItemController OpenItemController(Transform parent) { }
-LINE 518101: private bool m_LocalPlayerWin; // 0xCA
 LINE 518260: private Transform[] m_ProfileContainerList; // 0xE8
 LINE 518421: private List<Transform> m_RewardContainerList; // 0x1A0
 LINE 518699: private List<Transform> m_CourseTrans; // 0xC8
@@ -1263,6 +1246,7 @@ LINE 559839: public UIEasyListItemController OpenItemController(Transform parent
 LINE 559998: public UIEasyListItemController OpenItemController(Transform parent) { }
 LINE 560525: public Transform ActiveEffect; // 0x98
 LINE 562559: private Transform <contentTr>5__2; // 0x38
+LINE 562937: private Vector3 <targetCameraPos>5__4; // 0x44
 LINE 563304: private void GetScreenRangeX(Transform relativeTo, out float minX, out float maxX) { }
 LINE 563449: public UIEasyListItemController OpenItemController(Transform parent) { }
 LINE 563722: protected override UIStandardTabItemController CreateTabItem(Transform container, StandardTabItemViewData mainTabData) { }
@@ -1356,7 +1340,6 @@ LINE 586163: public UIEasyListItemController OpenItemController(Transform parent
 LINE 586310: public UIEasyListItemController OpenItemController(Transform parent) { }
 LINE 586433: private Transform[] m_ItemRoots; // 0x100
 LINE 586603: public UIEasyListItemController OpenItemController(Transform parent) { }
-LINE 587060: private bool m_LocalPlayerWin; // 0xC1
 LINE 587421: public UIEasyListItemController OpenItemController(Transform parent) { }
 LINE 587810: protected Transform GoldContainer; // 0x198
 LINE 587812: protected Transform DiamondContainer; // 0x1A8
@@ -1419,7 +1402,6 @@ LINE 598962: private Transform m_SeasonCertLargeParent; // 0x1F0
 LINE 599242: private UILadderMatchSeasonCertificationPointsController SetPoints(UILadderMatchSeasonCertificationPointsController pointsCtrl, Transform container, ERatingLevel ratingLevel, string ratingText) { }
 LINE 599844: protected Transform BaseCallSignContainer; // 0x2C8
 LINE 599853: protected Transform m_ProfileFormationTran; // 0x310
-LINE 599902: private ulong m_localPlayerID; // 0x478
 LINE 600063: protected virtual Transform GetHonorChallengeProfileCallSignContainer(UIHudResultShowBaseController.AvatarProfileInfo data, int index) { }
 LINE 600133: protected T OpenPlayerItemUI<T>(Transform parent, TeammateStats data, bool single) { }
 LINE 600141: public T OpenPlayerItemUI<T>(Transform parent, UGCPlayerStats stats, bool single) { }
@@ -1432,7 +1414,6 @@ LINE 601903: public UIEasyListItemController <>iFixBaseProxy_OpenItemController(
 LINE 601987: protected virtual int SortPlayerData(Transform tr1, Transform tr2) { }
 LINE 602205: protected virtual UIHudNormalMatchResultItemController BuildPlayerItem(Transform parent, TeammateStats player, bool single) { }
 LINE 602211: private Transform GetItemTransform(int index) { }
-LINE 602594: protected int m_LocalPlayerItemIndex; // 0x4A8
 LINE 602666: public virtual UIEasyListItemController OpenItemController(Transform parent) { }
 LINE 603006: protected override Transform GetHonorChallengeProfileCallSignContainer(UIHudResultShowBaseController.AvatarProfileInfo data, int index) { }
 LINE 603054: protected virtual Transform GetItemTransform(bool localTeam, int index) { }
@@ -1445,7 +1426,6 @@ LINE 603549: public UIEasyListItemController <>iFixBaseProxy_OpenItemController(
 LINE 603660: public UIEasyListItemController OpenItemController(Transform parent) { }
 LINE 603849: public override UIEasyListItemController OpenItemController(Transform parent) { }
 LINE 603876: public UIEasyListItemController <>iFixBaseProxy_OpenItemController(Transform P0) { }
-LINE 604005: protected int m_LocalPlayerItemIndex; // 0x4A8
 LINE 604080: public virtual UIEasyListItemController OpenItemController(Transform parent) { }
 LINE 604393: protected virtual Transform GetItemTransform(bool localTeam, int index) { }
 LINE 604447: private void ExchangeBtnIndex(Transform showBtn, Transform hideBtn) { }
@@ -1467,7 +1447,6 @@ LINE 608453: public Transform m_ScaleRoot; // 0xC8
 LINE 609030: protected void InitMapContent(Transform tr, UIMapUtil.EMapType mapType = 0) { }
 LINE 609033: protected virtual UIMapContentController OpenMapContentController(Transform tr) { }
 LINE 609036: protected void InitExtraMapContent(Transform tr, UIMapUtil.EMapType mapType) { }
-LINE 609916: private UIHudMapPlayerArrowScoutDrivingView m_LocalPlayerScoutDriving; // 0xA90
 LINE 609939: private Dictionary<uint, Transform> m_csMarkPoints; // 0xB28
 LINE 610843: private TCtrl AllocateManagedMapContentIconController<TCtrl>(Transform parent, Vector3 localPosition, object viewData) { }
 LINE 611230: public Transform GetMapPanelTransform() { }
@@ -1494,6 +1473,8 @@ LINE 618155: public Transform Teammate3Avatar; // 0x80
 LINE 618615: public UIEasyListItemController OpenItemController(Transform parent) { }
 LINE 618729: public override UIEasyListItemController OpenItemController(Transform parent) { }
 LINE 618751: public UIEasyListItemController <>iFixBaseProxy_OpenItemController(Transform P0) { }
+LINE 619150: public void SetCamera(Camera targetCamera) { }
+LINE 619153: public void Play(string fxResName, Camera targetCamera) { }
 LINE 619346: private Transform targetTransform; // 0x110
 LINE 619370: public Transform TargetTransformRef { get; }
 LINE 619415: public Transform get_TargetTransformRef() { }
@@ -1560,7 +1541,6 @@ LINE 631397: protected UIMaleAvatar CreateMaleAvatar(PlayerData playerData, Tran
 LINE 632189: public void RefreshCustomPresetTabs(Transform tabParent, UIBaseController hostController, uint gameMode, bool showOwnPresets) { }
 LINE 632195: public int RefreshPresetTags(Transform tagParent, UIBaseController hostController) { }
 LINE 632210: private UIRoomPresetTabItemController GetOrCreateTab(int index, Transform parent, UIBaseController host) { }
-LINE 632618: private int m_LocalPlayerItemIndex; // 0xE0
 LINE 632641: public UIEasyListItemController OpenItemController(Transform parent) { }
 LINE 632766: public override UIEasyListItemController OpenItemController(Transform parent) { }
 LINE 632794: public UIEasyListItemController <>iFixBaseProxy_OpenItemController(Transform P0) { }
@@ -1624,13 +1604,11 @@ LINE 654758: public UIEasyListItemController OpenItemController(Transform parent
 LINE 655336: public UIEasyListItemController OpenItemController(Transform parent) { }
 LINE 655716: public static Comparison<Transform> <>9__19_0; // 0x0
 LINE 655737: internal int <RefreshGrid>b__19_0(Transform item1, Transform item2) { }
-LINE 655752: protected int m_LocalPlayerTeamId; // 0x0
 LINE 655861: public virtual T InitOneItem(Transform parent) { }
 LINE 655869: private ItemType CreateItem<ItemType>(Transform parent) { }
 LINE 656411: private int SortTeamView(Transform tr1, Transform tr2) { }
 LINE 656632: private void SetScoreTypeLabels(List<int> scoreTypes, Transform labelRoot, GameObject LabelTemp, Dictionary<int, UILabel> uilabels) { }
 LINE 656731: protected virtual int SortPlayerData(Transform tr1, Transform tr2) { }
-LINE 656916: protected int m_LocalPlayerTeamId; // 0x0
 LINE 657177: public virtual T InitOneItem(Transform parent) { }
 LINE 657185: private ItemType CreateItem<ItemType>(Transform parent) { }
 LINE 657241: protected int SortPlayerDataByTeamIndex(Transform tr1, Transform tr2) { }
@@ -1784,9 +1762,7 @@ LINE 697937: public UIEasyListItemController OpenItemController(Transform parent
 LINE 698670: private List<Transform> m_Transforms; // 0x120
 LINE 698985: private void SetLocalPositionX(Transform tr, float x) { }
 LINE 698988: private void SetLocalPositionY(Transform tr, float y) { }
-LINE 699893: private uint m_LocalPlayerShowHCWeaponID; // 0xCC
-LINE 699894: private GameObject m_LocalPlayerShowHCWeaponObj; // 0xD0
-LINE 699895: private GameObject m_LocalPlayerShowHCBoxObj; // 0xD8
+LINE 699935: private Vector3 m_TargetCameraPos; // 0x1F4
 LINE 701263: public Transform StartPos; // 0xB0
 LINE 701264: public Transform EndPos; // 0xB8
 LINE 701344: protected Transform BottomLeftTrans; // 0xF8
@@ -2083,7 +2059,6 @@ LINE 771972: private Transform m_scrollviewTrans; // 0xC0
 LINE 772014: public UIEasyListItemController OpenItemController(Transform parent) { }
 LINE 773172: private Dictionary<ushort, Transform> m_LevelUpBlockDic; // 0xC8
 LINE 773173: private Dictionary<ushort, Transform> m_LevelBgDic; // 0xD0
-LINE 775048: private UserControlHandler m_LocalPlayerUserControlHandler; // 0xE8
 LINE 775403: public static UIBaseController CreateTopAlarmTip(Transform parent, Vector3 localPosition, EUIAnchor anchor) { }
 LINE 775606: private readonly Transform m_UIParent; // 0x28
 LINE 775611: private FollowCamera m_ThunderFollowCamera; // 0x50
@@ -2127,16 +2102,10 @@ LINE 783182: private List<Transform> m_NormalEmoteItemTransform; // 0xB8
 LINE 783183: private List<Transform> m_BPEmoteItemTransform; // 0xC0
 LINE 783880: private Camera m_FollowCamera; // 0xB8
 LINE 784322: private Transform tr; // 0x100
-LINE 785574: private Player m_localPlayer; // 0xC0
-LINE 785640: private Player m_localPlayer; // 0xC8
-LINE 785729: private Player m_localPlayer; // 0xB8
 LINE 785989: private void InitLoadingEffect(Transform root, ref uint holder) { }
-LINE 786019: protected T m_LocalPlayerItemCtrl; // 0x0
-LINE 786020: protected T m_LocalPlayerItemCtrlInGrid; // 0x0
 LINE 786035: public T CreateItem(Transform parent) { }
 LINE 786107: private int ItemCompareWithPlayerID(Transform item2, Transform item1) { }
 LINE 786115: private int ItemCompare(Transform item2, Transform item1) { }
-LINE 786405: private Player m_LocalPlayer; // 0xB0
 LINE 787111: public Transform uiRoot; // 0xF8
 LINE 790179: private Dictionary<int, Transform> AttachmentPosDic; // 0x160
 LINE 790811: public Transform GetBriefBoxRootTransform() { }
@@ -2169,6 +2138,8 @@ LINE 803729: public UIEasyListItemController OpenItemController(Transform parent
 LINE 804243: public Transform GetMemberVoiceContainer() { }
 LINE 805501: private FollowCamera m_FollowCamera; // 0xB0
 LINE 805502: protected Camera m_FollowCameraComponent; // 0xB8
+LINE 805514: protected Camera FollowTargetCamera { get; }
+LINE 805519: protected Camera get_FollowTargetCamera() { }
 LINE 805720: private Transform m_CachedTransform; // 0x110
 LINE 807531: private UIHudInventoryTagController OpenInventoryTagFromPool(Transform transform) { }
 LINE 807640: public static UIBaseController CreateTopAlarmTip(Transform parent, Vector3 localPosition, EUIAnchor anchor) { }
@@ -2207,8 +2178,6 @@ LINE 821813: private IEnumerator LoadCallSignAvatarFrameRoutine(ResourceID resId
 LINE 821816: private void RefreshCallSignBadge(Transform parent) { }
 LINE 821819: private void SetCallSignPrivilegeIcon(uint mainType, uint subType, Transform parent) { }
 LINE 821884: public UIEasyListItemController OpenItemController(Transform parent) { }
-LINE 822132: protected T m_LocalPlayerItemCtrl; // 0x0
-LINE 822133: protected T m_LocalPlayerItemCtrlInGrid; // 0x0
 LINE 822136: private List<Transform> cachedTransforms; // 0x0
 LINE 822149: public T CreateItem(Transform parent) { }
 LINE 822221: private int ItemCompareWithPlayerID(Transform item2, Transform item1) { }
@@ -2449,7 +2418,9 @@ LINE 900007: private void CreatePlayerHighlightCtrls(Transform container, ulong 
 LINE 900370: public Transform commonweapontrans; // 0x20
 LINE 900371: public Transform icewallweapontrans; // 0x28
 LINE 900581: protected Transform WishBtnContainer; // 0x170
+LINE 901448: private Camera m_TargetCamera; // 0x128
 LINE 901449: private UIHudCameraInGameController m_InGameCameraController; // 0x130
+LINE 901492: public void SetCamera(Camera targetCamera) { }
 LINE 901495: public void SetInGameCameraController(UIHudCameraInGameController controller) { }
 LINE 901803: protected Transform FilterListContainer; // 0x158
 LINE 901826: protected Transform[] NamePosArray; // 0x1E8
@@ -2573,7 +2544,6 @@ LINE 946480: private Transform m_MarkContainer; // 0x10
 LINE 946495: public void OnUIInit(Transform container, UISprite markSprite, TweenAlpha markTween, float scale, UIMapUtil.EMapType mapType = 1, UISprite directionSprite, TweenAlpha directionTween) { }
 LINE 946537: private Transform m_MapContainer; // 0x20
 LINE 946546: public void OnUIInit(Transform container, GameObject dragon) { }
-LINE 946572: private Player m_LocalPlayer; // 0x18
 LINE 946636: public Transform SpriteTrans; // 0x20
 LINE 946650: private Transform m_MapContainer; // 0x18
 LINE 946651: private Transform m_Detector; // 0x20
@@ -2582,7 +2552,6 @@ LINE 946761: public Transform SpriteTrans; // 0x20
 LINE 946773: private Transform m_MapContainer; // 0x10
 LINE 946787: public void OnUIInit(Transform container, UISprite point) { }
 LINE 946839: public Transform GetSpawnParent() { }
-LINE 946888: private Player m_LocalPlayer; // 0x10
 LINE 946897: private Transform m_TeamGatherPointSpawnPos; // 0x50
 LINE 946921: public void InitSearchObject(MiniMapVehicleHorse vehicle, UISprite luckyDrawBox, Transform teamGatherPoint) { }
 LINE 947031: public Transform SpriteTrans; // 0x20
@@ -2634,15 +2603,6 @@ LINE 965387: public Transform UIBGRoot; // 0x30
 LINE 965392: public Transform Bg2DObjects; // 0x58
 LINE 966274: public GameObject SetHeroicEffect(ResourceID resID, Transform trans, int depth) { }
 LINE 970901: public Transform UIRoot; // 0x20
-LINE 982375: private AreaLeaderboardSettingDesc m_LocalPlayerSettingDesc; // 0x60
-LINE 1023875: private Dictionary<int, LeaderBoardInfo> m_LocalPlayerInfos; // 0x60
-LINE 1023876: private Dictionary<uint, LeaderBoardInfo> m_LocalPlayerInfos_V2; // 0x68
-LINE 1023913: private ClanLeaderboardSettingsDesc m_LocalPlayerSettingClanLeaderBoardDesc; // 0x158
-LINE 1034607: private EPPlayerInfo m_LocalPlayerElitePassInfo; // 0xD0
-LINE 1034764: private int m_LocalPlayerKillCount; // 0x33C
-LINE 1034765: private int m_LocalPlayerDeathCount; // 0x340
-LINE 1034777: private UIModelMatch.PlayerDeadInfo m_LocalPlayerDeadInfoData; // 0x378
-LINE 1034822: private int m_LocalPlayerArmsLevel; // 0x474
 LINE 1059014: public UIBaseController OpenSeasonYearMatchResultController(uint seasonYearId, UIBaseController parentCtrl, Transform parent, SeasonYearScoreProgress scoreProgress) { }
 LINE 1059017: private UISeasonYearMatchResultController OpenOldSeasonYearMatchResultController(Type controllerType, UIBaseController parentCtrl, Transform parent, uint seasonYearId, uint curHeroicCnt) { }
 LINE 1067887: public void SetHudWidgetRecycleBin(Transform binRoot) { }
@@ -2650,8 +2610,6 @@ LINE 1067940: public UGCHudWidget CreateHudWidget(UGCHudWidgetType hudType, Tran
 LINE 1067977: public GameObject RebuildPrefab(uint Id, Transform root, bool isEditor = True) { }
 LINE 1067981: public GameObject RebuildPrefab(LEJFMDDMNOH prefabData, Transform root) { }
 LINE 1067985: public GameObject RebuildPrefab(JPCMMPNDHIM prefabData, Transform root) { }
-LINE 1068446: private UGCLogicEntity m_LocalPlayerEntity; // 0x68
-LINE 1071846: private WeaponPowerLeaderboardSettingsDesc m_LocalPlayerSettingDesc; // 0x90
 LINE 1074559: public Vector3 Transform; // 0x10
 LINE 1075202: public void .ctor(NewbieGuideId guideId, UICommonGuideData guideData, Transform openTransform) { }
 LINE 1075215: private Transform m_GuideTransform; // 0x80
@@ -2681,7 +2639,6 @@ LINE 1081846: public Transform <>iFixBaseProxy_FindUIRoot() { }
 LINE 1082466: private void ProcessCurRunningEventMarkPoint(bool isEventEnable, bool isHideMarkPoint, Transform markPoint) { }
 LINE 1082871: private Transform m_HudRoot; // 0x310
 LINE 1082872: private Transform m_HudRootObserve; // 0x318
-LINE 1082922: private bool m_LocalPlayerAdded; // 0x4A2
 LINE 1082979: public Transform HudRoot { get; }
 LINE 1082980: public Transform HudRootObserve { get; }
 LINE 1083009: public Transform get_HudRoot() { }
@@ -2701,8 +2658,6 @@ LINE 1085977: public Transform UiHudPanelDynamic { get; }
 LINE 1085990: public Transform get_UiHudPanelStatic() { }
 LINE 1085993: public Transform get_UiHudPanelDynamic() { }
 LINE 1087090: public T OpenUIByGamePhase<T>(Transform parent, Vector3 localPosition, EUIAnchor anchor, List<uint> gamePhases) { }
-LINE 1087791: private bool m_LocalPlayerAdded; // 0xC8
-LINE 1087792: private int m_LocalPlayerTeamId; // 0xCC
 LINE 1088461: private Transform m_HightPosHint; // 0x30
 LINE 1088466: private Transform CachedTransform; // 0x50
 LINE 1090523: public UIEasyListItemController OpenItemController(Transform parent) { }
@@ -14531,7 +14486,6 @@ LINE 1225582: private Transform CachedTransform; // 0xB0
 LINE 1225975: public Transform CachedTransform; // 0xB8
 LINE 1226531: private Transform m_SpriteTrans; // 0x168
 LINE 1226580: private Vector2 CalcPreferedSize(Camera cam, Transform localTrans, Vector3 size) { }
-LINE 1226858: private UIHudMinimapController.PlayerSpriteCtrl m_localPlayerSpriteCtrl; // 0xC8
 LINE 1227360: public Transform GetTopEXUIRoot() { }
 LINE 1227363: public Transform GetBottomEXUIRoot() { }
 LINE 1227372: private IFixTimeCarouselItem GameplayModifierCarouselItemGenerator(Transform carouselContainer) { }
@@ -14548,7 +14502,6 @@ LINE 1228551: private Camera m_FollowCameraComponent; // 0x1B8
 LINE 1229210: private Transform m_SelfTransform; // 0xC0
 LINE 1229213: private Transform m_BindedTransform; // 0xD8
 LINE 1229234: internal void Bind(Transform transform, Vector3 offset, Player player) { }
-LINE 1229501: private Player m_LocalPlayer; // 0xF8
 LINE 1231099: private DPDDIBBFJFB CreateTransformData(Transform trans) { }
 LINE 1231151: public GameObject RebuildPrefab(JPCMMPNDHIM data, Transform parent) { }
 LINE 1231155: public GameObject RebuildPrefab(LEJFMDDMNOH data, Transform parent) { }
@@ -14565,7 +14518,6 @@ LINE 1242160: private Transform m_TargetMainCameraTransform; // 0x28
 LINE 1242164: private Transform m_TargetTransform; // 0x38
 LINE 1242173: private Transform TargetTransform { get; }
 LINE 1242193: private Transform get_TargetTransform() { }
-LINE 1242223: private Player m_LocalPlayer; // 0x30
 LINE 1242340: public void .ctor(int meshID, int smallRockTypeID, Matrix4x4 transform, Bounds bounds, Quaternion rotation, Vector3 scale) { }
 LINE 1242444: private Transform m_attachRockMeshParent; // 0x40
 LINE 1242727: private Transform m_camTransform; // 0x190
@@ -14575,7 +14527,6 @@ LINE 1245167: private Transform m_attachGrassMeshParent; // 0x60
 LINE 1245168: private Transform m_attachTreeMeshParent; // 0x68
 LINE 1245387: private void DisableOriginalTreeAndGrassRepalceLayer(Transform layer) { }
 LINE 1246657: private Transform m_CacheTransform; // 0x20
-LINE 1247217: private GameObject m_LocalPlayerCircleEffect; // 0x4C0
 LINE 1247295: private void SpawnLocalPlayerCircleEffect(Transform playerTrans) { }
 LINE 1247331: public override Player CreatePlayer(Transform container, ulong userID, ulong serviceGroupID, HMGPJFPFGNN playerID, bool isAI = False, object syncInfo) { }
 LINE 1247430: public Player <>iFixBaseProxy_CreatePlayer(Transform P0, ulong P1, ulong P2, HMGPJFPFGNN P3, bool P4, object P5) { }
@@ -14682,7 +14633,6 @@ LINE 1276223: public byte[] DoScreenShot(Camera captureCamera, List<Transform> c
 LINE 1276236: public static Bounds CaculateTargetBounds(List<Transform> targetTransformList) { }
 LINE 1276240: public static void GetBoundsAll(Transform transform, ref Bounds currentTotalBounds) { }
 LINE 1276246: public static Vector3 CalculateAverageTransformPosition(List<Transform> transforms) { }
-LINE 1276856: private bool m_LocalPlayerAimNeedHighlight; // 0x34
 LINE 1277477: public Transform parent; // 0x20
 LINE 1279704: private void CreateAndConfigureSubTab(long key, Transform parent, UIHudSceneEditCustomAttributeMainTab mainTab, string labelName) { }
 LINE 1279707: private UIHudSceneEditCustomAttributeSubTab CreateSubTab(Transform parent) { }
@@ -14783,7 +14733,6 @@ LINE 1298791: private Transform OCJJBCMJDIM; // 0x18
 LINE 1298798: public void BNADPKBHBPA(Transform LPBMCDHLCGI) { }
 LINE 1298813: public void HBBANGHAGCP(Transform DKJAJJCLMFL) { }
 LINE 1299035: public Transform ILBFNGAAAGC; // 0x40
-LINE 1302395: public static Player.LJHFPAPOOIN m_LocalPlayerHitEvt; // 0x98
 LINE 1302480: public Transform MainCameraTransform; // 0x460
 LINE 1302630: protected FollowCamera NPIGAIENJIN; // 0x710
 LINE 1302644: protected Transform DHAEKPLOBKB; // 0x780
@@ -14908,6 +14857,8 @@ LINE 1327169: internal abstract class CameraControllerBase : MonoBehaviour // Ty
 LINE 1327172: public CameraControllerManager m_Manager; // 0x20
 LINE 1327176: protected Transform KNJNLCHNCOO; // 0x40
 LINE 1327191: public Transform PPOMCBPFMIN { get; }
+LINE 1327201: public Camera get_TargetCamera() { }
+LINE 1327204: public void set_TargetCamera(Camera JMBIHKHIHFF) { }
 LINE 1327216: public Transform get_CachedCameraTransfrom() { }
 LINE 1327298: public enum CameraControllerManager.NOPKFODNAFE // TypeDefIndex: 34283
 LINE 1327302: public const CameraControllerManager.NOPKFODNAFE Follow = 0;
@@ -15930,6 +15881,7 @@ LINE 1514464: public Transform MachineGunRotY; // 0x390
 LINE 1514465: public Transform MachineGunRotX; // 0x398
 LINE 1514466: public Transform MachineGunFirePoint; // 0x3A0
 LINE 1514514: protected Transform ECOBKHCOJDG; // 0x498
+LINE 1514586: public float get_TargetCameraHeight() { }
 LINE 1514830: private bool NADOLBICDIB(Transform IJIDOPPGOOA) { }
 LINE 1514836: private static Matrix4x4 CIDBJKGJBGL(Transform CBNHGCKJMKG, Transform IJIDOPPGOOA) { }
 LINE 1515044: public Transform GetCameraTrackableEntityTransfrom() { }
@@ -15939,6 +15891,8 @@ LINE 1515105: private void HJMKJCNMJKM(Transform CGBFKGHCDGL, ResourceID DHOAGPP
 LINE 1515524: protected virtual Bounds IGFFONOLEGN(Transform APLOHOJKLAG, bool DJKABDLOOLH = False) { }
 LINE 1515660: public abstract Transform NCCCJCPDNBB { get; }
 LINE 1515665: public abstract Transform get_CachedTransform();
+LINE 1515675: public float TargetCameraDistance; // 0x24
+LINE 1515676: public float TargetCameraHeight; // 0x28
 LINE 1515685: public Transform NCCCJCPDNBB { get; }
 LINE 1515696: public Transform get_CachedTransform() { }
 LINE 1515803: public Transform m_WaterEffectPos; // 0x48
@@ -16342,6 +16296,7 @@ LINE 1676918: public const IDMAP0 COW-GamePlay-CameraControllerBase-SetCameraBlo
 LINE 1677072: public const IDMAP0 COW-GamePlay-CameraControllerManager-SetFarClipPlane0 = 25149;
 LINE 1677077: public const IDMAP0 COW-GamePlay-CameraControllerManager-ReSetFarClipPlane0 = 25154;
 LINE 1680654: public const IDMAP0 COW-GamePlay-CameraControllerManager-OpenEndSwtichSkydiving0 = 28731;
+LINE 1680755: public const IDMAP0 COW-UIHudNameBaseController-get_FollowTargetCamera0 = 28832;
 LINE 1682867: public const IDMAP0 COW-GamePlay-FollowCamera-get_CurrentRefPosition0 = 30944;
 LINE 1682971: public const IDMAP0 COW-GamePlay-FollowCamera-ClearTrans0 = 31048;
 LINE 1683426: public const IDMAP0 COW-GyroCameraController-ApplyGyroStandard0 = 31503;
@@ -16350,6 +16305,7 @@ LINE 1683428: public const IDMAP0 COW-GyroCameraController-PauseGyroCam0 = 31505
 LINE 1684406: public const IDMAP0 COW-GyroCameraController-ResetCamRotation0 = 32483;
 LINE 1684408: public const IDMAP0 COW-GyroCameraController-ResumeGyroCam0 = 32485;
 LINE 1684409: public const IDMAP0 COW-GyroCameraController-ResumeGyroCam1 = 32486;
+LINE 1684929: public const IDMAP1 COW-UIHudCameraOperationBtnOutInGameController-ResetTargetCamera0 = 32999;
 LINE 1686491: public const IDMAP1 COW-GamePlay-CameraControllerManager-ClearCurrentTargetEntity0 = 34561;
 LINE 1686504: public const IDMAP1 COW-GamePlay-CameraControllerManager-ClearAllTargetEntity0 = 34574;
 LINE 1689294: public const IDMAP1 COW-GamePlay-CameraControllerManager-RegistCameraChangedCallBack0 = 37364;
@@ -16359,6 +16315,8 @@ LINE 1711953: public const IDMAP1 COW-GamePlay-CameraControllerManager-GetPrevio
 LINE 1711956: public const IDMAP1 COW-GamePlay-CameraControllerManager-ChangeCameraToPrevious0 = 60025;
 LINE 1711957: public const IDMAP1 COW-GamePlay-CameraControllerManager-UnloadCurExclusiveCamera0 = 60026;
 LINE 1712147: public const IDMAP1 COW-GamePlay-CameraControllerManager-UnRegistCameraChangedCallBack0 = 60216;
+LINE 1712169: public const IDMAP1 COW-UIHudCameraOperationBtnOutInGameController-SetTargetCamera0 = 60238;
+LINE 1712201: public const IDMAP1 COW-UIHudCameraOperationBtnOutInGameController-ResetTargetCameraPos0 = 60270;
 LINE 1720064: public const IDMAP2 COW-GyroCameraController-get_VertRotateRateScale0 = 68126;
 LINE 1720065: public const IDMAP2 COW-GyroCameraController-set_VertRotateRateScale0 = 68127;
 LINE 1720066: public const IDMAP2 COW-GyroCameraController-get_HoriRotateRateScale0 = 68128;
@@ -16410,6 +16368,8 @@ LINE 1783954: public const IDMAP4 COW-UIFrontEndPreviewZoomInWithCameraControlle
 LINE 1783955: public const IDMAP4 COW-UIFrontEndPreviewZoomInWithCameraController-OnUIInit0 = 132003;
 LINE 1783956: public const IDMAP4 COW-UIFrontEndPreviewZoomInWithCameraController-OnUIDestory0 = 132004;
 LINE 1783957: public const IDMAP4 COW-UIFrontEndPreviewZoomInWithCameraController-OnPopupWindowListChange0 = 132005;
+LINE 1793413: public const IDMAP4 COW-GamePlay-Vehicle-get_TargetCameraHeight0 = 141461;
+LINE 1796882: public const IDMAP4 COW-Gameplay-UGC-UGCBasicCameraEntity-get_CachedCameraTrs0 = 144927;
 LINE 1799448: public const IDMAP4 COW-GamePlay-Player-RequireFollowCameraRotationUpdateTracing0 = 147493;
 LINE 1799449: public const IDMAP4 COW-GamePlay-Player-IsFollowCameraRotationUpdateTracingFinished0 = 147494;
 LINE 1799529: public const IDMAP4 COW-GamePlay-CameraControllerManager-ClearTargetEntity0 = 147574;
@@ -16528,7 +16488,9 @@ LINE 2033972: private void ApplyOriginOffset(Transform t, float fx, float fy) { 
 LINE 2034481: public Transform thumb; // 0x30
 LINE 2034495: protected Transform mTrans; // 0x58
 LINE 2034504: public Transform cachedTransform { get; }
+LINE 2034505: public Camera cachedCamera { get; }
 LINE 2034517: public Transform get_cachedTransform() { }
+LINE 2034520: public Camera get_cachedCamera() { }
 LINE 2034602: public Transform thumbStartTransform; // 0x88
 LINE 2034603: public Transform thumbEndTransform; // 0x90
 LINE 2034791: protected Transform mTrans; // 0xB8
@@ -16599,6 +16561,10 @@ LINE 2040754: protected Vector3[] GetSidesInternal(Transform relativeTo) { }
 LINE 2040757: protected Vector3 GetLocalPos(UIRect.AnchorPoint ac, Transform trans) { }
 LINE 2040817: public void SetAnchor(Transform t) { }
 LINE 2041184: private Transform mTrans; // 0x50
+LINE 2041373: public Camera cachedCamera { get; }
+LINE 2041381: public Camera get_cachedCamera() { }
+LINE 2041543: public Camera cachedCamera { get; }
+LINE 2041551: public Camera get_cachedCamera() { }
 LINE 2041630: private Transform mTrans; // 0xA8
 LINE 2041634: public Transform cachedTransform { get; }
 LINE 2041642: public Transform get_cachedTransform() { }
@@ -16618,8 +16584,11 @@ LINE 2042057: private Transform mTrans; // 0xA0
 LINE 2042068: public static TweenTransform Begin(GameObject go, float duration, Transform to) { }
 LINE 2042071: public static TweenTransform Begin(GameObject go, float duration, Transform from, Transform to) { }
 LINE 2043197: private Transform mTrans; // 0x58
+LINE 2043956: public Camera cachedCamera { get; }
+LINE 2044022: public Camera get_cachedCamera() { }
 LINE 2044070: private static Rigidbody FindRootRigidbody(Transform trans) { }
 LINE 2044073: private static Rigidbody2D FindRootRigidbody2D(Transform trans) { }
+LINE 2044190: public void EnableCachedCamera(bool enable) { }
 LINE 2044497: private Transform mTrans; // 0x40
 LINE 2044545: public Transform m_PathTrans; // 0xB0
 LINE 2044546: private Transform[] anchor; // 0xB8
@@ -16824,6 +16793,15 @@ LINE 2151450: [RequireComponent(typeof(Transform))]
 LINE 2162519: [RequireComponent(typeof(Transform))]
 LINE 2162576: [RequireComponent(typeof(Transform))]
 LINE 2167309: [RequireComponent(typeof(Transform))]
+LINE 2167348: public Camera targetCamera { get; set; }
+LINE 2167355: public float targetCameraAlpha { get; set; }
+LINE 2167356: public Video3DLayout targetCamera3DLayout { get; set; }
+LINE 2167435: public Camera get_targetCamera() { }
+LINE 2167438: public void set_targetCamera(Camera value) { }
+LINE 2167465: public float get_targetCameraAlpha() { }
+LINE 2167468: public void set_targetCameraAlpha(float value) { }
+LINE 2167471: public Video3DLayout get_targetCamera3DLayout() { }
+LINE 2167474: public void set_targetCamera3DLayout(Video3DLayout value) { }
 LINE 2168656: [RequireComponent(typeof(Transform))]
 LINE 2168701: [RequireComponent(typeof(Transform))]
 LINE 2168754: [RequireComponent(typeof(Transform), typeof(Rigidbody2D))]
