@@ -1,12 +1,178 @@
-GAMEFACADE ANALYSIS FROM dump.cs
+GAMEFACADE EXACT CLASS ANALYSIS
 Total dump lines: 2173296
+Exact GameFacade declarations found: 1
 
-GameFacade declaration: line 360676
-GameFacade class range: 360676-360704
+=================================================================
+EXACT GameFacade CLASS #1
+Class declaration line: 360707
+Class end line: 362894
 
-CLASS DECLARATION:
-360676: private sealed class GameFacade.<>c__DisplayClass412_0<TRes> // TypeDefIndex: 13529
-360677: {
+DECLARATION:
+internal class GameFacade // TypeDefIndex: 13530
 
 MATCHED METHODS AND FIELDS:
-No requested names found inside GameFacade.
+
+----- dump.cs lines 360715-360738 -----
+360715: 	private static readonly string KEY_CUSTOMROOM_IS_SAFEZONE_DAMAGE_EFFECT_SHOW; // 0x20
+360716: 	public static readonly string KEY_DEMAGE_LABELTYPE; // 0x28
+360717: 	public static readonly string UILOADING; // 0x30
+360718: 	public static readonly string UIRELOADING; // 0x38
+360719: 	public static readonly string INDIA_NO_BLOOD_KILL_ICON; // 0x40
+360720: 	private static BloodType m_bloodType; // 0x48
+360721: 	private static BloodConfigType m_BloodConfigType; // 0x4C
+360722: 	public static readonly bool IsPCClient; // 0x50
+360723: 	public static ulong LocalPlayerUserID; // 0x58
+360724: 	public static byte RegionID; // 0x60
+360725: 	public static string RegionName; // 0x68
+360726: 	public static string NotiRegionName; // 0x70
+360727: 	public static string LastLoginRegionName; // 0x78
+360728: 	public static bool UseRegionalGameVar; // 0x80
+360729: 	public static bool OfflineMode; // 0x81
+360730: 	public static string m_GameServerAddr; // 0x88
+360731: 	public static int m_GameServerPort; // 0x90
+360732: 	public static int GameServerProxyPort; // 0x94
+360733: 	public static string m_ProxyGameServerAddr; // 0x98
+360734: 	public static int m_ProxyGameServerPort; // 0xA0
+360735: 	public static ulong GameServerMatchID; // 0xA8
+360736: 	public static ulong GameServerServiceMatchID; // 0xB0
+360737: 	public static string GameServerToken; // 0xB8
+360738: 	public static string GameServerSecretKey; // 0xC0
+
+----- dump.cs lines 361341-361451 -----
+361341: 
+361342: 	// RVA: 0x5DB7F50 Offset: 0x5DB7F50 VA: 0x5DB7F50
+361343: 	public static HGLGCJPLLHH CurrentMatch() { }
+361344: 
+361345: 	// RVA: 0x5DB8118 Offset: 0x5DB8118 VA: 0x5DB8118
+361346: 	public static bool CurrentMatchHasBot() { }
+361347: 
+361348: 	// RVA: 0x5DB826C Offset: 0x5DB826C VA: 0x5DB826C
+361349: 	public static ulong GetLocalPlayerUserID() { }
+361350: 
+361351: 	// RVA: 0x5DB8310 Offset: 0x5DB8310 VA: 0x5DB8310
+361352: 	public static ONIFEDDFOOH CurrentLocalPawn() { }
+361353: 
+361354: 	// RVA: 0x5DB5B98 Offset: 0x5DB5B98 VA: 0x5DB5B98
+361355: 	public static Player GetLocalPlayerOrObServer() { }
+361356: 
+361357: 	// RVA: 0x5DB8C6C Offset: 0x5DB8C6C VA: 0x5DB8C6C
+361358: 	public static bool IsLocalTeammate(Player player) { }
+361359: 
+361360: 	// RVA: 0x5DB906C Offset: 0x5DB906C VA: 0x5DB906C
+361361: 	public static bool IsLocalTeammateIncludeDead(Player player) { }
+361362: 
+361363: 	// RVA: 0x5DB939C Offset: 0x5DB939C VA: 0x5DB939C
+361364: 	public static bool IsLocalPlayerOrObServerFPPMode() { }
+361365: 
+361366: 	// RVA: 0x5DB94A4 Offset: 0x5DB94A4 VA: 0x5DB94A4
+361367: 	public static bool IsFPPOrUGCGameMode() { }
+361368: 
+361369: 	// RVA: 0x5DB9760 Offset: 0x5DB9760 VA: 0x5DB9760
+361370: 	public static bool NeedLoadFPPConfigWhenEnterGame() { }
+361371: 
+361372: 	// RVA: 0x5DB83E4 Offset: 0x5DB83E4 VA: 0x5DB83E4
+361373: 	public static Player CurrentLocalPlayer() { }
+361374: 
+361375: 	// RVA: 0x5DB9864 Offset: 0x5DB9864 VA: 0x5DB9864
+361376: 	public static AttackableEntity GetPlayerByIDIncludePendingReviveOrMatchAI(HMGPJFPFGNN playerID) { }
+361377: 
+361378: 	// RVA: 0x5DB99C0 Offset: 0x5DB99C0 VA: 0x5DB99C0
+361379: 	public static PlayerWereWolves CurrentLocalWereWolvesPlayer() { }
+361380: 
+361381: 	// RVA: 0x5DB9A9C Offset: 0x5DB9A9C VA: 0x5DB9A9C
+361382: 	public static Player CurrentLocalPlayerWithPending() { }
+361383: 
+361384: 	// RVA: 0x5DB9CA4 Offset: 0x5DB9CA4 VA: 0x5DB9CA4
+361385: 	public static HMGPJFPFGNN CurrentLocalPlayerID() { }
+361386: 
+361387: 	// RVA: 0x5DB9EA4 Offset: 0x5DB9EA4 VA: 0x5DB9EA4
+361388: 	public static Player GetLocalDeadGhostOwnerPlayer() { }
+361389: 
+361390: 	// RVA: 0x5DB9254 Offset: 0x5DB9254 VA: 0x5DB9254
+361391: 	public static Player GetViewingDeadGhostOwnerPlayer() { }
+361392: 
+361393: 	// RVA: 0x5DBA050 Offset: 0x5DBA050 VA: 0x5DBA050
+361394: 	public static HMGPJFPFGNN GetViewingDeadGhostOwnerPlayerId() { }
+361395: 
+361396: 	// RVA: 0x5DBA1AC Offset: 0x5DBA1AC VA: 0x5DBA1AC
+361397: 	public static bool TryGetLocalViewPosition(out Vector3 position) { }
+361398: 
+361399: 	// RVA: 0x5DBA4A8 Offset: 0x5DBA4A8 VA: 0x5DBA4A8
+361400: 	public static uint CurrentLocalPlayerTeamIndex() { }
+361401: 
+361402: 	// RVA: 0x5DBA654 Offset: 0x5DBA654 VA: 0x5DBA654
+361403: 	public static MatchTeam CurrentLocalTeam() { }
+361404: 
+361405: 	// RVA: 0x5DBA858 Offset: 0x5DBA858 VA: 0x5DBA858
+361406: 	public static Player GetLocalTeammateByTeamIndex(int teamIndex) { }
+361407: 
+361408: 	// RVA: 0x5DB8590 Offset: 0x5DB8590 VA: 0x5DB8590
+361409: 	public static GDKBIHNOKBH CurrentLocalObserver() { }
+361410: 
+361411: 	// RVA: 0x5DBAB40 Offset: 0x5DBAB40 VA: 0x5DBAB40
+361412: 	public static bool IsReplayDeadGhostView() { }
+361413: 
+361414: 	// RVA: 0x5DBABE4 Offset: 0x5DBABE4 VA: 0x5DBABE4
+361415: 	public static GDKBIHNOKBH GetLocalObserverNotRoomSpectator() { }
+361416: 
+361417: 	// RVA: 0x5DBAC8C Offset: 0x5DBAC8C VA: 0x5DBAC8C
+361418: 	public static DICMNNPIHPD GetObserverAssistantManager() { }
+361419: 
+361420: 	// RVA: 0x5DB873C Offset: 0x5DB873C VA: 0x5DB873C
+361421: 	public static KDDNKHOINLM CurrentLocalSpectator() { }
+361422: 
+361423: 	// RVA: 0x5DBAD48 Offset: 0x5DBAD48 VA: 0x5DBAD48
+361424: 	public static Player GetLocalPlayerOrObserverTarget() { }
+361425: 
+361426: 	// RVA: 0x5DBAEF0 Offset: 0x5DBAEF0 VA: 0x5DBAEF0
+361427: 	public static bool TryGetReplayOrKillCamViewTeamId(out int teamId) { }
+361428: 
+361429: 	// RVA: 0x5DBB070 Offset: 0x5DBB070 VA: 0x5DBB070
+361430: 	public static Player GetReplayOrKillCamViewPlayer() { }
+361431: 
+361432: 	// RVA: 0x5DBB474 Offset: 0x5DBB474 VA: 0x5DBB474
+361433: 	private static bool IsReplayOrKillCamState() { }
+361434: 
+361435: 	// RVA: 0x5DBB550 Offset: 0x5DBB550 VA: 0x5DBB550
+361436: 	public static HMGPJFPFGNN GetLocalPlayerOrObserverTargetId() { }
+361437: 
+361438: 	// RVA: 0x5DBB6AC Offset: 0x5DBB6AC VA: 0x5DBB6AC
+361439: 	public static bool IsLocalPlayerOrObserverTarget(HMGPJFPFGNN playerID) { }
+361440: 
+361441: 	// RVA: 0x5DBB7C4 Offset: 0x5DBB7C4 VA: 0x5DBB7C4
+361442: 	public static bool IsLocalPlayerOrObserverTargetTeammate(HMGPJFPFGNN playerID) { }
+361443: 
+361444: 	// RVA: 0x5DBBB2C Offset: 0x5DBBB2C VA: 0x5DBBB2C
+361445: 	public static SceneEditFocus CurrentSceneEditFocus() { }
+361446: 
+361447: 	// RVA: 0x5DBBCB4 Offset: 0x5DBBCB4 VA: 0x5DBBCB4
+361448: 	public static SceneEditAgent CurrentSceneEditAgent() { }
+361449: 
+361450: 	// RVA: 0x5DBBE3C Offset: 0x5DBBE3C VA: 0x5DBBE3C
+361451: 	public static SceneEditResourceShopManager CurrentResourceShopManager() { }
+
+----- dump.cs lines 361593-361616 -----
+361593: 
+361594: 	// RVA: 0x5DC4294 Offset: 0x5DC4294 VA: 0x5DC4294
+361595: 	public static uint CurrentGameTick() { }
+361596: 
+361597: 	// RVA: 0x5DC435C Offset: 0x5DC435C VA: 0x5DC435C
+361598: 	public static uint CurrentGameRealDoLogicTick() { }
+361599: 
+361600: 	// RVA: 0x5DC4424 Offset: 0x5DC4424 VA: 0x5DC4424
+361601: 	public static CameraControllerManager CurrentCameraControllerManager() { }
+361602: 
+361603: 	// RVA: 0x5DC456C Offset: 0x5DC456C VA: 0x5DC456C
+361604: 	public static bool CanShowLobbyTaskEntry() { }
+361605: 
+361606: 	// RVA: 0x5DC4718 Offset: 0x5DC4718 VA: 0x5DC4718
+361607: 	public static bool CheckIceWallMakerState() { }
+361608: 
+361609: 	// RVA: 0x5DC4980 Offset: 0x5DC4980 VA: 0x5DC4980
+361610: 	public static void SetEnabelIceWallMaker(bool enable) { }
+361611: 
+361612: 	// RVA: 0x5DC481C Offset: 0x5DC481C VA: 0x5DC481C
+361613: 	public static bool CheckGamePlayOpen(PAABIDADNIN id) { }
+361614: 
+361615: 	// RVA: 0x5DC4ADC Offset: 0x5DC4ADC VA: 0x5DC4ADC
+361616: 	public static void SyncBloodOptionConfig() { }
